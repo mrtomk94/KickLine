@@ -1,0 +1,108 @@
+{
+ "id": "ncaaf-401866474",
+ "sport": "ncaaf",
+ "league": "College Football",
+ "start": "2026-11-28T17:00Z",
+ "home": {
+  "name": "Ball State Cardinals",
+  "abbr": "BALL",
+  "teamId": "2050",
+  "score": 10.0
+ },
+ "away": {
+  "name": "Central Michigan Chippewas",
+  "abbr": "CMU",
+  "teamId": "2117",
+  "score": 17.0
+ },
+ "odds": {
+  "mlAway": "-180",
+  "mlAwayOpen": "-205",
+  "mlHome": "+150",
+  "mlHomeOpen": "+170",
+  "provider": "DraftKings",
+  "spread": "CMU -3.5",
+  "spreadOpen": "CMU -6.5",
+  "total": "50.5",
+  "totalOpen": "46.5"
+ },
+ "espnWinProb": {
+  "away": 66.7,
+  "home": 33.3
+ },
+ "teams": {
+  "away": {
+   "abbr": "CMU",
+   "stats": {
+    "firstDowns": "22",
+    "thirdDownEff": "7-15",
+    "fourthDownEff": "1-2",
+    "totalYards": "385",
+    "netPassingYards": "148",
+    "completionAttempts": "13/21",
+    "yardsPerPass": "7.0",
+    "rushingYards": "237",
+    "rushingAttempts": "51",
+    "yardsPerRushAttempt": "4.6",
+    "totalPenaltiesYards": "11-95",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "interceptions": "0",
+    "possessionTime": "35:52"
+   }
+  },
+  "home": {
+   "abbr": "BALL",
+   "stats": {
+    "firstDowns": "12",
+    "thirdDownEff": "2-10",
+    "fourthDownEff": "0-1",
+    "totalYards": "199",
+    "netPassingYards": "107",
+    "completionAttempts": "14/25",
+    "yardsPerPass": "4.3",
+    "rushingYards": "92",
+    "rushingAttempts": "27",
+    "yardsPerRushAttempt": "3.4",
+    "totalPenaltiesYards": "8-57",
+    "turnovers": "1",
+    "fumblesLost": "0",
+    "interceptions": "1",
+    "possessionTime": "24:08"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "1:20",
+   "team": "BALL",
+   "text": "Keldric Luster 10 Yd Run (Hudson Fiene Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "6:38",
+   "team": "CMU",
+   "text": "Nick Woodford 31 Yd Run (Braxton Doak PAT failed)"
+  },
+  {
+   "period": 2,
+   "clock": "1:56",
+   "team": "BALL",
+   "text": "Hudson Fiene 40 Yd Field Goal  "
+  },
+  {
+   "period": 2,
+   "clock": "0:00",
+   "team": "CMU",
+   "text": "Braxton Doak 43 Yd Field Goal "
+  },
+  {
+   "period": 3,
+   "clock": "4:43",
+   "team": "CMU",
+   "text": "Gavin Spillers 7 Yd pass from Jadyn Glasser (Jayden Clerveaux Run for Two-Point Conversion)"
+  }
+ ]
+}

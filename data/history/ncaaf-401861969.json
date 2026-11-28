@@ -1,0 +1,108 @@
+{
+ "id": "ncaaf-401861969",
+ "sport": "ncaaf",
+ "league": "College Football",
+ "start": "2026-11-28T17:00Z",
+ "home": {
+  "name": "Wyoming Cowboys",
+  "abbr": "WYO",
+  "teamId": "2751",
+  "score": 10.0
+ },
+ "away": {
+  "name": "UConn Huskies",
+  "abbr": "CONN",
+  "teamId": "41",
+  "score": 17.0
+ },
+ "odds": {
+  "mlAway": "-170",
+  "mlAwayOpen": "-130",
+  "mlHome": "+142",
+  "mlHomeOpen": "+120",
+  "provider": "DraftKings",
+  "spread": "CONN -3.5",
+  "spreadOpen": "CONN -2.5",
+  "total": "44.5",
+  "totalOpen": "49.5"
+ },
+ "espnWinProb": {
+  "away": 58.8,
+  "home": 41.2
+ },
+ "teams": {
+  "away": {
+   "abbr": "CONN",
+   "stats": {
+    "firstDowns": "22",
+    "thirdDownEff": "10-16",
+    "fourthDownEff": "0-0",
+    "totalYards": "444",
+    "netPassingYards": "194",
+    "completionAttempts": "13/21",
+    "yardsPerPass": "9.2",
+    "rushingYards": "250",
+    "rushingAttempts": "46",
+    "yardsPerRushAttempt": "5.4",
+    "totalPenaltiesYards": "12-95",
+    "turnovers": "1",
+    "fumblesLost": "0",
+    "interceptions": "1",
+    "possessionTime": "32:06"
+   }
+  },
+  "home": {
+   "abbr": "WYO",
+   "stats": {
+    "firstDowns": "14",
+    "thirdDownEff": "3-12",
+    "fourthDownEff": "1-2",
+    "totalYards": "254",
+    "netPassingYards": "164",
+    "completionAttempts": "23/34",
+    "yardsPerPass": "4.8",
+    "rushingYards": "90",
+    "rushingAttempts": "23",
+    "yardsPerRushAttempt": "3.9",
+    "totalPenaltiesYards": "3-40",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "interceptions": "0",
+    "possessionTime": "27:54"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "11:19",
+   "team": "WYO",
+   "text": "Erik Sandvik 38 Yd Field Goal  "
+  },
+  {
+   "period": 2,
+   "clock": "11:09",
+   "team": "CONN",
+   "text": "Mike Baker 46 Yd Field Goal  "
+  },
+  {
+   "period": 2,
+   "clock": "3:33",
+   "team": "WYO",
+   "text": "Landon Sims 5 Yd Run (Erik Sandvik Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "1:19",
+   "team": "CONN",
+   "text": "Cyncir Bowers 22 Yd Run (Mike Baker Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "14:06",
+   "team": "CONN",
+   "text": "Cyncir Bowers 38 Yd Run (Mike Baker Kick)"
+  }
+ ]
+}
