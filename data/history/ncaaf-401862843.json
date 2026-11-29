@@ -1,0 +1,108 @@
+{
+ "id": "ncaaf-401862843",
+ "sport": "ncaaf",
+ "league": "College Football",
+ "start": "2026-11-28T21:00Z",
+ "home": {
+  "name": "North Texas Mean Green",
+  "abbr": "UNT",
+  "teamId": "249",
+  "score": 23.0
+ },
+ "away": {
+  "name": "UAB Blazers",
+  "abbr": "UAB",
+  "teamId": "5",
+  "score": 8.0
+ },
+ "odds": {
+  "mlAway": "+114",
+  "mlAwayOpen": "+150",
+  "mlHome": "-135",
+  "mlHomeOpen": "-180",
+  "provider": "DraftKings",
+  "spread": "UNT -2.5",
+  "spreadOpen": "UNT -4.5",
+  "total": "44.5",
+  "totalOpen": "48.5"
+ },
+ "espnWinProb": {
+  "away": 13.5,
+  "home": 86.5
+ },
+ "teams": {
+  "away": {
+   "abbr": "UAB",
+   "stats": {
+    "firstDowns": "11",
+    "thirdDownEff": "3-12",
+    "fourthDownEff": "1-3",
+    "totalYards": "253",
+    "netPassingYards": "132",
+    "completionAttempts": "11/24",
+    "yardsPerPass": "5.5",
+    "rushingYards": "121",
+    "rushingAttempts": "28",
+    "yardsPerRushAttempt": "4.3",
+    "totalPenaltiesYards": "8-49",
+    "turnovers": "2",
+    "fumblesLost": "2",
+    "interceptions": "0",
+    "possessionTime": "22:54"
+   }
+  },
+  "home": {
+   "abbr": "UNT",
+   "stats": {
+    "firstDowns": "20",
+    "thirdDownEff": "4-13",
+    "fourthDownEff": "1-3",
+    "totalYards": "368",
+    "netPassingYards": "122",
+    "completionAttempts": "9/10",
+    "yardsPerPass": "12.2",
+    "rushingYards": "246",
+    "rushingAttempts": "60",
+    "yardsPerRushAttempt": "4.1",
+    "totalPenaltiesYards": "9-60",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "interceptions": "0",
+    "possessionTime": "37:06"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "0:00",
+   "team": "UNT",
+   "text": "Dominic De Freitas 56 Yd Field Goal "
+  },
+  {
+   "period": 2,
+   "clock": "0:04",
+   "team": "UNT",
+   "text": "Victor Aderungboye 2 Yd pass from James Tyre (Dominic De Freitas Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "7:44",
+   "team": "UNT",
+   "text": "James Tyre 1 Yd Run (Dominic De Freitas PAT failed)"
+  },
+  {
+   "period": 3,
+   "clock": "5:14",
+   "team": "UNT",
+   "text": "Brendon Haygood 2 Yd Run (Dominic De Freitas Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "8:24",
+   "team": "UAB",
+   "text": "KJ Daniels 56 Yd pass from Ryder Burton (Ryder Burton Pass to AJ Johnson for Two-Point Conversion)"
+  }
+ ]
+}
