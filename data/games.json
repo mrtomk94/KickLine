@@ -622,7 +622,7 @@
    "short": "Lakers",
    "teamId": "13"
   },
-  "confidence": 55,
+  "confidence": 57,
   "espnId": "401910051",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -634,6 +634,7 @@
    "abbr": "MEM",
    "form": "WWWLW",
    "injuries": [
+    "Zach Edey (C) – Out, Ankle",
     "Scotty Pippen Jr. (G) – Out, Back",
     "Cameron Boozer (F) – Out, Ankle",
     "Jerami Grant (F) – Out, Calf"
@@ -647,6 +648,13 @@
   "injuriesRaw": {
    "away": [],
    "home": [
+    {
+     "detail": "Ankle",
+     "player": "Zach Edey",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Back",
      "player": "Scotty Pippen Jr.",
@@ -673,24 +681,25 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910051",
   "news": [
+   "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
    "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-   "Hornets take on the Wizards on 7-game losing streak",
-   "Thunder falter vs. Bucks, continue freefall with 4th straight loss"
+   "Hornets take on the Wizards on 7-game losing streak"
   ],
   "odds": {
-   "mlAway": "-174",
+   "mlAway": "-203",
    "mlAwayOpen": "-171",
-   "mlHome": "+146",
+   "mlHome": "+169",
    "mlHomeOpen": "+144",
-   "provider": "DraftKings",
-   "spread": "LAL -3.5",
+   "provider": "Draft Kings",
+   "spread": "LAL -4.5",
    "spreadOpen": "LAL -3.5",
-   "total": "228.5",
+   "total": "230.5",
    "totalOpen": "229.5"
   },
   "pick": "Pass",
-  "reason": "LAL about 61% no-vig at -174; no edge worth a pick.",
+  "reason": "LAL about 64% no-vig at -203; no edge worth a pick.",
   "risks": [
+   "ESPN model only 56% vs market 64%",
    "history stats favor the opponent"
   ],
   "slug": "nba",
@@ -698,11 +707,11 @@
   "stars": 1,
   "start": "2026-11-29T21:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "FedExForum, Memphis"
  },
  "nba-401910052": {
-  "_lastPick": "SA ML (-196)",
+  "_lastPick": "SA ML (-183)",
   "away": {
    "abbr": "BOS",
    "form": "LWLLL",
@@ -714,7 +723,7 @@
    "short": "Celtics",
    "teamId": "2"
   },
-  "confidence": 63,
+  "confidence": 62,
   "espnId": "401910052",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -765,23 +774,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910052",
   "market": "Moneyline",
   "news": [
+   "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
    "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-   "Hornets take on the Wizards on 7-game losing streak",
-   "Thunder falter vs. Bucks, continue freefall with 4th straight loss"
+   "Hornets take on the Wizards on 7-game losing streak"
   ],
   "odds": {
-   "mlAway": "+164",
+   "mlAway": "+154",
    "mlAwayOpen": "+167",
-   "mlHome": "-196",
+   "mlHome": "-183",
    "mlHomeOpen": "-200",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "SA -4.5",
    "spreadOpen": "SA -5.5",
-   "total": "213.5",
+   "total": "214.5",
    "totalOpen": "211.5"
   },
-  "pick": "SA ML (-196)",
-  "reason": "SA are about 64% no-vig at -196; ESPN's model has 64%. For: form WLWWW vs LWLLL; last-5 scoring margin: SA +9.8, BOS +1.6.",
+  "pick": "SA ML (-183)",
+  "reason": "SA are about 62% no-vig at -183; ESPN's model has 64%. For: form WLWWW vs LWLLL; last-5 scoring margin: SA +9.8, BOS +1.6.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -789,11 +798,11 @@
   "stars": 2,
   "start": "2026-11-29T21:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Frost Bank Center, San Antonio"
  },
  "nba-401910053": {
-  "_lastPick": "PHX ML (-203)",
+  "_lastPick": "PHX ML (-197)",
   "away": {
    "abbr": "PHX",
    "form": "LLWWW",
@@ -854,23 +863,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910053",
   "market": "Moneyline",
   "news": [
+   "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
    "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-   "Hornets take on the Wizards on 7-game losing streak",
-   "Thunder falter vs. Bucks, continue freefall with 4th straight loss"
+   "Hornets take on the Wizards on 7-game losing streak"
   ],
   "odds": {
-   "mlAway": "-203",
+   "mlAway": "-197",
    "mlAwayOpen": "-218",
-   "mlHome": "+169",
+   "mlHome": "+164",
    "mlHomeOpen": "+181",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "PHX -4.5",
    "spreadOpen": "PHX -5.5",
-   "total": "222.5",
+   "total": "220.5",
    "totalOpen": "224.5"
   },
-  "pick": "PHX ML (-203)",
-  "reason": "PHX are about 64% no-vig at -203; ESPN's model has 62%. For: last-5 scoring margin: UTAH -5.6, PHX +3.8.",
+  "pick": "PHX ML (-197)",
+  "reason": "PHX are about 64% no-vig at -197; ESPN's model has 62%. For: last-5 scoring margin: UTAH -5.6, PHX +3.8.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -878,7 +887,7 @@
   "stars": 2,
   "start": "2026-11-29T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Delta Center, Salt Lake City"
  },
  "nba-401910054": {
@@ -891,7 +900,7 @@
    "short": "Heat",
    "teamId": "14"
   },
-  "confidence": 44,
+  "confidence": 51,
   "espnId": "401910054",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -934,43 +943,46 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910054",
   "news": [
+   "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
    "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-   "Hornets take on the Wizards on 7-game losing streak",
-   "Thunder falter vs. Bucks, continue freefall with 4th straight loss"
+   "Hornets take on the Wizards on 7-game losing streak"
   ],
   "odds": {
-   "mlAway": "-115",
+   "mlAway": "-105",
    "mlAwayOpen": "+101",
-   "mlHome": "-103",
+   "mlHome": "-112",
    "mlHomeOpen": "-119",
-   "provider": "DraftKings",
-   "spread": "MIA -1.5",
+   "provider": "Draft Kings",
+   "spread": "CLE -1.5",
    "spreadOpen": "CLE -1.5",
-   "total": "239.5",
+   "total": "241.5",
    "totalOpen": "238.5"
   },
   "pick": "Pass",
-  "reason": "MIA about 51% no-vig at -115; no edge worth a pick.",
+  "reason": "CLE about 51% no-vig at -112; no edge worth a pick.",
   "risks": [
-   "ESPN model only 37% vs market 51%"
+   "opponent in better form (WLWWW)",
+   "history stats favor the opponent"
   ],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-11-29T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401910055": {
-  "_lastPick": "DET ML (-197)",
+  "_lastPick": "DET ML (-185)",
   "away": {
    "abbr": "ORL",
    "form": "WLLWL",
    "injuries": [
-    "Jonathan Isaac (F) – Out, Knee",
     "Izaiyah Nelson (F) – Out, Ankle",
-    "Noah Penda (F) – Out, Hamstring"
+    "Jonathan Isaac (F) – Out, Knee",
+    "Noah Penda (F) – Out, Hamstring",
+    "Paolo Banchero (F) – Out, Ankle",
+    "Kevin Porter Jr. (G) – Out, Not Injury Related"
    ],
    "name": "Orlando Magic",
    "record": "8-10",
@@ -990,8 +1002,8 @@
    "form": "WWLLW",
    "injuries": [
     "Duncan Robinson (F) – Out, Quadriceps",
-    "Cade Cunningham (G) – Out, Knee",
     "Jalen Duren (C) – Out, Hamstring",
+    "Cade Cunningham (G) – Out, Knee",
     "Ebuka Okorie (G) – Out, Oblique",
     "Taurean Prince (F) – Out, Knee"
    ],
@@ -1004,15 +1016,15 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Knee",
-     "player": "Jonathan Isaac",
+     "detail": "Ankle",
+     "player": "Izaiyah Nelson",
      "pos": "F",
      "stale": false,
      "status": "Out"
     },
     {
-     "detail": "Ankle",
-     "player": "Izaiyah Nelson",
+     "detail": "Knee",
+     "player": "Jonathan Isaac",
      "pos": "F",
      "stale": false,
      "status": "Out"
@@ -1021,6 +1033,20 @@
      "detail": "Hamstring",
      "player": "Noah Penda",
      "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Paolo Banchero",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Not Injury Related",
+     "player": "Kevin Porter Jr.",
+     "pos": "G",
      "stale": false,
      "status": "Out"
     }
@@ -1034,16 +1060,16 @@
      "status": "Out"
     },
     {
-     "detail": "Knee",
-     "player": "Cade Cunningham",
-     "pos": "G",
+     "detail": "Hamstring",
+     "player": "Jalen Duren",
+     "pos": "C",
      "stale": false,
      "status": "Out"
     },
     {
-     "detail": "Hamstring",
-     "player": "Jalen Duren",
-     "pos": "C",
+     "detail": "Knee",
+     "player": "Cade Cunningham",
+     "pos": "G",
      "stale": false,
      "status": "Out"
     },
@@ -1067,23 +1093,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910055",
   "market": "Moneyline",
   "news": [
+   "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
    "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-   "Hornets take on the Wizards on 7-game losing streak",
-   "Thunder falter vs. Bucks, continue freefall with 4th straight loss"
+   "Hornets take on the Wizards on 7-game losing streak"
   ],
   "odds": {
-   "mlAway": "+164",
+   "mlAway": "+155",
    "mlAwayOpen": "+163",
-   "mlHome": "-197",
+   "mlHome": "-185",
    "mlHomeOpen": "-195",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "DET -4.5",
    "spreadOpen": "DET -5.5",
-   "total": "208.5",
+   "total": "205.5",
    "totalOpen": "208.5"
   },
-  "pick": "DET ML (-197)",
-  "reason": "DET are about 64% no-vig at -197; ESPN's model has 68%. For: last-5 scoring margin: DET +6.6, ORL -3.2.",
+  "pick": "DET ML (-185)",
+  "reason": "DET are about 62% no-vig at -185; ESPN's model has 68%. For: ESPN model 68% vs market 62%; last-5 scoring margin: DET +6.6, ORL -3.2.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1091,11 +1117,11 @@
   "stars": 2,
   "start": "2026-11-29T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401910056": {
-  "_lastPick": "NY ML (-237)",
+  "_lastPick": "NY ML (-204)",
   "away": {
    "abbr": "ATL",
    "form": "WWWWW",
@@ -1110,7 +1136,7 @@
    "short": "Hawks",
    "teamId": "1"
   },
-  "confidence": 65,
+  "confidence": 63,
   "espnId": "401910056",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1122,10 +1148,10 @@
    "abbr": "NY",
    "form": "LWWWW",
    "injuries": [
-    "Andre Drummond (C) – Out, Concussion",
     "Jordan Clarkson (G) – Out, Foot",
     "Miles McBride (G) – Out, Groin",
-    "OG Anunoby (F) – Out, Calf"
+    "OG Anunoby (F) – Out, Calf",
+    "Andre Drummond (C) – Out, Concussion"
    ],
    "name": "New York Knicks",
    "record": "12-7",
@@ -1173,13 +1199,6 @@
    ],
    "home": [
     {
-     "detail": "Concussion",
-     "player": "Andre Drummond",
-     "pos": "C",
-     "stale": false,
-     "status": "Out"
-    },
-    {
      "detail": "Foot",
      "player": "Jordan Clarkson",
      "pos": "G",
@@ -1199,6 +1218,13 @@
      "pos": "F",
      "stale": false,
      "status": "Out"
+    },
+    {
+     "detail": "Concussion",
+     "player": "Andre Drummond",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
     }
    ]
   },
@@ -1206,23 +1232,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910056",
   "market": "Moneyline",
   "news": [
+   "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
    "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-   "Hornets take on the Wizards on 7-game losing streak",
-   "Thunder falter vs. Bucks, continue freefall with 4th straight loss"
+   "Hornets take on the Wizards on 7-game losing streak"
   ],
   "odds": {
-   "mlAway": "+196",
+   "mlAway": "+170",
    "mlAwayOpen": "+203",
-   "mlHome": "-237",
+   "mlHome": "-204",
    "mlHomeOpen": "-246",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "NY -5.5",
    "spreadOpen": "NY -7.5",
-   "total": "217.5",
+   "total": "218.5",
    "totalOpen": "218.5"
   },
-  "pick": "NY ML (-237)",
-  "reason": "NY are about 68% no-vig at -237; ESPN's model has 69%.",
+  "pick": "NY ML (-204)",
+  "reason": "NY are about 64% no-vig at -204; ESPN's model has 69%.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1230,7 +1256,7 @@
   "stars": 2,
   "start": "2026-11-29T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Madison Square Garden, New York"
  },
  "nba-401910057": {
@@ -1244,7 +1270,7 @@
    "short": "Nuggets",
    "teamId": "7"
   },
-  "confidence": 59,
+  "confidence": 57,
   "espnId": "401910057",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1286,37 +1312,37 @@
   },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910057",
-  "market": "Moneyline",
+  "market": null,
   "news": [
+   "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
    "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-   "Hornets take on the Wizards on 7-game losing streak",
-   "Thunder falter vs. Bucks, continue freefall with 4th straight loss"
+   "Hornets take on the Wizards on 7-game losing streak"
   ],
   "odds": {
-   "mlAway": "-169",
+   "mlAway": "-148",
    "mlAwayOpen": "-169",
-   "mlHome": "+142",
+   "mlHome": "+125",
    "mlHomeOpen": "+142",
-   "provider": "DraftKings",
-   "spread": "DEN -3.5",
+   "provider": "Draft Kings",
+   "spread": "DEN -2.5",
    "spreadOpen": "DEN -3.5",
    "total": "223.5",
    "totalOpen": "221.5"
   },
-  "pick": "DEN ML (-169)",
-  "reason": "DEN are about 60% no-vig at -169; ESPN's model has 63%.",
+  "pick": "Pass",
+  "reason": "DEN about 57% no-vig at -148; no edge worth a pick.",
   "risks": [],
-  "side": "away",
+  "side": null,
   "slug": "nba",
   "sport": "nba",
-  "stars": 2,
+  "stars": 1,
   "start": "2026-11-29T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Scotiabank Arena, Toronto"
  },
  "nba-401910058": {
-  "_lastPick": "POR ML (-452)",
+  "_lastPick": "POR ML (-423)",
   "away": {
    "abbr": "NO",
    "form": "WLLLL",
@@ -1412,23 +1438,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910058",
   "market": "Moneyline",
   "news": [
+   "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
    "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-   "Hornets take on the Wizards on 7-game losing streak",
-   "Thunder falter vs. Bucks, continue freefall with 4th straight loss"
+   "Hornets take on the Wizards on 7-game losing streak"
   ],
   "odds": {
-   "mlAway": "+351",
+   "mlAway": "+331",
    "mlAwayOpen": "+300",
-   "mlHome": "-452",
+   "mlHome": "-423",
    "mlHomeOpen": "-378",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "POR -10.5",
    "spreadOpen": "POR -9.5",
-   "total": "229.5",
+   "total": "228.5",
    "totalOpen": "230.5"
   },
-  "pick": "POR ML (-452)",
-  "reason": "POR are about 79% no-vig at -452; ESPN's model has 83%. For: form WWWLW vs WLLLL; last-5 scoring margin: POR +10.6, NO -9.0. Capped at 2★: NBA capped by lessons.",
+  "pick": "POR ML (-423)",
+  "reason": "POR are about 78% no-vig at -423; ESPN's model has 83%. For: ESPN model 83% vs market 78%; form WWWLW vs WLLLL; last-5 scoring margin: POR +10.6, NO -9.0. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1436,7 +1462,7 @@
   "stars": 2,
   "start": "2026-11-29T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Moda Center, Portland"
  },
  "nba-401910059": {
@@ -1520,16 +1546,16 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910059",
   "news": [
+   "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
    "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-   "Hornets take on the Wizards on 7-game losing streak",
-   "Thunder falter vs. Bucks, continue freefall with 4th straight loss"
+   "Hornets take on the Wizards on 7-game losing streak"
   ],
   "odds": {
    "mlAway": "+125",
    "mlAwayOpen": "+121",
    "mlHome": "-148",
    "mlHomeOpen": "-144",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "GS -2.5",
    "spreadOpen": "GS -2.5",
    "total": "216.5",
@@ -1543,11 +1569,11 @@
   "stars": 1,
   "start": "2026-11-30T01:30Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Chase Center, San Francisco"
  },
  "nba-401910060": {
-  "_lastPick": "MIN ML (-324)",
+  "_lastPick": "MIN ML (-359)",
   "away": {
    "abbr": "MIN",
    "form": "LWWWL",
@@ -1561,7 +1587,7 @@
    "short": "Timberwolves",
    "teamId": "16"
   },
-  "confidence": 73,
+  "confidence": 74,
   "espnId": "401910060",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1603,13 +1629,6 @@
      "pos": "G",
      "stale": false,
      "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Anthony Edwards",
-     "pos": "G",
-     "stale": true,
-     "status": "Out"
     }
    ],
    "home": [
@@ -1633,23 +1652,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910060",
   "market": "Moneyline",
   "news": [
+   "Fantasy basketball adds and NBA bets: McDaniels should shine tonight for Wolves",
    "Oklahoma City faces Brooklyn, aims to end 4-game skid",
-   "Hornets take on the Wizards on 7-game losing streak",
-   "Thunder falter vs. Bucks, continue freefall with 4th straight loss"
+   "Hornets take on the Wizards on 7-game losing streak"
   ],
   "odds": {
-   "mlAway": "-324",
+   "mlAway": "-359",
    "mlAwayOpen": "-356",
-   "mlHome": "+261",
+   "mlHome": "+286",
    "mlHomeOpen": "+284",
-   "provider": "DraftKings",
-   "spread": "MIN -7.5",
+   "provider": "Draft Kings",
+   "spread": "MIN -8.5",
    "spreadOpen": "MIN -7.5",
    "total": "220.5",
    "totalOpen": "220.5"
   },
-  "pick": "MIN ML (-324)",
-  "reason": "MIN are about 73% no-vig at -324; ESPN's model has 78%. For: last-5 scoring margin: SAC -11.4, MIN +6.8. Capped at 2★: NBA capped by lessons.",
+  "pick": "MIN ML (-359)",
+  "reason": "MIN are about 75% no-vig at -359; ESPN's model has 78%. For: last-5 scoring margin: SAC -11.4, MIN +6.8. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -1657,7 +1676,7 @@
   "stars": 2,
   "start": "2026-11-30T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401910061": {
@@ -1692,7 +1711,7 @@
   "stars": 1,
   "start": "2026-12-01T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Spectrum Center, Charlotte"
  },
  "nba-401910062": {
@@ -1727,7 +1746,7 @@
   "stars": 1,
   "start": "2026-12-01T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401910063": {
@@ -1762,7 +1781,7 @@
   "stars": 1,
   "start": "2026-12-01T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Barclays Center, Brooklyn"
  },
  "nba-401910064": {
@@ -1797,7 +1816,7 @@
   "stars": 1,
   "start": "2026-12-01T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Toyota Center (Houston), Houston"
  },
  "nba-401910065": {
@@ -1832,7 +1851,7 @@
   "stars": 1,
   "start": "2026-12-01T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "American Airlines Center, Dallas"
  },
  "nba-401910066": {
@@ -1867,7 +1886,7 @@
   "stars": 1,
   "start": "2026-12-01T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Fiserv Forum, Milwaukee"
  },
  "nba-401910067": {
@@ -1902,7 +1921,7 @@
   "stars": 1,
   "start": "2026-12-01T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401910068": {
@@ -1937,7 +1956,7 @@
   "stars": 1,
   "start": "2026-12-02T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401910069": {
@@ -1972,7 +1991,7 @@
   "stars": 1,
   "start": "2026-12-02T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Xfinity Mobile Arena, Philadelphia"
  },
  "nba-401910070": {
@@ -2007,7 +2026,7 @@
   "stars": 1,
   "start": "2026-12-02T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Kaseya Center, Miami"
  },
  "nba-401910071": {
@@ -2042,7 +2061,7 @@
   "stars": 1,
   "start": "2026-12-02T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "United Center, Chicago"
  },
  "nba-401910072": {
@@ -2077,7 +2096,7 @@
   "stars": 1,
   "start": "2026-12-02T01:30Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Toyota Center (Houston), Houston"
  },
  "nba-401910073": {
@@ -2112,7 +2131,7 @@
   "stars": 1,
   "start": "2026-12-02T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Mortgage Matchup Center, Phoenix"
  },
  "nba-401910074": {
@@ -2147,7 +2166,7 @@
   "stars": 1,
   "start": "2026-12-02T04:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Moda Center, Portland"
  },
  "nba-401910075": {
@@ -2182,7 +2201,7 @@
   "stars": 1,
   "start": "2026-12-02T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Chase Center, San Francisco"
  },
  "ncaaf-401856757": {
@@ -2243,64 +2262,6 @@
   "updatedAt": "2026-11-28T21:19:00Z",
   "venue": "Bryant-Denny Stadium, Tuscaloosa"
  },
- "ncaaf-401856758": {
-  "_lastPick": "LSU ML (-625)",
-  "away": {
-   "abbr": "LSU",
-   "form": "LLLWW",
-   "name": "LSU Tigers",
-   "record": "7-5",
-   "short": "LSU",
-   "teamId": "99"
-  },
-  "confidence": 82,
-  "espnId": "401856758",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 87.9,
-   "home": 12.1
-  },
-  "home": {
-   "abbr": "ARK",
-   "form": "LWLLW",
-   "name": "Arkansas Razorbacks",
-   "record": "4-8",
-   "short": "Arkansas",
-   "teamId": "8"
-  },
-  "id": "ncaaf-401856758",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401856758",
-  "market": "Moneyline",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "-625",
-   "mlAwayOpen": "-625",
-   "mlHome": "+455",
-   "mlHomeOpen": "+455",
-   "provider": "DraftKings",
-   "spread": "LSU -14.5",
-   "spreadOpen": "LSU -13.5",
-   "total": "50.5",
-   "totalOpen": "47.5"
-  },
-  "pick": "LSU ML (-625)",
-  "reason": "LSU are about 83% no-vig at -625; ESPN's model has 88%. For: ESPN model 88% vs market 83%.",
-  "risks": [],
-  "side": "away",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 3,
-  "start": "2026-11-28T17:45Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Donald W. Reynolds Razorback Stadium, Fayetteville"
- },
  "ncaaf-401856760": {
   "_lastPick": "UGA ML (-8000)",
   "away": {
@@ -2358,64 +2319,6 @@
   "state": "post",
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "Sanford Stadium, Athens"
- },
- "ncaaf-401856761": {
-  "_lastPick": "LOU ML (-142)",
-  "away": {
-   "abbr": "LOU",
-   "form": "WWWWW",
-   "name": "#19 Louisville",
-   "record": "8-4",
-   "short": "Louisville",
-   "teamId": "97"
-  },
-  "confidence": 57,
-  "espnId": "401856761",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 64.0,
-   "home": 36.0
-  },
-  "home": {
-   "abbr": "UK",
-   "form": "LLLWW",
-   "name": "Kentucky Wildcats",
-   "record": "8-4",
-   "short": "Kentucky",
-   "teamId": "96"
-  },
-  "id": "ncaaf-401856761",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401856761",
-  "market": null,
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "-142",
-   "mlAwayOpen": "-102",
-   "mlHome": "+120",
-   "mlHomeOpen": "-118",
-   "provider": "DraftKings",
-   "spread": "LOU -3",
-   "spreadOpen": "UK -1.5",
-   "total": "53.5",
-   "totalOpen": "54.5"
-  },
-  "pick": "Pass",
-  "reason": "LOU about 56% no-vig at -142; no edge worth a pick.",
-  "risks": [],
-  "side": null,
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 1,
-  "start": "2026-11-28T17:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Kroger Field, Lexington"
  },
  "ncaaf-401856763": {
   "away": {
@@ -2941,64 +2844,6 @@
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "Jack Trice Stadium, Ames"
  },
- "ncaaf-401858311": {
-  "_lastPick": "MIA ML (-2800)",
-  "away": {
-   "abbr": "BC",
-   "form": "WLLLW",
-   "name": "Boston College Eagles",
-   "record": "5-7",
-   "short": "Boston College",
-   "teamId": "103"
-  },
-  "confidence": 92,
-  "espnId": "401858311",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 2.1,
-   "home": 97.9
-  },
-  "home": {
-   "abbr": "MIA",
-   "form": "WWLWW",
-   "name": "#7 Miami",
-   "record": "11-1",
-   "short": "Miami",
-   "teamId": "2390"
-  },
-  "id": "ncaaf-401858311",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401858311",
-  "market": "Moneyline",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "+1300",
-   "mlAwayOpen": "+1500",
-   "mlHome": "-2800",
-   "mlHomeOpen": "-3600",
-   "provider": "DraftKings",
-   "spread": "MIA -24.5",
-   "spreadOpen": "MIA -26.5",
-   "total": "55.5",
-   "totalOpen": "53.5"
-  },
-  "pick": "MIA ML (-2800)",
-  "reason": "MIA are about 93% no-vig at -2800; ESPN's model has 98%.",
-  "risks": [],
-  "side": "home",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 2,
-  "start": "2026-11-28T17:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Hard Rock Stadium, Miami Gardens"
- },
  "ncaaf-401858312": {
   "_lastPick": "WAKE ML (-675)",
   "away": {
@@ -3058,122 +2903,6 @@
   "state": "post",
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "Allegacy Federal Credit Union Stadium, Winston-Salem"
- },
- "ncaaf-401858313": {
-  "_lastPick": "UNC ML (-225)",
-  "away": {
-   "abbr": "NCSU",
-   "form": "WLLWL",
-   "name": "NC State Wolfpack",
-   "record": "5-7",
-   "short": "NC State",
-   "teamId": "152"
-  },
-  "confidence": 66,
-  "espnId": "401858313",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 27.1,
-   "home": 72.9
-  },
-  "home": {
-   "abbr": "UNC",
-   "form": "LLWLL",
-   "name": "North Carolina Tar Heels",
-   "record": "6-6",
-   "short": "North Carolina",
-   "teamId": "153"
-  },
-  "id": "ncaaf-401858313",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401858313",
-  "market": "Moneyline",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "+185",
-   "mlAwayOpen": "-118",
-   "mlHome": "-225",
-   "mlHomeOpen": "-102",
-   "provider": "DraftKings",
-   "spread": "UNC -5.5",
-   "spreadOpen": "NCSU -1.5",
-   "total": "53.5",
-   "totalOpen": "55.5"
-  },
-  "pick": "UNC ML (-225)",
-  "reason": "UNC are about 66% no-vig at -225; ESPN's model has 73%. For: ESPN model 73% vs market 66%; line moved toward UNC (-102 → -225).",
-  "risks": [],
-  "side": "home",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 4,
-  "start": "2026-11-28T17:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Kenan Stadium, Chapel Hill"
- },
- "ncaaf-401858314": {
-  "_lastPick": "ND ML (-2800)",
-  "away": {
-   "abbr": "ND",
-   "form": "WWWWL",
-   "name": "#4 Notre Dame",
-   "record": "11-1",
-   "short": "Notre Dame",
-   "teamId": "87"
-  },
-  "confidence": 91,
-  "espnId": "401858314",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 95.2,
-   "home": 4.8
-  },
-  "home": {
-   "abbr": "SYR",
-   "form": "LWLWW",
-   "name": "Syracuse Orange",
-   "record": "5-7",
-   "short": "Syracuse",
-   "teamId": "183"
-  },
-  "id": "ncaaf-401858314",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401858314",
-  "market": "Moneyline",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "-2800",
-   "mlAwayOpen": "-1350",
-   "mlHome": "+1300",
-   "mlHomeOpen": "+800",
-   "provider": "DraftKings",
-   "spread": "ND -25.5",
-   "spreadOpen": "ND -21",
-   "total": "53.5",
-   "totalOpen": "54.5"
-  },
-  "pick": "ND ML (-2800)",
-  "reason": "ND are about 93% no-vig at -2800; ESPN's model has 95%.",
-  "risks": [],
-  "side": "away",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 2,
-  "start": "2026-11-28T17:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "JMA Wireless Dome, Syracuse"
  },
  "ncaaf-401858315": {
   "_lastPick": "PITT ML (-355)",
@@ -3350,66 +3079,6 @@
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "Lane Stadium, Blacksburg"
  },
- "ncaaf-401858537": {
-  "_lastPick": "NU ML (-180)",
-  "away": {
-   "abbr": "ILL",
-   "form": "LLWWW",
-   "name": "Illinois Fighting Illini",
-   "record": "6-6",
-   "short": "Illinois",
-   "teamId": "356"
-  },
-  "confidence": 61,
-  "espnId": "401858537",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 29.7,
-   "home": 70.3
-  },
-  "home": {
-   "abbr": "NU",
-   "form": "LLLLW",
-   "name": "Northwestern Wildcats",
-   "record": "7-5",
-   "short": "Northwestern",
-   "teamId": "77"
-  },
-  "id": "ncaaf-401858537",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401858537",
-  "market": "Moneyline",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "+150",
-   "mlAwayOpen": "-170",
-   "mlHome": "-180",
-   "mlHomeOpen": "+142",
-   "provider": "DraftKings",
-   "spread": "NU -4.5",
-   "spreadOpen": "ILL -3.5",
-   "total": "48.5",
-   "totalOpen": "52.5"
-  },
-  "pick": "NU ML (-180)",
-  "reason": "NU are about 62% no-vig at -180; ESPN's model has 70%. For: ESPN model 70% vs market 62%; line moved toward NU (+142 → -180).",
-  "risks": [
-   "opponent in better form (LLWWW)"
-  ],
-  "side": "home",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 2,
-  "start": "2026-11-28T17:30Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Ryan Field, Evanston"
- },
  "ncaaf-401858538": {
   "_lastPick": "IU ML (-2400)",
   "away": {
@@ -3525,64 +3194,6 @@
   "state": "post",
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "SECU Stadium, College Park"
- },
- "ncaaf-401858540": {
-  "_lastPick": "OSU ML (-425)",
-  "away": {
-   "abbr": "MICH",
-   "form": "WLLWL",
-   "name": "Michigan Wolverines",
-   "record": "6-6",
-   "short": "Michigan",
-   "teamId": "130"
-  },
-  "confidence": 79,
-  "espnId": "401858540",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 10.9,
-   "home": 89.0
-  },
-  "home": {
-   "abbr": "OSU",
-   "form": "LWLLW",
-   "name": "#21 Ohio State",
-   "record": "8-4",
-   "short": "Ohio State",
-   "teamId": "194"
-  },
-  "id": "ncaaf-401858540",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401858540",
-  "market": "Moneyline",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "+330",
-   "mlAwayOpen": "+400",
-   "mlHome": "-425",
-   "mlHomeOpen": "-535",
-   "provider": "DraftKings",
-   "spread": "OSU -10.5",
-   "spreadOpen": "OSU -14",
-   "total": "37.5",
-   "totalOpen": "46.5"
-  },
-  "pick": "OSU ML (-425)",
-  "reason": "OSU are about 78% no-vig at -425; ESPN's model has 89%. For: ESPN model 89% vs market 78%.",
-  "risks": [],
-  "side": "home",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 3,
-  "start": "2026-11-28T17:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Ohio Stadium, Columbus"
  },
  "ncaaf-401858541": {
   "_lastPick": "ORE ML (-600)",
@@ -3983,116 +3594,6 @@
   "updatedAt": "2026-11-28T21:19:00Z",
   "venue": "Martin Stadium, Pullman"
  },
- "ncaaf-401861969": {
-  "away": {
-   "abbr": "CONN",
-   "form": "WWLLW",
-   "name": "UConn Huskies",
-   "record": "7-5",
-   "short": "UConn",
-   "teamId": "41"
-  },
-  "confidence": 57,
-  "espnId": "401861969",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 58.8,
-   "home": 41.2
-  },
-  "home": {
-   "abbr": "WYO",
-   "form": "LWWWW",
-   "name": "Wyoming Cowboys",
-   "record": "7-5",
-   "short": "Wyoming",
-   "teamId": "2751"
-  },
-  "id": "ncaaf-401861969",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401861969",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "-170",
-   "mlAwayOpen": "-130",
-   "mlHome": "+142",
-   "mlHomeOpen": "+120",
-   "provider": "DraftKings",
-   "spread": "CONN -3.5",
-   "spreadOpen": "CONN -2.5",
-   "total": "44.5",
-   "totalOpen": "49.5"
-  },
-  "pick": "Pass",
-  "reason": "CONN about 60% no-vig at -170; no edge worth a pick.",
-  "risks": [],
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 1,
-  "start": "2026-11-28T17:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "War Memorial Stadium, Laramie"
- },
- "ncaaf-401862837": {
-  "away": {
-   "abbr": "FAU",
-   "form": "WLWLW",
-   "name": "Florida Atlantic Owls",
-   "record": "7-4",
-   "short": "FAU",
-   "teamId": "2226"
-  },
-  "confidence": 53,
-  "espnId": "401862837",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 37.3,
-   "home": 62.7
-  },
-  "home": {
-   "abbr": "ECU",
-   "form": "WWWWL",
-   "name": "East Carolina Pirates",
-   "record": "7-4",
-   "short": "East Carolina",
-   "teamId": "151"
-  },
-  "id": "ncaaf-401862837",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401862837",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "-102",
-   "mlAwayOpen": "+110",
-   "mlHome": "-118",
-   "mlHomeOpen": "-130",
-   "provider": "DraftKings",
-   "spread": "ECU -1.5",
-   "spreadOpen": "ECU -2.5",
-   "total": "58.5",
-   "totalOpen": "55.5"
-  },
-  "pick": "Pass",
-  "reason": "ECU about 52% no-vig at -118; no edge worth a pick.",
-  "risks": [],
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 1,
-  "start": "2026-11-28T18:00Z",
-  "state": "in",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Dowdy-Ficklen Stadium, Greenville"
- },
  "ncaaf-401862839": {
   "_lastPick": "USF ML (-278)",
   "away": {
@@ -4210,64 +3711,6 @@
   "state": "in",
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "First Community Stadium, Houston"
- },
- "ncaaf-401862842": {
-  "_lastPick": "NAVY ML (-800)",
-  "away": {
-   "abbr": "NAVY",
-   "form": "WWLLL",
-   "name": "Navy Midshipmen",
-   "record": "5-6",
-   "short": "Navy",
-   "teamId": "2426"
-  },
-  "confidence": 83,
-  "espnId": "401862842",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 87.5,
-   "home": 12.5
-  },
-  "home": {
-   "abbr": "CLT",
-   "form": "LLLLW",
-   "name": "Charlotte 49ers",
-   "record": "1-11",
-   "short": "Charlotte",
-   "teamId": "2429"
-  },
-  "id": "ncaaf-401862842",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401862842",
-  "market": "Moneyline",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "-800",
-   "mlAwayOpen": "-900",
-   "mlHome": "+550",
-   "mlHomeOpen": "+600",
-   "provider": "DraftKings",
-   "spread": "NAVY -16.5",
-   "spreadOpen": "NAVY -16.5",
-   "total": "53.5",
-   "totalOpen": "53.5"
-  },
-  "pick": "NAVY ML (-800)",
-  "reason": "NAVY are about 85% no-vig at -800; ESPN's model has 88%.",
-  "risks": [],
-  "side": "away",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 2,
-  "start": "2026-11-28T17:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Jerry Richardson Stadium, Charlotte"
  },
  "ncaaf-401862843": {
   "_lastPick": "UNT ML (-135)",
@@ -4503,64 +3946,6 @@
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "Huskie Stadium, Dekalb"
  },
- "ncaaf-401866474": {
-  "_lastPick": "CMU ML (-180)",
-  "away": {
-   "abbr": "CMU",
-   "form": "LWWLL",
-   "name": "Central Michigan Chippewas",
-   "record": "6-6",
-   "short": "C Michigan",
-   "teamId": "2117"
-  },
-  "confidence": 61,
-  "espnId": "401866474",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 66.7,
-   "home": 33.3
-  },
-  "home": {
-   "abbr": "BALL",
-   "form": "LLLWW",
-   "name": "Ball State Cardinals",
-   "record": "3-9",
-   "short": "Ball State",
-   "teamId": "2050"
-  },
-  "id": "ncaaf-401866474",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401866474",
-  "market": "Moneyline",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "-180",
-   "mlAwayOpen": "-205",
-   "mlHome": "+150",
-   "mlHomeOpen": "+170",
-   "provider": "DraftKings",
-   "spread": "CMU -3.5",
-   "spreadOpen": "CMU -6.5",
-   "total": "50.5",
-   "totalOpen": "46.5"
-  },
-  "pick": "CMU ML (-180)",
-  "reason": "CMU are about 62% no-vig at -180; ESPN's model has 67%. For: ESPN model 67% vs market 62%.",
-  "risks": [],
-  "side": "away",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 2,
-  "start": "2026-11-28T17:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Scheumann Stadium, Muncie"
- },
  "ncaaf-401866475": {
   "away": {
    "abbr": "MASS",
@@ -4734,61 +4119,6 @@
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "Bridgeforth Stadium, Harrisonburg"
  },
- "ncaaf-401869954": {
-  "away": {
-   "abbr": "LT",
-   "form": "WWWWW",
-   "name": "Louisiana Tech Bulldogs",
-   "record": "9-3",
-   "short": "Louisiana Tech",
-   "teamId": "2348"
-  },
-  "confidence": 50,
-  "espnId": "401869954",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 48.5,
-   "home": 51.5
-  },
-  "home": {
-   "abbr": "GASO",
-   "form": "WWWWW",
-   "name": "Georgia Southern Eagles",
-   "record": "8-4",
-   "short": "GA Southern",
-   "teamId": "290"
-  },
-  "id": "ncaaf-401869954",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401869954",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "+105",
-   "mlAwayOpen": "-105",
-   "mlHome": "-125",
-   "mlHomeOpen": "-115",
-   "provider": "DraftKings",
-   "spread": "GASO -1.5",
-   "spreadOpen": "GASO -1.5",
-   "total": "52.5",
-   "totalOpen": "50.5"
-  },
-  "pick": "Pass",
-  "reason": "GASO about 53% no-vig at -125; no edge worth a pick.",
-  "risks": [],
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 1,
-  "start": "2026-11-28T17:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Allen E. Paulson Stadium, Statesboro"
- },
  "ncaaf-401869959": {
   "_lastPick": "UL ML (-198)",
   "away": {
@@ -4846,61 +4176,6 @@
   "state": "in",
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "Center Parc Stadium, Atlanta"
- },
- "ncaaf-401870804": {
-  "away": {
-   "abbr": "KENN",
-   "form": "WWWWL",
-   "name": "Kennesaw State Owls",
-   "record": "5-6",
-   "short": "Kennesaw St",
-   "teamId": "338"
-  },
-  "confidence": 57,
-  "espnId": "401870804",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 58.5,
-   "home": 41.5
-  },
-  "home": {
-   "abbr": "WKU",
-   "form": "LWLLW",
-   "name": "Western Kentucky Hilltoppers",
-   "record": "4-7",
-   "short": "Western KY",
-   "teamId": "98"
-  },
-  "id": "ncaaf-401870804",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401870804",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "-170",
-   "mlAwayOpen": "-118",
-   "mlHome": "+142",
-   "mlHomeOpen": "-102",
-   "provider": "DraftKings",
-   "spread": "KENN -3.5",
-   "spreadOpen": "KENN -1.5",
-   "total": "53.5",
-   "totalOpen": "53.5"
-  },
-  "pick": "Pass",
-  "reason": "KENN about 60% no-vig at -170; no edge worth a pick.",
-  "risks": [],
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 1,
-  "start": "2026-11-28T18:00Z",
-  "state": "in",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Houchens Industries-L.T. Smith Stadium, Bowling Green"
  },
  "ncaaf-401871062": {
   "away": {
@@ -5131,122 +4406,6 @@
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "Johnny \"Red\" Floyd Stadium, Murfreesboro"
  },
- "ncaaf-401871102": {
-  "_lastPick": "MRSH ML (-245)",
-  "away": {
-   "abbr": "MRSH",
-   "form": "WLLWW",
-   "name": "Marshall Thundering Herd",
-   "record": "7-5",
-   "short": "Marshall",
-   "teamId": "276"
-  },
-  "confidence": 64,
-  "espnId": "401871102",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 65.9,
-   "home": 34.1
-  },
-  "home": {
-   "abbr": "ULM",
-   "form": "LLWLW",
-   "name": "UL Monroe Warhawks",
-   "record": "2-10",
-   "short": "UL Monroe",
-   "teamId": "2433"
-  },
-  "id": "ncaaf-401871102",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401871102",
-  "market": "Moneyline",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "-245",
-   "mlAwayOpen": "-175",
-   "mlHome": "+200",
-   "mlHomeOpen": "+145",
-   "provider": "DraftKings",
-   "spread": "MRSH -6.5",
-   "spreadOpen": "MRSH -4",
-   "total": "51.5",
-   "totalOpen": "49.5"
-  },
-  "pick": "MRSH ML (-245)",
-  "reason": "MRSH are about 68% no-vig at -245; ESPN's model has 66%. For: line moved toward MRSH (-175 → -245).",
-  "risks": [],
-  "side": "away",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 2,
-  "start": "2026-11-28T18:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Malone Stadium, Monroe"
- },
- "ncaaf-401871103": {
-  "_lastPick": "ODU ML (-218)",
-  "away": {
-   "abbr": "USM",
-   "form": "LLLWW",
-   "name": "Southern Miss Golden Eagles",
-   "record": "4-8",
-   "short": "Southern Miss",
-   "teamId": "2572"
-  },
-  "confidence": 62,
-  "espnId": "401871103",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 36.7,
-   "home": 63.3
-  },
-  "home": {
-   "abbr": "ODU",
-   "form": "LWLLL",
-   "name": "Old Dominion Monarchs",
-   "record": "3-9",
-   "short": "Old Dominion",
-   "teamId": "295"
-  },
-  "id": "ncaaf-401871103",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401871103",
-  "market": "Moneyline",
-  "news": [
-   "Sources: Kentucky, trying to snap losing streak, without RB Baxter vs. Cards",
-   "No. 13 Iowa waits for Big Ten, CFP fates after cruising by Nebraska",
-   "Texas 'not perfect' but finds way again at Texas A&M, earns SEC title shot"
-  ],
-  "odds": {
-   "mlAway": "+180",
-   "mlAwayOpen": "+150",
-   "mlHome": "-218",
-   "mlHomeOpen": "-180",
-   "provider": "DraftKings",
-   "spread": "ODU -5.5",
-   "spreadOpen": "ODU -4.5",
-   "total": "48.5",
-   "totalOpen": "50.5"
-  },
-  "pick": "ODU ML (-218)",
-  "reason": "ODU are about 66% no-vig at -218; ESPN's model has 63%. For: line moved toward ODU (-180 → -218).",
-  "risks": [],
-  "side": "home",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 2,
-  "start": "2026-11-28T18:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "S.B. Ballard Stadium, Norfolk"
- },
  "nfl-401873084": {
   "_lastPick": "MIN ML (-288)",
   "away": {
@@ -5375,7 +4534,7 @@
   "sport": "nfl",
   "stars": 4,
   "start": "2026-11-29T18:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "U.S. Bank Stadium, Minneapolis"
  },
@@ -5507,27 +4666,26 @@
   "sport": "nfl",
   "stars": 5,
   "start": "2026-11-29T18:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Reliant Stadium, Houston"
  },
  "nfl-401873086": {
-  "_lastPick": "CLE ML (-286)",
+  "_lastPick": "CLE ML (-254)",
   "away": {
    "abbr": "LV",
    "form": "LLLWL",
    "injuries": [
     "Darrell Luter Jr. (CB) – Out, Knee",
     "Jackson Powers-Johnson (G) – Injured Reserve, Achilles",
-    "Tim Keenan III (DT) – Injured Reserve, Knee",
-    "Adam Butler (DT) – Out, Concussion"
+    "Tim Keenan III (DT) – Injured Reserve, Knee"
    ],
    "name": "Las Vegas Raiders",
    "record": "4-7",
    "short": "Raiders",
    "teamId": "13"
   },
-  "confidence": 66,
+  "confidence": 65,
   "espnId": "401873086",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -5570,13 +4728,6 @@
      "pos": "DT",
      "stale": false,
      "status": "Injured Reserve"
-    },
-    {
-     "detail": "Concussion",
-     "player": "Adam Butler",
-     "pos": "DT",
-     "stale": false,
-     "status": "Out"
     }
    ],
    "home": [
@@ -5607,23 +4758,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873086",
   "market": "Moneyline",
   "news": [
-   "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks",
-   "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
-   "Patriots star WR A.J. Brown placed on IR in latest setback"
+   "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker",
+   "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+   "2027 NFL draft questions, latest intel, risers, CFB standouts"
   ],
   "odds": {
-   "mlAway": "+234",
+   "mlAway": "+210",
    "mlAwayOpen": "+110",
-   "mlHome": "-286",
+   "mlHome": "-254",
    "mlHomeOpen": "-130",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "CLE -6",
    "spreadOpen": "CLE -2.5",
-   "total": "38.5",
+   "total": "37.5",
    "totalOpen": "39.5"
   },
-  "pick": "CLE ML (-286)",
-  "reason": "CLE are about 71% no-vig at -286; ESPN's model has 67%. For: line moved toward CLE (-130 → -286).",
+  "pick": "CLE ML (-254)",
+  "reason": "CLE are about 69% no-vig at -254; ESPN's model has 67%. For: line moved toward CLE (-130 → -254).",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -5631,7 +4782,7 @@
   "stars": 2,
   "start": "2026-11-30T01:20Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Huntington Bank Field, Cleveland"
  },
  "nfl-401873087": {
@@ -5738,7 +4889,7 @@
   "sport": "nfl",
   "stars": 3,
   "start": "2026-11-29T18:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Paycor Stadium, Cincinnati"
  },
@@ -5864,7 +5015,7 @@
   "sport": "nfl",
   "stars": 1,
   "start": "2026-11-29T18:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Lucas Oil Stadium, Indianapolis"
  },
@@ -5994,7 +5145,7 @@
   "sport": "nfl",
   "stars": 3,
   "start": "2026-11-29T18:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Hard Rock Stadium, Miami Gardens"
  },
@@ -6126,7 +5277,7 @@
   "sport": "nfl",
   "stars": 3,
   "start": "2026-11-29T18:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "EverBank Stadium, Jacksonville"
  },
@@ -6158,8 +5309,8 @@
    "abbr": "SF",
    "form": "WWWLW",
    "injuries": [
-    "Jordan Watkins (WR) – Out, Groin",
     "Brock Purdy (QB) – Out, Ankle",
+    "Jordan Watkins (WR) – Out, Groin",
     "Colton McKivitz (OT) – Injured Reserve, Ankle"
    ],
    "name": "San Francisco 49ers",
@@ -6208,16 +5359,16 @@
    ],
    "home": [
     {
-     "detail": "Groin",
-     "player": "Jordan Watkins",
-     "pos": "WR",
+     "detail": "Ankle",
+     "player": "Brock Purdy",
+     "pos": "QB",
      "stale": false,
      "status": "Out"
     },
     {
-     "detail": "Ankle",
-     "player": "Brock Purdy",
-     "pos": "QB",
+     "detail": "Groin",
+     "player": "Jordan Watkins",
+     "pos": "WR",
      "stale": false,
      "status": "Out"
     },
@@ -6234,23 +5385,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873091",
   "market": null,
   "news": [
-   "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks",
-   "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
-   "Patriots star WR A.J. Brown placed on IR in latest setback"
+   "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker",
+   "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+   "2027 NFL draft questions, latest intel, risers, CFB standouts"
   ],
   "odds": {
-   "mlAway": "-123",
+   "mlAway": "-120",
    "mlAwayOpen": "-108",
-   "mlHome": "+104",
+   "mlHome": "+101",
    "mlHomeOpen": "-112",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "SEA -1.5",
    "spreadOpen": "SF -1.5",
-   "total": "41.5",
+   "total": "40.5",
    "totalOpen": "46.5"
   },
   "pick": "Pass",
-  "reason": "SEA about 53% no-vig at -123; no edge worth a pick.",
+  "reason": "SEA about 52% no-vig at -120; no edge worth a pick.",
   "risks": [],
   "side": null,
   "slug": "nfl",
@@ -6258,11 +5409,11 @@
   "stars": 1,
   "start": "2026-11-29T21:25Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Levi's Stadium, Santa Clara"
  },
  "nfl-401873092": {
-  "_lastPick": "WSH ML (-327)",
+  "_lastPick": "WSH ML (-313)",
   "away": {
    "abbr": "WSH",
    "form": "WWLWL",
@@ -6275,7 +5426,7 @@
    "short": "Commanders",
    "teamId": "28"
   },
-  "confidence": 69,
+  "confidence": 68,
   "espnId": "401873092",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -6327,13 +5478,6 @@
      "pos": "DT",
      "stale": true,
      "status": "Injured Reserve"
-    },
-    {
-     "detail": "Foot",
-     "player": "Jeremy McNichols",
-     "pos": "RB",
-     "stale": true,
-     "status": "Injured Reserve"
     }
    ],
    "home": [
@@ -6371,25 +5515,25 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873092",
   "market": "Moneyline",
   "news": [
-   "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks",
-   "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
-   "Patriots star WR A.J. Brown placed on IR in latest setback"
+   "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker",
+   "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+   "2027 NFL draft questions, latest intel, risers, CFB standouts"
   ],
   "odds": {
-   "mlAway": "-327",
+   "mlAway": "-313",
    "mlAwayOpen": "-218",
-   "mlHome": "+265",
+   "mlHome": "+254",
    "mlHomeOpen": "+180",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "WSH -6.5",
    "spreadOpen": "WSH -4.5",
-   "total": "41.5",
+   "total": "42.5",
    "totalOpen": "47.5"
   },
-  "pick": "WSH ML (-327)",
-  "reason": "WSH are about 74% no-vig at -327; ESPN's model has 64%. For: line moved toward WSH (-218 → -327); ARI QB Carson Beck out.",
+  "pick": "WSH ML (-313)",
+  "reason": "WSH are about 73% no-vig at -313; ESPN's model has 64%. For: line moved toward WSH (-218 → -313); ARI QB Carson Beck out.",
   "risks": [
-   "ESPN model only 64% vs market 74%"
+   "ESPN model only 64% vs market 73%"
   ],
   "side": "away",
   "slug": "nfl",
@@ -6397,7 +5541,7 @@
   "stars": 2,
   "start": "2026-11-29T21:25Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "State Farm Stadium, Glendale"
  },
  "nfl-401873093": {
@@ -6463,36 +5607,36 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873093",
   "news": [
-   "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks",
-   "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
-   "Patriots star WR A.J. Brown placed on IR in latest setback"
+   "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker",
+   "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+   "2027 NFL draft questions, latest intel, risers, CFB standouts"
   ],
   "odds": {
-   "mlAway": "-174",
+   "mlAway": "-178",
    "mlAwayOpen": "+114",
-   "mlHome": "+146",
+   "mlHome": "+150",
    "mlHomeOpen": "-135",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "NE -3",
    "spreadOpen": "LAC -2.5",
-   "total": "35.5",
+   "total": "36.5",
    "totalOpen": "45.5"
   },
   "pick": "Pass",
-  "reason": "NE about 61% no-vig at -174; no edge worth a pick.",
+  "reason": "NE about 62% no-vig at -178; no edge worth a pick.",
   "risks": [
-   "ESPN model only 43% vs market 61%"
+   "ESPN model only 43% vs market 62%"
   ],
   "slug": "nfl",
   "sport": "nfl",
   "stars": 1,
   "start": "2026-11-29T21:05Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "SoFi Stadium, Inglewood"
  },
  "nfl-401873094": {
-  "_lastPick": "TB ML (-166)",
+  "_lastPick": "TB ML (-170)",
   "away": {
    "abbr": "CAR",
    "form": "WWLLL",
@@ -6588,23 +5732,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873094",
   "market": "Moneyline",
   "news": [
-   "NFL Week 12 uniforms: Rams debut alternates, Cowboys rock Thanksgiving throwbacks",
-   "Bengals activate WR Andrei Iosivas from IR after missing 8 games",
-   "Patriots star WR A.J. Brown placed on IR in latest setback"
+   "Andy Reid: Chiefs benching struggling Harrison Butker in favor of Justin Tucker",
+   "Week 12 NFL highlights: Best plays, moments, touchdowns, more",
+   "2027 NFL draft questions, latest intel, risers, CFB standouts"
   ],
   "odds": {
-   "mlAway": "+140",
+   "mlAway": "+143",
    "mlAwayOpen": "+160",
-   "mlHome": "-166",
+   "mlHome": "-170",
    "mlHomeOpen": "-192",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "TB -3",
    "spreadOpen": "TB -3.5",
    "total": "43.5",
    "totalOpen": "44.5"
   },
-  "pick": "TB ML (-166)",
-  "reason": "TB are about 60% no-vig at -166; ESPN's model has 67%. For: ESPN model 67% vs market 60%.",
+  "pick": "TB ML (-170)",
+  "reason": "TB are about 60% no-vig at -170; ESPN's model has 67%. For: ESPN model 67% vs market 60%.",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -6612,7 +5756,7 @@
   "stars": 2,
   "start": "2026-12-01T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Raymond James Stadium, Tampa"
  },
  "soccer-401874769": {
@@ -6647,13 +5791,13 @@
    "Lazio are top of Serie A despite playing without their fans"
   ],
   "odds": {
-   "mlAway": "+1000",
+   "mlAway": "+850",
    "mlAwayOpen": "+800",
-   "mlDraw": "+600",
-   "mlHome": "-550",
+   "mlDraw": "+500",
+   "mlHome": "-425",
    "mlHomeOpen": "-475",
    "provider": "DraftKings",
-   "spread": "ROMA -550",
+   "spread": "ROMA -425",
    "spreadOpen": "ROMA -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
@@ -6666,63 +5810,9 @@
   "sport": "soccer",
   "stars": 2,
   "start": "2026-11-29T17:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Olimpico, Roma"
- },
- "soccer-401874826": {
-  "away": {
-   "abbr": "LAZ",
-   "form": "WDWWW",
-   "name": "Lazio",
-   "record": "11-2-0",
-   "short": "Lazio",
-   "teamId": "112"
-  },
-  "confidence": 39,
-  "espnId": "401874826",
-  "espnLeague": "ita.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "TOR",
-   "form": "LDLLW",
-   "name": "Torino",
-   "record": "4-2-7",
-   "short": "Torino",
-   "teamId": "239"
-  },
-  "id": "soccer-401874826",
-  "league": "Serie A",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401874826",
-  "news": [
-   "Cesc Fàbregas plays down Barcelona links, pledges immediate future to Como",
-   "Transfer rumors, news: Arsenal, Newcastle eye Inter's Pio Esposito",
-   "Lazio are top of Serie A despite playing without their fans"
-  ],
-  "odds": {
-   "mlAway": "+115",
-   "mlAwayOpen": "-105",
-   "mlDraw": "+230",
-   "mlHome": "+215",
-   "mlHomeOpen": "+250",
-   "provider": "DraftKings",
-   "spread": "LAZ +115",
-   "spreadOpen": "LAZ -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Pass",
-  "reason": "Lazio about 43% no-vig at +115; no edge worth a pick.",
-  "risks": [
-   "line drifted away (-105 → +115)"
-  ],
-  "slug": "ita.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T17:00Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Stadio Olimpico Grande Torino, Torino"
  },
  "soccer-401874977": {
   "_lastPick": "Inter Milan ML (-370)",
@@ -6784,7 +5874,7 @@
    "abbr": "NAP",
    "form": "DWDLL",
    "name": "Napoli",
-   "record": "5-3-4",
+   "record": "5-4-4",
    "short": "Napoli",
    "teamId": "114"
   },
@@ -6796,7 +5886,7 @@
    "abbr": "SAS",
    "form": "LLLLL",
    "name": "Sassuolo",
-   "record": "2-2-8",
+   "record": "2-3-8",
    "short": "Sassuolo",
    "teamId": "3997"
   },
@@ -6827,7 +5917,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T14:00Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Mapei Stadium, Reggio Emilia"
  },
@@ -6880,7 +5970,7 @@
   "stars": 1,
   "start": "2026-11-29T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Giuseppe Sinigaglia, Como"
  },
  "soccer-401875019": {
@@ -6892,7 +5982,7 @@
    "short": "Milan",
    "teamId": "103"
   },
-  "confidence": 53,
+  "confidence": 52,
   "espnId": "401875019",
   "espnLeague": "ita.1",
   "espnSport": "soccer",
@@ -6913,26 +6003,26 @@
    "Lazio are top of Serie A despite playing without their fans"
   ],
   "odds": {
-   "mlAway": "-145",
+   "mlAway": "-140",
    "mlAwayOpen": "-160",
-   "mlDraw": "+275",
-   "mlHome": "+360",
+   "mlDraw": "+265",
+   "mlHome": "+350",
    "mlHomeOpen": "+360",
    "provider": "DraftKings",
-   "spread": "MIL -145",
+   "spread": "MIL -140",
    "spreadOpen": "MIL -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Milan about 55% no-vig at -145; no edge worth a pick.",
+  "reason": "Milan about 54% no-vig at -140; no edge worth a pick.",
   "risks": [],
   "slug": "ita.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-30T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Unipol Domus, Cagliari"
  },
  "soccer-401875031": {
@@ -6987,61 +6077,6 @@
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Stadio Friuli, Udine"
  },
- "soccer-401875081": {
-  "_lastPick": "Frosinone ML (-270)",
-  "away": {
-   "abbr": "PAR",
-   "form": "LLWDL",
-   "name": "Parma",
-   "record": "2-2-8",
-   "short": "Parma",
-   "teamId": "115"
-  },
-  "confidence": 64,
-  "espnId": "401875081",
-  "espnLeague": "ita.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "FRO",
-   "form": "LLWWD",
-   "name": "Frosinone",
-   "record": "6-2-4",
-   "short": "Frosinone",
-   "teamId": "4057"
-  },
-  "id": "soccer-401875081",
-  "league": "Serie A",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401875081",
-  "market": "Moneyline",
-  "news": [
-   "Cesc Fàbregas plays down Barcelona links, pledges immediate future to Como",
-   "Transfer rumors, news: Arsenal, Newcastle eye Inter's Pio Esposito",
-   "Lazio are top of Serie A despite playing without their fans"
-  ],
-  "odds": {
-   "mlAway": "+550",
-   "mlAwayOpen": "+425",
-   "mlDraw": "+400",
-   "mlHome": "-270",
-   "mlHomeOpen": "-225",
-   "provider": "DraftKings",
-   "spread": "FRO -270",
-   "spreadOpen": "FRO -1.5",
-   "total": "3.5",
-   "totalOpen": "3.5"
-  },
-  "pick": "Frosinone ML (-270)",
-  "reason": "Frosinone are about 67% no-vig at -270.",
-  "risks": [],
-  "side": "home",
-  "slug": "ita.1",
-  "sport": "soccer",
-  "stars": 2,
-  "start": "2026-11-28T14:00Z",
-  "state": "pre",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Stadio Benito Stirpe, Frosinone"
- },
  "soccer-401875095": {
   "away": {
    "abbr": "ATA",
@@ -7091,7 +6126,7 @@
   "stars": 1,
   "start": "2026-11-30T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Via Del Mare, Lecce"
  },
  "soccer-401876386": {
@@ -7099,7 +6134,7 @@
    "abbr": "REN",
    "form": "LDLDL",
    "name": "Stade Rennais",
-   "record": "5-2-4",
+   "record": "5-2-5",
    "short": "Rennes",
    "teamId": "169"
   },
@@ -7111,7 +6146,7 @@
    "abbr": "TOU",
    "form": "DWLDW",
    "name": "Toulouse",
-   "record": "3-5-3",
+   "record": "4-5-3",
    "short": "Toulouse",
    "teamId": "179"
   },
@@ -7142,7 +6177,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T16:15Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Stadium Municipal de Toulouse, Toulouse"
  },
@@ -7278,31 +6313,31 @@
   "league": "Ligue 1",
   "link": "https://www.espn.com/soccer/match/_/gameId/401876389",
   "news": [
+   "Lens striker scores five goals in away game, matching Cristiano Ronaldo feat",
    "Senny Mayulu and Ousmane Dembélé strike as PSG ease past Lorient",
-   "Luis Enrique insists PSG won't 'start crying' over Doué, Kvaratskhelia injuries",
-   "Paris Saint-Germain drop one of this season's best kits in latest Jordan collab"
+   "Luis Enrique insists PSG won't 'start crying' over Doué, Kvaratskhelia injuries"
   ],
   "odds": {
-   "mlAway": "+210",
+   "mlAway": "+220",
    "mlAwayOpen": "+195",
-   "mlDraw": "+250",
-   "mlHome": "+130",
+   "mlDraw": "+245",
+   "mlHome": "+125",
    "mlHomeOpen": "+130",
    "provider": "DraftKings",
-   "spread": "LYON +130",
+   "spread": "LYON +125",
    "spreadOpen": "LYON -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Lyon about 42% no-vig at +130; no edge worth a pick.",
+  "reason": "Lyon about 42% no-vig at +125; no edge worth a pick.",
   "risks": [],
   "slug": "fra.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Groupama Stadium, Lyon"
  },
  "soccer-401876390": {
@@ -7414,7 +6449,7 @@
    "abbr": "OLM",
    "form": "WLWWW",
    "name": "Marseille",
-   "record": "6-0-5",
+   "record": "7-0-5",
    "short": "Marseille",
    "teamId": "176"
   },
@@ -7426,7 +6461,7 @@
    "abbr": "AUX",
    "form": "DLLDW",
    "name": "AJ Auxerre",
-   "record": "3-2-6",
+   "record": "3-2-7",
    "short": "Auxerre",
    "teamId": "172"
   },
@@ -7457,120 +6492,16 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T14:00Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Stade de l'Abbé-Deschamps, Auxerre"
- },
- "soccer-401876394": {
-  "away": {
-   "abbr": "RCL",
-   "form": "LDLLL",
-   "name": "Lens",
-   "record": "5-2-5",
-   "short": "Lens",
-   "teamId": "175"
-  },
-  "confidence": 53,
-  "espnId": "401876394",
-  "espnLeague": "fra.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "ANG",
-   "form": "LLLDL",
-   "name": "Angers",
-   "record": "2-2-8",
-   "short": "Angers",
-   "teamId": "7868"
-  },
-  "id": "soccer-401876394",
-  "league": "Ligue 1",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401876394",
-  "news": [
-   "Luis Enrique insists PSG won't 'start crying' over Doué, Kvaratskhelia injuries",
-   "Paris Saint-Germain drop one of this season's best kits in latest Jordan collab",
-   "PSG star Désiré Doué suffers 'serious' knee injury in win over Nice"
-  ],
-  "odds": {
-   "mlAway": "-145",
-   "mlAwayOpen": "-140",
-   "mlDraw": "+310",
-   "mlHome": "+370",
-   "mlHomeOpen": "+320",
-   "provider": "DraftKings",
-   "spread": "RCL -145",
-   "spreadOpen": "RCL -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Pass",
-  "reason": "Lens about 56% no-vig at -145; no edge worth a pick.",
-  "risks": [],
-  "slug": "fra.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T16:15Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Stade Raymond Kopa, Angers"
- },
- "soccer-401878752": {
-  "away": {
-   "abbr": "AVL",
-   "form": "LDDLD",
-   "name": "Aston Villa",
-   "record": "3-6-3",
-   "short": "Aston Villa",
-   "teamId": "362"
-  },
-  "confidence": 44,
-  "espnId": "401878752",
-  "espnLeague": "eng.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "IPS",
-   "form": "LLDDL",
-   "name": "Ipswich Town",
-   "record": "3-3-6",
-   "short": "Ipswich",
-   "teamId": "373"
-  },
-  "id": "soccer-401878752",
-  "league": "Premier League",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401878752",
-  "news": [
-   "Premier League live updates: Man United's Mauricio Pochettino seeking first win",
-   "Igor Jesus nets beauty against Cheslea",
-   "Transfer rumors, news: Manchester United's Bruno Fernandes still eyeing way out"
-  ],
-  "odds": {
-   "mlAway": "+105",
-   "mlAwayOpen": "+100",
-   "mlDraw": "+275",
-   "mlHome": "+240",
-   "mlHomeOpen": "+230",
-   "provider": "DraftKings",
-   "spread": "AVL +105",
-   "spreadOpen": "AVL -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Pass",
-  "reason": "Aston Villa about 47% no-vig at +105; no edge worth a pick.",
-  "risks": [],
-  "slug": "eng.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T17:30Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Portman Road, Ipswich"
  },
  "soccer-401878753": {
   "away": {
    "abbr": "MNC",
    "form": "DDLWL",
    "name": "Manchester City",
-   "record": "7-1-3",
+   "record": "7-2-3",
    "short": "Man City",
    "teamId": "382"
   },
@@ -7582,7 +6513,7 @@
    "abbr": "ARS",
    "form": "DDWWW",
    "name": "Arsenal",
-   "record": "9-1-1",
+   "record": "9-2-1",
    "short": "Arsenal",
    "teamId": "359"
   },
@@ -7613,7 +6544,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T16:30Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Emirates Stadium, London"
  },
@@ -7642,9 +6573,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879221",
   "news": [
-   "Transfer rumors, news: Manchester United eye move for defender Calvin Bassey",
-   "Burley: Man United players are weak",
-   "Leboeuf: There are no leaders stepping up at Chelsea"
+   "Timber salvages Arsenal point in feisty clash with Man City ",
+   "Premier League live updates: Arsenal draw Man City in top-of-the-table clash",
+   "Arsenal rescue draw, Man City denied a last-gasp penalty appeal"
   ],
   "odds": {
    "mlAway": "+200",
@@ -7666,7 +6597,7 @@
   "stars": 1,
   "start": "2026-12-01T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Coventry Building Society Arena, Coventry"
  },
  "soccer-401879224": {
@@ -7674,7 +6605,7 @@
    "abbr": "TOT",
    "form": "WLWWW",
    "name": "Tottenham Hotspur",
-   "record": "4-3-4",
+   "record": "5-3-4",
    "short": "Spurs",
    "teamId": "367"
   },
@@ -7686,7 +6617,7 @@
    "abbr": "SUN",
    "form": "DDWLL",
    "name": "Sunderland",
-   "record": "2-3-6",
+   "record": "2-3-7",
    "short": "Sunderland",
    "teamId": "366"
   },
@@ -7717,125 +6648,16 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T14:05Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Stadium of Light, Sunderland"
- },
- "soccer-401879226": {
-  "away": {
-   "abbr": "BRE",
-   "form": "WLWLD",
-   "name": "Brentford",
-   "record": "4-5-2",
-   "short": "Brentford",
-   "teamId": "337"
-  },
-  "confidence": 37,
-  "espnId": "401879226",
-  "espnLeague": "eng.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "MAN",
-   "form": "DLDWL",
-   "name": "Manchester United",
-   "record": "1-5-5",
-   "short": "Man Utd",
-   "teamId": "360"
-  },
-  "id": "soccer-401879226",
-  "league": "Premier League",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401879226",
-  "news": [
-   "Premier League live updates: Man United's Mauricio Pochettino seeking first win",
-   "Igor Jesus nets beauty against Cheslea",
-   "Transfer rumors, news: Manchester United's Bruno Fernandes still eyeing way out"
-  ],
-  "odds": {
-   "mlAway": "+190",
-   "mlAwayOpen": "+215",
-   "mlDraw": "+275",
-   "mlHome": "+130",
-   "mlHomeOpen": "+105",
-   "provider": "DraftKings",
-   "spread": "MAN +130",
-   "spreadOpen": "MAN -0.5",
-   "total": "3.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Pass",
-  "reason": "Man Utd about 42% no-vig at +130; no edge worth a pick.",
-  "risks": [
-   "line drifted away (+105 → +130)"
-  ],
-  "slug": "eng.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T15:00Z",
-  "state": "pre",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Old Trafford, Manchester"
- },
- "soccer-401879227": {
-  "_lastPick": "Leeds ML (-205)",
-  "away": {
-   "abbr": "COV",
-   "form": "WLWLL",
-   "name": "Coventry City",
-   "record": "4-0-7",
-   "short": "Coventry",
-   "teamId": "388"
-  },
-  "confidence": 61,
-  "espnId": "401879227",
-  "espnLeague": "eng.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "LEE",
-   "form": "WWLDD",
-   "name": "Leeds United",
-   "record": "4-5-2",
-   "short": "Leeds",
-   "teamId": "357"
-  },
-  "id": "soccer-401879227",
-  "league": "Premier League",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401879227",
-  "market": "Moneyline",
-  "news": [
-   "Premier League live updates: Man United's Mauricio Pochettino seeking first win",
-   "Igor Jesus nets beauty against Cheslea",
-   "Transfer rumors, news: Manchester United's Bruno Fernandes still eyeing way out"
-  ],
-  "odds": {
-   "mlAway": "+550",
-   "mlAwayOpen": "+400",
-   "mlDraw": "+350",
-   "mlHome": "-205",
-   "mlHomeOpen": "-165",
-   "provider": "DraftKings",
-   "spread": "LEE -205",
-   "spreadOpen": "LEE -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Leeds ML (-205)",
-  "reason": "Leeds are about 64% no-vig at -205. For: line moved toward Leeds (-165 → -205).",
-  "risks": [],
-  "side": "home",
-  "slug": "eng.1",
-  "sport": "soccer",
-  "stars": 2,
-  "start": "2026-11-28T15:00Z",
-  "state": "pre",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Elland Road, Leeds"
  },
  "soccer-401879228": {
   "away": {
    "abbr": "BOU",
    "form": "WWWWW",
    "name": "AFC Bournemouth",
-   "record": "5-3-3",
+   "record": "6-3-3",
    "short": "Bournemouth",
    "teamId": "349"
   },
@@ -7847,7 +6669,7 @@
    "abbr": "FUL",
    "form": "DDDLW",
    "name": "Fulham",
-   "record": "2-5-4",
+   "record": "2-5-5",
    "short": "Fulham",
    "teamId": "370"
   },
@@ -7878,7 +6700,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T14:05Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Craven Cottage, London"
  },
@@ -7939,7 +6761,7 @@
    "abbr": "HUL",
    "form": "WLDDL",
    "name": "Hull City",
-   "record": "3-5-3",
+   "record": "4-5-3",
    "short": "Hull",
    "teamId": "306"
   },
@@ -7951,7 +6773,7 @@
    "abbr": "CRY",
    "form": "WLLDL",
    "name": "Crystal Palace",
-   "record": "2-1-8",
+   "record": "2-1-9",
    "short": "C Palace",
    "teamId": "384"
   },
@@ -7984,7 +6806,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T14:05Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Selhurst Park, London"
  },
@@ -7994,7 +6816,7 @@
    "abbr": "NEW",
    "form": "DDLLW",
    "name": "Newcastle United",
-   "record": "3-4-4",
+   "record": "4-4-4",
    "short": "Newcastle",
    "teamId": "361"
   },
@@ -8006,7 +6828,7 @@
    "abbr": "BHA",
    "form": "WLWWW",
    "name": "Brighton & Hove Albion",
-   "record": "7-1-3",
+   "record": "7-1-4",
    "short": "Brighton",
    "teamId": "331"
   },
@@ -8039,16 +6861,71 @@
   "sport": "soccer",
   "stars": 2,
   "start": "2026-11-29T14:05Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "American Express Stadium, Falmer"
+ },
+ "soccer-401882698": {
+  "_lastPick": "Real Madrid ML (-220)",
+  "away": {
+   "abbr": "RMA",
+   "form": "LWWWW",
+   "name": "Real Madrid",
+   "record": "11-0-3",
+   "short": "Real Madrid",
+   "teamId": "86"
+  },
+  "confidence": 64,
+  "espnId": "401882698",
+  "espnLeague": "esp.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "RSO",
+   "form": "LLWDL",
+   "name": "Real Sociedad",
+   "record": "7-1-5",
+   "short": "Real Sociedad",
+   "teamId": "89"
+  },
+  "id": "soccer-401882698",
+  "league": "LaLiga",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401882698",
+  "market": "Moneyline",
+  "news": [
+   "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Barça",
+   "Moreno: Barcelona still make too many mistakes despite 5-1 win",
+   "Raphinha scores hat trick in Barcelona's win"
+  ],
+  "odds": {
+   "mlAway": "-220",
+   "mlAwayOpen": "-230",
+   "mlDraw": "+425",
+   "mlHome": "+500",
+   "mlHomeOpen": "+500",
+   "provider": "DraftKings",
+   "spread": "RMA -220",
+   "spreadOpen": "RMA -1.5",
+   "total": "3.5",
+   "totalOpen": "3.5"
+  },
+  "pick": "Real Madrid ML (-220)",
+  "reason": "Real Madrid are about 66% no-vig at -220. For: form LWWWW vs LLWDL.",
+  "risks": [],
+  "side": "away",
+  "slug": "esp.1",
+  "sport": "soccer",
+  "stars": 2,
+  "start": "2026-12-02T18:00Z",
+  "state": "pre",
+  "updatedAt": "2026-11-29T18:52:13Z",
+  "venue": "Reale Arena, San Sebastian"
  },
  "soccer-401882787": {
   "away": {
    "abbr": "OSA",
    "form": "WDLWL",
    "name": "Osasuna",
-   "record": "4-3-6",
+   "record": "4-4-6",
    "short": "Osasuna",
    "teamId": "97"
   },
@@ -8060,7 +6937,7 @@
    "abbr": "VAL",
    "form": "WWLWL",
    "name": "Valencia",
-   "record": "3-3-7",
+   "record": "3-4-7",
    "short": "Valencia",
    "teamId": "94"
   },
@@ -8091,7 +6968,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T13:00Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Mestalla Stadium, Manises"
  },
@@ -8120,12 +6997,12 @@
   "league": "LaLiga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401882788",
   "news": [
-   "José Mourinho defends Vinícius Júnior after difficult reception from Real Madrid fans",
-   "Did José Mourinho get the lineup wrong for Real Madrid?",
-   "Jude Bellingham sent off as Alavés halt Real Madrid's 10-game winning streak"
+   "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Barça",
+   "Moreno: Barcelona still make too many mistakes despite 5-1 win",
+   "Raphinha scores hat trick in Barcelona's win"
   ],
   "odds": {
-   "mlAway": "+235",
+   "mlAway": "+225",
    "mlAwayOpen": "+200",
    "mlDraw": "+255",
    "mlHome": "+115",
@@ -8144,7 +7021,7 @@
   "stars": 1,
   "start": "2026-11-29T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Reale Arena, San Sebastian"
  },
  "soccer-401882789": {
@@ -8202,58 +7079,6 @@
   "updatedAt": "2026-11-28T13:37:30Z",
   "venue": "Santiago Bernabéu, Madrid"
  },
- "soccer-401882790": {
-  "away": {
-   "abbr": "ATH",
-   "form": "LDWWW",
-   "name": "Athletic Club",
-   "record": "4-4-4",
-   "short": "Athletic",
-   "teamId": "93"
-  },
-  "confidence": 51,
-  "espnId": "401882790",
-  "espnLeague": "esp.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "MCF",
-   "form": "LLLWD",
-   "name": "Málaga",
-   "record": "0-5-8",
-   "short": "Málaga",
-   "teamId": "99"
-  },
-  "id": "soccer-401882790",
-  "league": "LaLiga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401882790",
-  "news": [
-   "Levante vs. Racing Santander - Game Highlights",
-   "Mourinho embarrasses his 'cousin' at Real Madrid press conference",
-   "Transfer rumors, news: Barça, Madrid jockey for position in Erling Haaland chase"
-  ],
-  "odds": {
-   "mlAway": "-130",
-   "mlAwayOpen": "-135",
-   "mlDraw": "+275",
-   "mlHome": "+370",
-   "mlHomeOpen": "+340",
-   "provider": "DraftKings",
-   "spread": "ATH -130",
-   "spreadOpen": "ATH -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Pass",
-  "reason": "Athletic about 54% no-vig at -130; no edge worth a pick.",
-  "risks": [],
-  "slug": "esp.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T15:15Z",
-  "state": "pre",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "La Rosaleda, Malaga"
- },
  "soccer-401882792": {
   "away": {
    "abbr": "GET",
@@ -8279,9 +7104,9 @@
   "league": "LaLiga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401882792",
   "news": [
-   "José Mourinho defends Vinícius Júnior after difficult reception from Real Madrid fans",
-   "Did José Mourinho get the lineup wrong for Real Madrid?",
-   "Jude Bellingham sent off as Alavés halt Real Madrid's 10-game winning streak"
+   "Flick in awe of Raphinha's 'hunger' after third hat trick of season for Barça",
+   "Moreno: Barcelona still make too many mistakes despite 5-1 win",
+   "Raphinha scores hat trick in Barcelona's win"
   ],
   "odds": {
    "mlAway": "+320",
@@ -8303,63 +7128,8 @@
   "stars": 1,
   "start": "2026-11-30T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "RCDE Stadium, Barcelona"
- },
- "soccer-401882793": {
-  "_lastPick": "Atlético ML (-200)",
-  "away": {
-   "abbr": "ATM",
-   "form": "WWLLW",
-   "name": "Atlético Madrid",
-   "record": "11-1-2",
-   "short": "Atlético",
-   "teamId": "1068"
-  },
-  "confidence": 61,
-  "espnId": "401882793",
-  "espnLeague": "esp.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "ELC",
-   "form": "DLLWW",
-   "name": "Elche",
-   "record": "2-5-7",
-   "short": "Elche",
-   "teamId": "3751"
-  },
-  "id": "soccer-401882793",
-  "league": "LaLiga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401882793",
-  "market": "Moneyline",
-  "news": [
-   "Levante vs. Racing Santander - Game Highlights",
-   "Mourinho embarrasses his 'cousin' at Real Madrid press conference",
-   "Transfer rumors, news: Barça, Madrid jockey for position in Erling Haaland chase"
-  ],
-  "odds": {
-   "mlAway": "-200",
-   "mlAwayOpen": "-180",
-   "mlDraw": "+350",
-   "mlHome": "+550",
-   "mlHomeOpen": "+425",
-   "provider": "DraftKings",
-   "spread": "ATM -200",
-   "spreadOpen": "ATM -0.5",
-   "total": "2.5",
-   "totalOpen": "3.5"
-  },
-  "pick": "Atlético ML (-200)",
-  "reason": "Atlético are about 64% no-vig at -200.",
-  "risks": [],
-  "side": "away",
-  "slug": "esp.1",
-  "sport": "soccer",
-  "stars": 2,
-  "start": "2026-11-28T17:30Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Estadio Martínez Valero, Elche"
  },
  "soccer-401882794": {
   "_lastPick": "Barcelona ML (-425)",
@@ -8367,7 +7137,7 @@
    "abbr": "BAR",
    "form": "WWWWW",
    "name": "Barcelona",
-   "record": "12-0-1",
+   "record": "13-0-1",
    "short": "Barcelona",
    "teamId": "83"
   },
@@ -8379,7 +7149,7 @@
    "abbr": "DEP",
    "form": "LDWWL",
    "name": "Deportivo",
-   "record": "3-6-4",
+   "record": "3-6-5",
    "short": "Deportivo",
    "teamId": "90"
   },
@@ -8412,7 +7182,7 @@
   "sport": "soccer",
   "stars": 3,
   "start": "2026-11-29T15:15Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Riazor, La Coruña"
  },
@@ -8446,13 +7216,13 @@
    "Jude Bellingham sent off as Alavés halt Real Madrid's 10-game winning streak"
   ],
   "odds": {
-   "mlAway": "+165",
+   "mlAway": "+185",
    "mlAwayOpen": "+150",
-   "mlDraw": "+245",
-   "mlHome": "+165",
+   "mlDraw": "+240",
+   "mlHome": "+150",
    "mlHomeOpen": "+165",
    "provider": "DraftKings",
-   "spread": "CEL +165",
+   "spread": "CEL +150",
    "spreadOpen": "VIL -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
@@ -8464,264 +7234,16 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T17:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Balaidos, Vigo"
- },
- "soccer-401882796": {
-  "away": {
-   "abbr": "RAY",
-   "form": "LLWWL",
-   "name": "Rayo Vallecano",
-   "record": "3-3-6",
-   "short": "Rayo",
-   "teamId": "101"
-  },
-  "confidence": 56,
-  "espnId": "401882796",
-  "espnLeague": "esp.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "BET",
-   "form": "WDWWL",
-   "name": "Real Betis",
-   "record": "8-3-2",
-   "short": "Betis",
-   "teamId": "244"
-  },
-  "id": "soccer-401882796",
-  "league": "LaLiga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401882796",
-  "news": [
-   "Levante vs. Racing Santander - Game Highlights",
-   "Mourinho embarrasses his 'cousin' at Real Madrid press conference",
-   "Transfer rumors, news: Barça, Madrid jockey for position in Erling Haaland chase"
-  ],
-  "odds": {
-   "mlAway": "+425",
-   "mlAwayOpen": "+450",
-   "mlDraw": "+340",
-   "mlHome": "-175",
-   "mlHomeOpen": "-195",
-   "provider": "DraftKings",
-   "spread": "BET -175",
-   "spreadOpen": "BET -1.5",
-   "total": "3.5",
-   "totalOpen": "3.5"
-  },
-  "pick": "Pass",
-  "reason": "Betis about 59% no-vig at -165; no edge worth a pick.",
-  "risks": [],
-  "slug": "esp.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T13:00Z",
-  "state": "in",
-  "updatedAt": "2026-11-28T04:40:07Z",
-  "venue": "Estadio La Cartuja, Sevilla"
- },
- "soccer-401884719": {
-  "away": {
-   "abbr": "S04",
-   "form": "DLLLD",
-   "name": "Schalke 04",
-   "record": "1-4-5",
-   "short": "Schalke",
-   "teamId": "133"
-  },
-  "confidence": 31,
-  "espnId": "401884719",
-  "espnLeague": "ger.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "SCP",
-   "form": "LWDDL",
-   "name": "SC Paderborn 07",
-   "record": "2-4-4",
-   "short": "Paderborn",
-   "teamId": "3307"
-  },
-  "id": "soccer-401884719",
-  "league": "Bundesliga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401884719",
-  "news": [
-   "Borussia Dortmund vs. Bayer Leverkusen: TV channel, kick-off time (Sun Nov. 29)",
-   "Vincent Kompany dismisses talk of Bayern unrest amid Jamal Musiala controversy",
-   "Joshua Kimmich blasts Bayern Munich over Jamal Musiala treatment: 'Absolute no-go'"
-  ],
-  "odds": {
-   "mlAway": "+155",
-   "mlAwayOpen": "+170",
-   "mlDraw": "+240",
-   "mlHome": "+155",
-   "mlHomeOpen": "+130",
-   "provider": "DraftKings",
-   "spread": "SCP +155",
-   "spreadOpen": "SCP -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Pass",
-  "reason": "Paderborn about 36% no-vig at +155; no edge worth a pick.",
-  "risks": [
-   "line drifted away (+130 → +155)"
-  ],
-  "slug": "ger.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T14:30Z",
-  "state": "pre",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Home Deluxe Arena, Paderborn"
- },
- "soccer-401884721": {
-  "away": {
-   "abbr": "ELV",
-   "form": "LLWLL",
-   "name": "SV Elversberg",
-   "record": "4-1-5",
-   "short": "Elversberg",
-   "teamId": "10388"
-  },
-  "confidence": 44,
-  "espnId": "401884721",
-  "espnLeague": "ger.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "KOE",
-   "form": "DLDWD",
-   "name": "FC Cologne",
-   "record": "2-4-4",
-   "short": "Cologne",
-   "teamId": "122"
-  },
-  "id": "soccer-401884721",
-  "league": "Bundesliga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401884721",
-  "news": [
-   "Borussia Dortmund vs. Bayer Leverkusen: TV channel, kick-off time (Sun Nov. 29)",
-   "Vincent Kompany dismisses talk of Bayern unrest amid Jamal Musiala controversy",
-   "Joshua Kimmich blasts Bayern Munich over Jamal Musiala treatment: 'Absolute no-go'"
-  ],
-  "odds": {
-   "mlAway": "+245",
-   "mlAwayOpen": "+225",
-   "mlDraw": "+260",
-   "mlHome": "-105",
-   "mlHomeOpen": "-110",
-   "provider": "DraftKings",
-   "spread": "KOE -105",
-   "spreadOpen": "KOE -0.5",
-   "total": "2.5",
-   "totalOpen": "3.5"
-  },
-  "pick": "Pass",
-  "reason": "Cologne about 47% no-vig at -105; no edge worth a pick.",
-  "risks": [],
-  "slug": "ger.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T14:30Z",
-  "state": "pre",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "RheinEnergieStadion, Cologne"
- },
- "soccer-401884722": {
-  "away": {
-   "abbr": "MUN",
-   "name": "Bayern Munich",
-   "record": "6-4-0",
-   "short": "Bayern",
-   "teamId": "132"
-  },
-  "espnId": "401884722",
-  "espnLeague": "ger.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "HSV",
-   "name": "Hamburg SV",
-   "record": "4-0-6",
-   "short": "Hamburg",
-   "teamId": "127"
-  },
-  "id": "soccer-401884722",
-  "league": "Bundesliga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401884722",
-  "odds": {
-   "provider": "DraftKings"
-  },
-  "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
-  "risks": [],
-  "slug": "ger.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T14:30Z",
-  "state": "pre",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Volksparkstadion, Hamburg Norderstedt"
- },
- "soccer-401884723": {
-  "_lastPick": "Mainz ML (-220)",
-  "away": {
-   "abbr": "FCU",
-   "form": "LLLDL",
-   "name": "1. FC Union Berlin",
-   "record": "1-4-5",
-   "short": "Union Berlin",
-   "teamId": "598"
-  },
-  "confidence": 60,
-  "espnId": "401884723",
-  "espnLeague": "ger.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "M05",
-   "form": "LLLLL",
-   "name": "Mainz",
-   "record": "3-1-6",
-   "short": "Mainz",
-   "teamId": "2950"
-  },
-  "id": "soccer-401884723",
-  "league": "Bundesliga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401884723",
-  "market": "Moneyline",
-  "news": [
-   "Borussia Dortmund vs. Bayer Leverkusen: TV channel, kick-off time (Sun Nov. 29)",
-   "Vincent Kompany dismisses talk of Bayern unrest amid Jamal Musiala controversy",
-   "Joshua Kimmich blasts Bayern Munich over Jamal Musiala treatment: 'Absolute no-go'"
-  ],
-  "odds": {
-   "mlAway": "+475",
-   "mlAwayOpen": "+425",
-   "mlDraw": "+350",
-   "mlHome": "-220",
-   "mlHomeOpen": "-220",
-   "provider": "DraftKings",
-   "spread": "M05 -220",
-   "spreadOpen": "M05 -1.5",
-   "total": "3.5",
-   "totalOpen": "3.5"
-  },
-  "pick": "Mainz ML (-220)",
-  "reason": "Mainz are about 63% no-vig at -220.",
-  "risks": [],
-  "side": "home",
-  "slug": "ger.1",
-  "sport": "soccer",
-  "stars": 2,
-  "start": "2026-11-28T14:30Z",
-  "state": "pre",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "MEWA ARENA, Mainz"
  },
  "soccer-401884724": {
   "away": {
    "abbr": "RBL",
    "form": "WWLWL",
    "name": "RB Leipzig",
-   "record": "7-0-3",
+   "record": "7-1-3",
    "short": "RB Leipzig",
    "teamId": "11420"
   },
@@ -8733,7 +7255,7 @@
    "abbr": "SCF",
    "form": "WWWWW",
    "name": "SC Freiburg",
-   "record": "7-1-2",
+   "record": "7-2-2",
    "short": "Freiburg",
    "teamId": "126"
   },
@@ -8766,7 +7288,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T14:30Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Europa-Park Stadion, Freiburg im Breisgau"
  },
@@ -8775,7 +7297,7 @@
    "abbr": "FCA",
    "form": "WLLWD",
    "name": "FC Augsburg",
-   "record": "3-3-4",
+   "record": "4-3-4",
    "short": "Augsburg",
    "teamId": "3841"
   },
@@ -8787,7 +7309,7 @@
    "abbr": "TSG",
    "form": "WLWDL",
    "name": "TSG Hoffenheim",
-   "record": "4-0-6",
+   "record": "4-0-7",
    "short": "Hoffenheim",
    "teamId": "7911"
   },
@@ -8820,63 +7342,9 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T16:30Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "PreZero Arena, Sinsheim"
- },
- "soccer-401884726": {
-  "away": {
-   "abbr": "SGE",
-   "form": "WDWWL",
-   "name": "Eintracht Frankfurt",
-   "record": "4-4-3",
-   "short": "Frankfurt",
-   "teamId": "125"
-  },
-  "confidence": 47,
-  "espnId": "401884726",
-  "espnLeague": "ger.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "VFB",
-   "form": "LDWLW",
-   "name": "VfB Stuttgart",
-   "record": "4-2-5",
-   "short": "Stuttgart",
-   "teamId": "134"
-  },
-  "id": "soccer-401884726",
-  "league": "Bundesliga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401884726",
-  "news": [
-   "Borussia Dortmund vs. Bayer Leverkusen: TV channel, kick-off time (Sun Nov. 29)",
-   "Vincent Kompany dismisses talk of Bayern unrest amid Jamal Musiala controversy",
-   "Joshua Kimmich blasts Bayern Munich over Jamal Musiala treatment: 'Absolute no-go'"
-  ],
-  "odds": {
-   "mlAway": "+255",
-   "mlAwayOpen": "+285",
-   "mlDraw": "+330",
-   "mlHome": "-130",
-   "mlHomeOpen": "-160",
-   "provider": "DraftKings",
-   "spread": "VFB -130",
-   "spreadOpen": "VFB -0.5",
-   "total": "3.5",
-   "totalOpen": "3.5"
-  },
-  "pick": "Pass",
-  "reason": "Stuttgart about 52% no-vig at -130; no edge worth a pick.",
-  "risks": [
-   "line drifted away (-160 → -130)"
-  ],
-  "slug": "ger.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T17:30Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "MHPArena, Stuttgart"
  },
  "soccer-401884727": {
   "away": {
@@ -8908,13 +7376,13 @@
    "Borussia Dortmund vs. Bayer Leverkusen: TV channel, kick-off time (Sun Nov. 29)"
   ],
   "odds": {
-   "mlAway": "+195",
+   "mlAway": "+205",
    "mlAwayOpen": "+185",
    "mlDraw": "+280",
-   "mlHome": "+110",
+   "mlHome": "+105",
    "mlHomeOpen": "+105",
    "provider": "DraftKings",
-   "spread": "DOR +110",
+   "spread": "DOR +105",
    "spreadOpen": "DOR -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
@@ -8926,7 +7394,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-29T18:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-11-29T10:40:08Z",
   "venue": "Signal Iduna Park, Aue"
  },
@@ -8977,7 +7445,7 @@
   "stars": 1,
   "start": "2026-11-30T01:07Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Estadio Akron, Guadalajara"
  },
  "soccer-401931996": {
@@ -9086,7 +7554,7 @@
    "short": "León",
    "teamId": "228"
   },
-  "confidence": 54,
+  "confidence": 53,
   "espnId": "401932000",
   "espnLeague": "mex.1",
   "espnSport": "soccer",
@@ -9104,26 +7572,26 @@
    "Liga MX Apertura playoff preview: Will Cruz Azul win back-to-back titles?"
   ],
   "odds": {
-   "mlAway": "+340",
+   "mlAway": "+330",
    "mlAwayOpen": "+340",
    "mlDraw": "+310",
-   "mlHome": "-145",
+   "mlHome": "-140",
    "mlHomeOpen": "-145",
    "provider": "DraftKings",
-   "spread": "CAZ -145",
+   "spread": "CAZ -140",
    "spreadOpen": "CAZ -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Cruz Azul about 56% no-vig at -145; no edge worth a pick.",
+  "reason": "Cruz Azul about 55% no-vig at -140; no edge worth a pick.",
   "risks": [],
   "slug": "mex.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-11-30T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-11-29T10:40:08Z",
+  "updatedAt": "2026-11-29T18:52:13Z",
   "venue": "Estadio Banorte, Mexico City"
  },
  "soccer-401933721": {
@@ -9384,55 +7852,5 @@
   "state": "in",
   "updatedAt": "2026-11-28T21:19:00Z",
   "venue": "BMO Stadium, Los Angeles, California"
- },
- "soccer-401933737": {
-  "away": {
-   "abbr": "CHI",
-   "form": "LLWDW",
-   "name": "Chicago Fire FC",
-   "short": "Chicago",
-   "teamId": "182"
-  },
-  "confidence": 36,
-  "espnId": "401933737",
-  "espnLeague": "usa.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "CLT",
-   "form": "WDWWL",
-   "name": "Charlotte FC",
-   "short": "Charlotte",
-   "teamId": "21300"
-  },
-  "id": "soccer-401933737",
-  "league": "MLS",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401933737",
-  "news": [
-   "Lionel Messi, Inter Miami's failure to retain MLS Cup due to lack of identity",
-   "Every eliminated MLS team: What worked and what didn't in 2026, what needs improving in 2027?",
-   "Real Salt Lake vs. Vancouver Whitecaps - Game Highlights"
-  ],
-  "odds": {
-   "mlAway": "+135",
-   "mlAwayOpen": "+125",
-   "mlDraw": "+270",
-   "mlHome": "+160",
-   "mlHomeOpen": "+170",
-   "provider": "DraftKings",
-   "spread": "CHI +135",
-   "spreadOpen": "CHI -0.5",
-   "total": "3.5",
-   "totalOpen": "3.5"
-  },
-  "pick": "Pass",
-  "reason": "Chicago about 39% no-vig at +135; no edge worth a pick.",
-  "risks": [],
-  "slug": "usa.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-11-28T17:30Z",
-  "state": "post",
-  "updatedAt": "2026-11-28T13:37:30Z",
-  "venue": "Bank of America Stadium, Charlotte, North Carolina"
  }
 }
