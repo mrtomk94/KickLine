@@ -1,0 +1,132 @@
+{
+ "id": "nfl-401873087",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-11-29T18:00Z",
+ "home": {
+  "name": "Cincinnati Bengals",
+  "abbr": "CIN",
+  "teamId": "4",
+  "score": 19.0
+ },
+ "away": {
+  "name": "New Orleans Saints",
+  "abbr": "NO",
+  "teamId": "18",
+  "score": 9.0
+ },
+ "odds": {
+  "mlAway": "+420",
+  "mlAwayOpen": "+235",
+  "mlHome": "-553",
+  "mlHomeOpen": "-290",
+  "provider": "DraftKings",
+  "spread": "CIN -9.5",
+  "spreadOpen": "CIN -6.5",
+  "total": "47.5",
+  "totalOpen": "48.5"
+ },
+ "espnWinProb": {
+  "away": 19.1,
+  "home": 80.7
+ },
+ "teams": {
+  "away": {
+   "abbr": "NO",
+   "stats": {
+    "firstDowns": "23",
+    "firstDownsPassing": "14",
+    "firstDownsRushing": "5",
+    "firstDownsPenalty": "4",
+    "thirdDownEff": "5-14",
+    "fourthDownEff": "0-4",
+    "totalOffensivePlays": "67",
+    "totalYards": "313",
+    "yardsPerPlay": "4.7",
+    "totalDrives": "9",
+    "netPassingYards": "226",
+    "completionAttempts": "20/39",
+    "yardsPerPass": "5.5",
+    "interceptions": "1",
+    "sacksYardsLost": "2-12",
+    "rushingYards": "87",
+    "rushingAttempts": "26",
+    "yardsPerRushAttempt": "3.3",
+    "redZoneAttempts": "1-4",
+    "totalPenaltiesYards": "8-66",
+    "turnovers": "1",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "29:44"
+   }
+  },
+  "home": {
+   "abbr": "CIN",
+   "stats": {
+    "firstDowns": "17",
+    "firstDownsPassing": "7",
+    "firstDownsRushing": "7",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "6-12",
+    "fourthDownEff": "0-1",
+    "totalOffensivePlays": "55",
+    "totalYards": "261",
+    "yardsPerPlay": "4.7",
+    "totalDrives": "9",
+    "netPassingYards": "135",
+    "completionAttempts": "11/19",
+    "yardsPerPass": "6.4",
+    "interceptions": "0",
+    "sacksYardsLost": "2-6",
+    "rushingYards": "126",
+    "rushingAttempts": "34",
+    "yardsPerRushAttempt": "3.7",
+    "redZoneAttempts": "2-4",
+    "totalPenaltiesYards": "7-81",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "30:16"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "9:04",
+   "team": "CIN",
+   "text": "Joe Burrow 5 Yd Rush (Evan McPherson PAT Failed)"
+  },
+  {
+   "period": 2,
+   "clock": "1:01",
+   "team": "CIN",
+   "text": "Evan McPherson 54 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "7:57",
+   "team": "NO",
+   "text": "Charlie Smyth 22 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "0:31",
+   "team": "CIN",
+   "text": "Evan McPherson 31 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "7:58",
+   "team": "CIN",
+   "text": "Colbie Young 1 Yd pass from Joe Burrow (Evan McPherson Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "0:45",
+   "team": "NO",
+   "text": "Devaughn Vele 4 Yd pass from Tyler Shough (Two-Point Pass Conversion Failed)"
+  }
+ ]
+}

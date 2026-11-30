@@ -1,0 +1,132 @@
+{
+ "id": "nfl-401873084",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-11-29T18:00Z",
+ "home": {
+  "name": "Minnesota Vikings",
+  "abbr": "MIN",
+  "teamId": "16",
+  "score": 28.0
+ },
+ "away": {
+  "name": "Atlanta Falcons",
+  "abbr": "ATL",
+  "teamId": "1",
+  "score": 14.0
+ },
+ "odds": {
+  "mlAway": "+236",
+  "mlAwayOpen": "+180",
+  "mlHome": "-288",
+  "mlHomeOpen": "-218",
+  "provider": "DraftKings",
+  "spread": "MIN -6.5",
+  "spreadOpen": "MIN -4.5",
+  "total": "41.5",
+  "totalOpen": "43.5"
+ },
+ "espnWinProb": {
+  "away": 19.5,
+  "home": 80.3
+ },
+ "teams": {
+  "away": {
+   "abbr": "ATL",
+   "stats": {
+    "firstDowns": "19",
+    "firstDownsPassing": "5",
+    "firstDownsRushing": "14",
+    "firstDownsPenalty": "0",
+    "thirdDownEff": "5-13",
+    "fourthDownEff": "2-4",
+    "totalOffensivePlays": "62",
+    "totalYards": "352",
+    "yardsPerPlay": "5.7",
+    "totalDrives": "10",
+    "netPassingYards": "155",
+    "completionAttempts": "14/21",
+    "yardsPerPass": "6.5",
+    "interceptions": "3",
+    "sacksYardsLost": "3-20",
+    "rushingYards": "197",
+    "rushingAttempts": "38",
+    "yardsPerRushAttempt": "5.2",
+    "redZoneAttempts": "2-2",
+    "totalPenaltiesYards": "12-65",
+    "turnovers": "4",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "34:04"
+   }
+  },
+  "home": {
+   "abbr": "MIN",
+   "stats": {
+    "firstDowns": "24",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "9",
+    "firstDownsPenalty": "4",
+    "thirdDownEff": "2-9",
+    "fourthDownEff": "1-2",
+    "totalOffensivePlays": "57",
+    "totalYards": "291",
+    "yardsPerPlay": "5.1",
+    "totalDrives": "11",
+    "netPassingYards": "184",
+    "completionAttempts": "19/29",
+    "yardsPerPass": "6.1",
+    "interceptions": "1",
+    "sacksYardsLost": "1-2",
+    "rushingYards": "107",
+    "rushingAttempts": "27",
+    "yardsPerRushAttempt": "4.0",
+    "redZoneAttempts": "3-4",
+    "totalPenaltiesYards": "3-20",
+    "turnovers": "1",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "2",
+    "possessionTime": "25:56"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "14:48",
+   "team": "MIN",
+   "text": "Myles Price 99 Yd Kickoff Return (Will Reichard Kick)"
+  },
+  {
+   "period": 1,
+   "clock": "4:47",
+   "team": "MIN",
+   "text": "T.J. Hockenson 19 Yd pass from Kirk Cousins (Will Reichard Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "13:36",
+   "team": "ATL",
+   "text": "Bijan Robinson 3 Yd Rush (Jake Moody Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "10:22",
+   "team": "ATL",
+   "text": "Michael Penix Jr. 1 Yd Rush (Jake Moody Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "10:24",
+   "team": "MIN",
+   "text": "Aaron Jones Sr. 1 Yd Rush (Will Reichard Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "8:52",
+   "team": "MIN",
+   "text": "Jordan Mason 6 Yd Rush (Will Reichard Kick)"
+  }
+ ]
+}
