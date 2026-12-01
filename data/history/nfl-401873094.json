@@ -1,0 +1,150 @@
+{
+ "id": "nfl-401873094",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-01T01:15Z",
+ "home": {
+  "name": "Tampa Bay Buccaneers",
+  "abbr": "TB",
+  "teamId": "27",
+  "score": 20.0
+ },
+ "away": {
+  "name": "Carolina Panthers",
+  "abbr": "CAR",
+  "teamId": "29",
+  "score": 38.0
+ },
+ "odds": {
+  "mlAway": "+155",
+  "mlAwayOpen": "+160",
+  "mlHome": "-185",
+  "mlHomeOpen": "-192",
+  "provider": "DraftKings",
+  "spread": "TB -3.5",
+  "spreadOpen": "TB -3.5",
+  "total": "43.5",
+  "totalOpen": "44.5"
+ },
+ "espnWinProb": {
+  "away": 32.0,
+  "home": 67.7
+ },
+ "teams": {
+  "away": {
+   "abbr": "CAR",
+   "stats": {
+    "firstDowns": "26",
+    "firstDownsPassing": "14",
+    "firstDownsRushing": "10",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "3-9",
+    "fourthDownEff": "1-1",
+    "totalOffensivePlays": "58",
+    "totalYards": "494",
+    "yardsPerPlay": "8.5",
+    "totalDrives": "10",
+    "netPassingYards": "299",
+    "completionAttempts": "22/29",
+    "yardsPerPass": "9.6",
+    "interceptions": "0",
+    "sacksYardsLost": "2-5",
+    "rushingYards": "195",
+    "rushingAttempts": "27",
+    "yardsPerRushAttempt": "7.2",
+    "redZoneAttempts": "5-6",
+    "totalPenaltiesYards": "8-59",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "32:49"
+   }
+  },
+  "home": {
+   "abbr": "TB",
+   "stats": {
+    "firstDowns": "22",
+    "firstDownsPassing": "14",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "0",
+    "thirdDownEff": "7-15",
+    "fourthDownEff": "3-3",
+    "totalOffensivePlays": "69",
+    "totalYards": "439",
+    "yardsPerPlay": "6.4",
+    "totalDrives": "11",
+    "netPassingYards": "275",
+    "completionAttempts": "31/46",
+    "yardsPerPass": "5.3",
+    "interceptions": "2",
+    "sacksYardsLost": "6-48",
+    "rushingYards": "164",
+    "rushingAttempts": "17",
+    "yardsPerRushAttempt": "9.6",
+    "redZoneAttempts": "2-3",
+    "totalPenaltiesYards": "9-50",
+    "turnovers": "2",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "27:11"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "2:17",
+   "team": "CAR",
+   "text": "Ryan Fitzgerald 21 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "12:35",
+   "team": "CAR",
+   "text": "Chuba Hubbard 3 Yd Rush (Ryan Fitzgerald Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "1:57",
+   "team": "CAR",
+   "text": "Mitchell Evans 9 Yd pass from Bryce Young (Ryan Fitzgerald Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:20",
+   "team": "TB",
+   "text": "Emeka Egbuka 8 Yd pass from Baker Mayfield (Chase McLaughlin Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "14:45",
+   "team": "TB",
+   "text": "Bucky Irving 69 Yd Rush (Chase McLaughlin Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "8:06",
+   "team": "CAR",
+   "text": "Chuba Hubbard 2 Yd Rush (Ryan Fitzgerald Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "3:54",
+   "team": "CAR",
+   "text": "Jalen Coker 15 Yd pass from Bryce Young (Ryan Fitzgerald Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "0:01",
+   "team": "TB",
+   "text": "Bucky Irving 8 Yd Rush (Two-Point Pass Conversion Failed)"
+  },
+  {
+   "period": 4,
+   "clock": "12:38",
+   "team": "CAR",
+   "text": "Chuba Hubbard 1 Yd Rush (Ryan Fitzgerald Kick)"
+  }
+ ]
+}

@@ -44298,6 +44298,7 @@
   "createdAt": "2026-11-30T22:56:46Z",
   "decimalOdds": 4.155,
   "estHitPct": 18.3,
+  "gradedAt": "2026-12-01T11:31:35Z",
   "impliedPct": 24.1,
   "legs": [
    {
@@ -44342,6 +44343,7 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "CAR @ TB",
+    "outcome": "loss",
     "pick": "TB ML (-185)",
     "price": "-185",
     "sport": "nfl",
@@ -44351,6 +44353,55 @@
   ],
   "note": "4 legs, about a 1-in-5 shot. 4 legs qualified.",
   "size": 4,
+  "status": "loss"
+ },
+ "20261201-1131-3": {
+  "americanOdds": "+164",
+  "batch": "20261201-1131",
+  "createdAt": "2026-12-01T11:31:35Z",
+  "decimalOdds": 2.635,
+  "estHitPct": 30.5,
+  "impliedPct": 38.0,
+  "legs": [
+   {
+    "confidence": 71,
+    "gameId": "soccer-401879219",
+    "league": "Premier League",
+    "market": "Moneyline",
+    "matchup": "SUN @ LIV",
+    "pick": "Liverpool ML (-330)",
+    "price": "-330",
+    "sport": "soccer",
+    "stars": 3,
+    "start": "2026-12-02T19:30Z"
+   },
+   {
+    "confidence": 66,
+    "gameId": "soccer-401882700",
+    "league": "LaLiga",
+    "market": "Moneyline",
+    "matchup": "ATM @ BAR",
+    "pick": "Barcelona ML (-250)",
+    "price": "-250",
+    "sport": "soccer",
+    "stars": 3,
+    "start": "2026-12-02T20:30Z"
+   },
+   {
+    "confidence": 65,
+    "gameId": "soccer-401882698",
+    "league": "LaLiga",
+    "market": "Moneyline",
+    "matchup": "RMA @ RSO",
+    "pick": "Real Madrid ML (-225)",
+    "price": "-225",
+    "sport": "soccer",
+    "stars": 3,
+    "start": "2026-12-02T18:00Z"
+   }
+  ],
+  "note": "Safest of the set, about a 1-in-3 shot. 3 legs qualified.",
+  "size": 3,
   "status": "open"
  }
 }
