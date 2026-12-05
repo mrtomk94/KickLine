@@ -228,7 +228,7 @@
   "venue": "American Airlines Center, Dallas"
  },
  "nba-401909452": {
-  "_lastPick": "BOS ML (-185)",
+  "_lastPick": "BOS ML (-218)",
   "away": {
    "abbr": "BOS",
    "form": "WWLLW",
@@ -238,13 +238,13 @@
    "short": "Celtics",
    "teamId": "2"
   },
-  "confidence": 58,
+  "confidence": 60,
   "espnId": "401909452",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 58.0,
-   "home": 42.0
+   "away": 58.2,
+   "home": 41.8
   },
   "home": {
    "abbr": "DET",
@@ -298,35 +298,37 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401909452",
   "market": "Moneyline",
   "news": [
-   "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
-   "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+   "Nuggets face the Kings on 3-game slide"
   ],
   "odds": {
-   "mlAway": "-185",
+   "mlAway": "-218",
    "mlAwayOpen": "-120",
-   "mlHome": "+155",
+   "mlHome": "+181",
    "mlHomeOpen": "+101",
    "provider": "DraftKings",
-   "spread": "BOS -4.5",
+   "spread": "BOS -5.5",
    "spreadOpen": "BOS -1.5",
-   "total": "206.5",
+   "total": "207.5",
    "totalOpen": "212.5"
   },
-  "pick": "BOS ML (-185)",
-  "reason": "BOS are about 62% no-vig at -185; ESPN's model has 58%. For: line moved toward BOS (-120 → -185).",
-  "risks": [],
+  "pick": "BOS ML (-218)",
+  "reason": "BOS are about 66% no-vig at -218; ESPN's model has 58%. For: line moved toward BOS (-120 → -218).",
+  "risks": [
+   "ESPN model only 58% vs market 66%"
+  ],
   "side": "away",
   "slug": "nba",
   "sport": "nba",
   "stars": 2,
   "start": "2026-12-06T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401909453": {
-  "_lastPick": "POR ML (-205)",
+  "_lastPick": "POR ML (-174)",
   "away": {
    "abbr": "MEM",
    "form": "LLLWW",
@@ -341,13 +343,13 @@
    "short": "Grizzlies",
    "teamId": "29"
   },
-  "confidence": 57,
+  "confidence": 58,
   "espnId": "401909453",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 40.1,
-   "home": 59.9
+   "away": 39.3,
+   "home": 60.7
   },
   "home": {
    "abbr": "POR",
@@ -434,37 +436,101 @@
   },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401909453",
-  "market": null,
+  "market": "Moneyline",
   "news": [
-   "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
-   "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+   "Nuggets face the Kings on 3-game slide"
   ],
   "odds": {
-   "mlAway": "+136",
+   "mlAway": "+146",
    "mlAwayOpen": "+113",
-   "mlHome": "-162",
+   "mlHome": "-174",
    "mlHomeOpen": "-134",
    "provider": "DraftKings",
-   "spread": "POR -3.5",
+   "spread": "POR -4.5",
    "spreadOpen": "POR -2.5",
    "total": "224.5",
    "totalOpen": "226.5"
   },
-  "pick": "Pass",
-  "reason": "POR about 59% no-vig at -162; no edge worth a pick.",
+  "pick": "POR ML (-174)",
+  "reason": "POR are about 61% no-vig at -174; ESPN's model has 61%. For: line moved toward POR (-134 → -174).",
   "risks": [],
-  "side": null,
+  "side": "home",
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 2,
+  "start": "2026-12-06T03:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-05T13:43:40Z",
+  "venue": "Moda Center, Portland"
+ },
+ "nba-401937079": {
+  "away": {
+   "abbr": "TBD",
+   "name": "TBD",
+   "short": "TBD",
+   "teamId": "-2"
+  },
+  "espnId": "401937079",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "home": {
+   "abbr": "TBD",
+   "name": "TBD",
+   "short": "TBD",
+   "teamId": "-1"
+  },
+  "id": "nba-401937079",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401937079",
+  "odds": {
+   "provider": "DraftKings"
+  },
+  "pick": "Pass",
+  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "risks": [],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
-  "start": "2026-12-06T03:00Z",
+  "start": "2026-12-08T05:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
-  "venue": "Moda Center, Portland"
+  "updatedAt": "2026-12-05T13:43:40Z"
+ },
+ "nba-401937080": {
+  "away": {
+   "abbr": "TBD",
+   "name": "TBD",
+   "short": "TBD",
+   "teamId": "-2"
+  },
+  "espnId": "401937080",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "home": {
+   "abbr": "TBD",
+   "name": "TBD",
+   "short": "TBD",
+   "teamId": "-1"
+  },
+  "id": "nba-401937080",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401937080",
+  "odds": {
+   "provider": "DraftKings"
+  },
+  "pick": "Pass",
+  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "risks": [],
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 1,
+  "start": "2026-12-08T05:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-05T13:43:40Z"
  },
  "nba-401937096": {
-  "_lastPick": "HOU ML (-378)",
+  "_lastPick": "HOU ML (-395)",
   "away": {
    "abbr": "PHX",
    "form": "WLLLL",
@@ -476,13 +542,13 @@
    "short": "Suns",
    "teamId": "21"
   },
-  "confidence": 75,
+  "confidence": 76,
   "espnId": "401937096",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 23.4,
-   "home": 76.6
+   "away": 22.7,
+   "home": 77.3
   },
   "home": {
    "abbr": "HOU",
@@ -517,23 +583,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401937096",
   "market": "Moneyline",
   "news": [
-   "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
-   "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+   "Nuggets face the Kings on 3-game slide"
   ],
   "odds": {
-   "mlAway": "+300",
+   "mlAway": "+312",
    "mlAwayOpen": "+274",
-   "mlHome": "-378",
+   "mlHome": "-395",
    "mlHomeOpen": "-341",
    "provider": "DraftKings",
-   "spread": "HOU -8.5",
+   "spread": "HOU -9.5",
    "spreadOpen": "HOU -8.5",
    "total": "220.5",
    "totalOpen": "220.5"
   },
-  "pick": "HOU ML (-378)",
-  "reason": "HOU are about 76% no-vig at -378; ESPN's model has 77%. For: form WWWWW vs WLLLL; last-5 scoring margin: HOU +14.4, PHX -3.6. Capped at 2★: NBA capped by lessons.",
+  "pick": "HOU ML (-395)",
+  "reason": "HOU are about 77% no-vig at -395; ESPN's model has 77%. For: form WWWWW vs WLLLL; last-5 scoring margin: HOU +14.4, PHX -3.6. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -541,42 +607,112 @@
   "stars": 2,
   "start": "2026-12-06T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Toyota Center (Houston), Houston"
  },
  "nba-401937097": {
   "away": {
    "abbr": "MIL",
+   "form": "WWWLL",
+   "injuries": [
+    "Kasparas Jakucionis (G) – Out, Coach's Decision",
+    "Myles Turner (C) – Out, Knee"
+   ],
    "name": "Milwaukee Bucks",
    "record": "5-18",
    "short": "Bucks",
    "teamId": "15"
   },
+  "confidence": 55,
   "espnId": "401937097",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 38.4,
+   "home": 61.6
+  },
   "home": {
    "abbr": "UTAH",
+   "form": "LWWLL",
+   "injuries": [
+    "Svi Mykhailiuk (G) – Out, Calf"
+   ],
    "name": "Utah Jazz",
    "record": "5-18",
    "short": "Jazz",
    "teamId": "26"
   },
   "id": "nba-401937097",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Coach's Decision",
+     "player": "Kasparas Jakucionis",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Myles Turner",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Calf",
+     "player": "Svi Mykhailiuk",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hand",
+     "player": "Lauri Markkanen",
+     "pos": "F",
+     "stale": true,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Jaren Jackson Jr.",
+     "pos": "F",
+     "stale": true,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401937097",
+  "news": [
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+   "Nuggets face the Kings on 3-game slide"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "+124",
+   "mlAwayOpen": "+119",
+   "mlHome": "-147",
+   "mlHomeOpen": "-142",
+   "provider": "DraftKings",
+   "spread": "UTAH -3.5",
+   "spreadOpen": "UTAH -2.5",
+   "total": "232.5",
+   "totalOpen": "232.5"
   },
   "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
-  "risks": [],
+  "reason": "UTAH about 57% no-vig at -147; no edge worth a pick.",
+  "risks": [
+   "history stats favor the opponent"
+  ],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-06T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Delta Center, Salt Lake City"
  },
  "nba-401937098": {
@@ -594,13 +730,13 @@
    "short": "Magic",
    "teamId": "19"
   },
-  "confidence": 53,
+  "confidence": 54,
   "espnId": "401937098",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 39.8,
-   "home": 60.2
+   "away": 39.3,
+   "home": 60.7
   },
   "home": {
    "abbr": "CLE",
@@ -674,9 +810,9 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401937098",
   "news": [
-   "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
-   "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+   "Nuggets face the Kings on 3-game slide"
   ],
   "odds": {
    "mlAway": "+125",
@@ -700,11 +836,11 @@
   "stars": 1,
   "start": "2026-12-06T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401937099": {
-  "_lastPick": "NY ML (-546)",
+  "_lastPick": "NY ML (-484)",
   "away": {
    "abbr": "WSH",
    "form": "LLLLW",
@@ -716,13 +852,13 @@
    "short": "Wizards",
    "teamId": "27"
   },
-  "confidence": 78,
+  "confidence": 77,
   "espnId": "401937099",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 20.5,
-   "home": 79.5
+   "away": 20.6,
+   "home": 79.4
   },
   "home": {
    "abbr": "NY",
@@ -774,14 +910,14 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401937099",
   "market": "Moneyline",
   "news": [
-   "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
-   "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+   "Nuggets face the Kings on 3-game slide"
   ],
   "odds": {
-   "mlAway": "+412",
+   "mlAway": "+371",
    "mlAwayOpen": "+412",
-   "mlHome": "-546",
+   "mlHome": "-484",
    "mlHomeOpen": "-546",
    "provider": "DraftKings",
    "spread": "NY -12.5",
@@ -789,8 +925,8 @@
    "total": "215.5",
    "totalOpen": "215.5"
   },
-  "pick": "NY ML (-546)",
-  "reason": "NY are about 81% no-vig at -546; ESPN's model has 80%.",
+  "pick": "NY ML (-484)",
+  "reason": "NY are about 80% no-vig at -484; ESPN's model has 79%.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -798,42 +934,121 @@
   "stars": 2,
   "start": "2026-12-06T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Madison Square Garden, New York"
  },
  "nba-401937100": {
+  "_lastPick": "MIN ML (-288)",
   "away": {
    "abbr": "LAC",
+   "form": "LWLLL",
+   "injuries": [
+    "Yanic Konan Niederhauser (C) – Out, Toe"
+   ],
    "name": "LA Clippers",
    "record": "5-16",
    "short": "Clippers",
    "teamId": "12"
   },
+  "confidence": 76,
   "espnId": "401937100",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 15.4,
+   "home": 84.6
+  },
   "home": {
    "abbr": "MIN",
+   "form": "WWWLW",
+   "injuries": [
+    "LaMelo Ball (G) – Out, Ankle",
+    "Jaylen Clark (G) – Out, Hamstring",
+    "Donte DiVincenzo (G) – Out, Achilles"
+   ],
    "name": "Minnesota Timberwolves",
    "record": "17-6",
    "short": "Timberwolves",
    "teamId": "16"
   },
   "id": "nba-401937100",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Toe",
+     "player": "Yanic Konan Niederhauser",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Bradley Beal",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Ankle",
+     "player": "LaMelo Ball",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Jaylen Clark",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Achilles",
+     "player": "Donte DiVincenzo",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Anthony Edwards",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401937100",
+  "market": "Moneyline",
+  "news": [
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+   "Nuggets face the Kings on 3-game slide"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "+234",
+   "mlAwayOpen": "+204",
+   "mlHome": "-288",
+   "mlHomeOpen": "-248",
+   "provider": "DraftKings",
+   "spread": "MIN -7.5",
+   "spreadOpen": "MIN -7.5",
+   "total": "221.5",
+   "totalOpen": "221.5"
   },
-  "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "pick": "MIN ML (-288)",
+  "reason": "MIN are about 71% no-vig at -288; ESPN's model has 85%. For: ESPN model 85% vs market 71%; form WWWLW vs LWLLL; last-5 scoring margin: MIN +6.2, LAC -2.6. Capped at 2★: NBA capped by lessons.",
   "risks": [],
+  "side": "home",
   "slug": "nba",
   "sport": "nba",
-  "stars": 1,
+  "stars": 2,
   "start": "2026-12-07T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Target Center, Minneapolis"
  },
  "nba-401937101": {
@@ -851,8 +1066,8 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 48.8,
-   "home": 51.2
+   "away": 48.3,
+   "home": 51.7
   },
   "home": {
    "abbr": "OKC",
@@ -904,9 +1119,9 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401937101",
   "news": [
-   "Hawks' Lu Dort exits NBA Cup quarterfinal win with left shoulder contusion",
-   "Wiggins scores 18 in fourth quarter, spoils LeBron's 28 as Hawks beat 76ers 107-98 in NBA Cup",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+   "Nuggets face the Kings on 3-game slide"
   ],
   "odds": {
    "mlAway": "-136",
@@ -922,49 +1137,105 @@
   "pick": "Pass",
   "reason": "LAL about 55% no-vig at -136; no edge worth a pick.",
   "risks": [
-   "ESPN model only 49% vs market 55%"
+   "ESPN model only 48% vs market 55%"
   ],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-07T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Paycom Center, Oklahoma City"
  },
  "nba-401937102": {
+  "_lastPick": "DEN ML (-790)",
   "away": {
    "abbr": "SAC",
+   "form": "LLLLL",
+   "injuries": [
+    "Zach LaVine (G) – Out, Knee"
+   ],
    "name": "Sacramento Kings",
    "record": "2-19",
    "short": "Kings",
    "teamId": "23"
   },
+  "confidence": 83,
   "espnId": "401937102",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 12.4,
+   "home": 87.6
+  },
   "home": {
    "abbr": "DEN",
+   "form": "LLLWL",
+   "injuries": [
+    "Spencer Jones (F) – Out, Thumb"
+   ],
    "name": "Denver Nuggets",
    "record": "11-9",
    "short": "Nuggets",
    "teamId": "7"
   },
   "id": "nba-401937102",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Knee",
+     "player": "Zach LaVine",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Achilles",
+     "player": "Ben Simmons",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Thumb",
+     "player": "Spencer Jones",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401937102",
+  "market": "Moneyline",
+  "news": [
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
+   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates",
+   "Nuggets face the Kings on 3-game slide"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "+554",
+   "mlAwayOpen": "+466",
+   "mlHome": "-790",
+   "mlHomeOpen": "-640",
+   "provider": "DraftKings",
+   "spread": "DEN -14.5",
+   "spreadOpen": "DEN -14.5",
+   "total": "228.5",
+   "totalOpen": "228.5"
   },
-  "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "pick": "DEN ML (-790)",
+  "reason": "DEN are about 85% no-vig at -790; ESPN's model has 88%.",
   "risks": [],
+  "side": "home",
   "slug": "nba",
   "sport": "nba",
-  "stars": 1,
+  "stars": 2,
   "start": "2026-12-07T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Ball Arena, Denver"
  },
  "nba-401937103": {
@@ -999,7 +1270,7 @@
   "stars": 1,
   "start": "2026-12-08T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Gainbridge Fieldhouse, Indianapolis"
  },
  "nba-401937104": {
@@ -1034,7 +1305,7 @@
   "stars": 1,
   "start": "2026-12-08T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Scotiabank Arena, Toronto"
  },
  "nba-401937105": {
@@ -1069,7 +1340,7 @@
   "stars": 1,
   "start": "2026-12-08T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "United Center, Chicago"
  },
  "nba-401937106": {
@@ -1104,7 +1375,7 @@
   "stars": 1,
   "start": "2026-12-08T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "ncaaf-401858318": {
@@ -1136,9 +1407,9 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401858318",
   "news": [
-   "Sire Gaines gets his third rushing TD for Boise State",
-   "Georgia Southern beats La Tech 41-17 in 2nd second meeting in 6 days to claim Sun Belt championship",
-   "Louisiana Tech Bulldogs vs. Georgia Southern Eagles: Full Highlights"
+   "Jake Dickert: Wake Forest 'undersold' with only one player on All-ACC first team",
+   "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
+   "Texas Tech takes Utah 'down to the wire,' confident top-8 CFP seed awaits"
   ],
   "odds": {
    "mlAway": "+130",
@@ -1148,7 +1419,7 @@
    "provider": "DraftKings",
    "spread": "MIA -3",
    "spreadOpen": "MIA -3",
-   "total": "57.5",
+   "total": "58.5",
    "totalOpen": "56.5"
   },
   "pick": "Pass",
@@ -1161,7 +1432,7 @@
   "stars": 1,
   "start": "2026-12-05T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Bank of America Stadium, Charlotte"
  },
  "ncaaf-401869532": {
@@ -1195,9 +1466,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401869532",
   "market": null,
   "news": [
-   "Sire Gaines gets his third rushing TD for Boise State",
-   "Georgia Southern beats La Tech 41-17 in 2nd second meeting in 6 days to claim Sun Belt championship",
-   "Louisiana Tech Bulldogs vs. Georgia Southern Eagles: Full Highlights"
+   "Jake Dickert: Wake Forest 'undersold' with only one player on All-ACC first team",
+   "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
+   "Texas Tech takes Utah 'down to the wire,' confident top-8 CFP seed awaits"
   ],
   "odds": {
    "mlAway": "+170",
@@ -1222,7 +1493,7 @@
   "stars": 1,
   "start": "2026-12-06T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Alamodome, San Antonio"
  },
  "ncaaf-401869533": {
@@ -1295,8 +1566,8 @@
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 16.6,
-   "home": 83.4
+   "away": 16.7,
+   "home": 83.3
   },
   "home": {
    "abbr": "IU",
@@ -1311,9 +1582,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401869534",
   "market": "Moneyline",
   "news": [
-   "Sire Gaines gets his third rushing TD for Boise State",
-   "Georgia Southern beats La Tech 41-17 in 2nd second meeting in 6 days to claim Sun Belt championship",
-   "Louisiana Tech Bulldogs vs. Georgia Southern Eagles: Full Highlights"
+   "Jake Dickert: Wake Forest 'undersold' with only one player on All-ACC first team",
+   "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
+   "Texas Tech takes Utah 'down to the wire,' confident top-8 CFP seed awaits"
   ],
   "odds": {
    "mlAway": "+470",
@@ -1335,7 +1606,7 @@
   "stars": 3,
   "start": "2026-12-06T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Lucas Oil Stadium, Indianapolis"
  },
  "ncaaf-401869535": {
@@ -1411,8 +1682,8 @@
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 71.8,
-   "home": 28.2
+   "away": 71.9,
+   "home": 28.1
   },
   "home": {
    "abbr": "BUFF",
@@ -1427,9 +1698,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401869536",
   "market": "Moneyline",
   "news": [
-   "Sire Gaines gets his third rushing TD for Boise State",
-   "Georgia Southern beats La Tech 41-17 in 2nd second meeting in 6 days to claim Sun Belt championship",
-   "Louisiana Tech Bulldogs vs. Georgia Southern Eagles: Full Highlights"
+   "Jake Dickert: Wake Forest 'undersold' with only one player on All-ACC first team",
+   "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
+   "Texas Tech takes Utah 'down to the wire,' confident top-8 CFP seed awaits"
   ],
   "odds": {
    "mlAway": "-305",
@@ -1439,7 +1710,7 @@
    "provider": "DraftKings",
    "spread": "TOL -7.5",
    "spreadOpen": "TOL -6",
-   "total": "49.5",
+   "total": "48.5",
    "totalOpen": "49.5"
   },
   "pick": "TOL ML (-305)",
@@ -1451,7 +1722,7 @@
   "stars": 3,
   "start": "2026-12-05T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Ford Field, Detroit"
  },
  "ncaaf-401869542": {
@@ -1527,8 +1798,8 @@
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 33.5,
-   "home": 66.5
+   "away": 33.4,
+   "home": 66.6
   },
   "home": {
    "abbr": "UGA",
@@ -1543,9 +1814,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401869545",
   "market": "Moneyline",
   "news": [
-   "Sire Gaines gets his third rushing TD for Boise State",
-   "Georgia Southern beats La Tech 41-17 in 2nd second meeting in 6 days to claim Sun Belt championship",
-   "Louisiana Tech Bulldogs vs. Georgia Southern Eagles: Full Highlights"
+   "Jake Dickert: Wake Forest 'undersold' with only one player on All-ACC first team",
+   "Utah preserves perfect season with thrilling rally, keeps No. 1 CFP seed in play",
+   "Texas Tech takes Utah 'down to the wire,' confident top-8 CFP seed awaits"
   ],
   "odds": {
    "mlAway": "+275",
@@ -1559,9 +1830,9 @@
    "totalOpen": "44.5"
   },
   "pick": "UGA ML (-345)",
-  "reason": "UGA are about 74% no-vig at -345; ESPN's model has 66%. For: last-5 scoring margin: UGA +39.3, TEX +17.7.",
+  "reason": "UGA are about 74% no-vig at -345; ESPN's model has 67%. For: last-5 scoring margin: UGA +39.3, TEX +17.7.",
   "risks": [
-   "ESPN model only 66% vs market 74%"
+   "ESPN model only 67% vs market 74%"
   ],
   "side": "home",
   "slug": "college-football",
@@ -1569,7 +1840,7 @@
   "stars": 2,
   "start": "2026-12-05T21:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Mercedes-Benz Stadium, Atlanta"
  },
  "ncaaf-401869546": {
@@ -1689,7 +1960,7 @@
   "venue": "University Stadium (NM), Albuquerque"
  },
  "nfl-401873095": {
-  "_lastPick": "SF ML (-298)",
+  "_lastPick": "SF ML (-301)",
   "away": {
    "abbr": "SF",
    "form": "WWWWL",
@@ -1753,23 +2024,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873095",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
-   "mlAway": "-298",
+   "mlAway": "-301",
    "mlAwayOpen": "-162",
-   "mlHome": "+243",
+   "mlHome": "+245",
    "mlHomeOpen": "+136",
    "provider": "DraftKings",
    "spread": "SF -6.5",
    "spreadOpen": "SF -3",
-   "total": "45.5",
+   "total": "46.5",
    "totalOpen": "47.5"
   },
-  "pick": "SF ML (-298)",
-  "reason": "SF are about 72% no-vig at -298; ESPN's model has 74%. For: line moved toward SF (-162 → -298); last-5 scoring margin: NYG +2.0, SF +11.3.",
+  "pick": "SF ML (-301)",
+  "reason": "SF are about 72% no-vig at -301; ESPN's model has 74%. For: line moved toward SF (-162 → -301); last-5 scoring margin: NYG +2.0, SF +11.3.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -1777,11 +2048,11 @@
   "stars": 3,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "MetLife Stadium, East Rutherford"
  },
  "nfl-401873097": {
-  "_lastPick": "CIN ML (-341)",
+  "_lastPick": "CIN ML (-355)",
   "away": {
    "abbr": "CIN",
    "form": "WLWWW",
@@ -1793,7 +2064,7 @@
    "short": "Bengals",
    "teamId": "4"
   },
-  "confidence": 76,
+  "confidence": 77,
   "espnId": "401873097",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -1860,14 +2131,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873097",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
-   "mlAway": "-341",
+   "mlAway": "-355",
    "mlAwayOpen": "-218",
-   "mlHome": "+274",
+   "mlHome": "+284",
    "mlHomeOpen": "+180",
    "provider": "DraftKings",
    "spread": "CIN -7",
@@ -1875,8 +2146,8 @@
    "total": "40.5",
    "totalOpen": "45.5"
   },
-  "pick": "CIN ML (-341)",
-  "reason": "CIN are about 74% no-vig at -341; ESPN's model has 87%. For: ESPN model 87% vs market 74%; line moved toward CIN (-218 → -341).",
+  "pick": "CIN ML (-355)",
+  "reason": "CIN are about 75% no-vig at -355; ESPN's model has 87%. For: ESPN model 87% vs market 75%; line moved toward CIN (-218 → -355).",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -1884,7 +2155,7 @@
   "stars": 4,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Huntington Bank Field, Cleveland"
  },
  "nfl-401873098": {
@@ -1960,9 +2231,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873098",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
    "mlAway": "-317",
@@ -1984,11 +2255,11 @@
   "stars": 4,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Mercedes-Benz Stadium, Atlanta"
  },
  "nfl-401873099": {
-  "_lastPick": "GB ML (-275)",
+  "_lastPick": "GB ML (-274)",
   "away": {
    "abbr": "GB",
    "form": "LLWWL",
@@ -2048,14 +2319,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873099",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
-   "mlAway": "-275",
+   "mlAway": "-274",
    "mlAwayOpen": "-230",
-   "mlHome": "+226",
+   "mlHome": "+225",
    "mlHomeOpen": "+190",
    "provider": "DraftKings",
    "spread": "GB -5.5",
@@ -2063,8 +2334,8 @@
    "total": "43.5",
    "totalOpen": "45.5"
   },
-  "pick": "GB ML (-275)",
-  "reason": "GB are about 71% no-vig at -275; ESPN's model has 74%. For: NO QB Tyler Shough out.",
+  "pick": "GB ML (-274)",
+  "reason": "GB are about 70% no-vig at -274; ESPN's model has 74%. For: NO QB Tyler Shough out.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2072,7 +2343,7 @@
   "stars": 3,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Caesars Superdome, New Orleans"
  },
  "nfl-401873100": {
@@ -2089,7 +2360,7 @@
    "short": "Jaguars",
    "teamId": "30"
   },
-  "confidence": 53,
+  "confidence": 52,
   "espnId": "401873100",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2162,14 +2433,14 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873100",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
-   "mlAway": "+142",
+   "mlAway": "+139",
    "mlAwayOpen": "+120",
-   "mlHome": "-169",
+   "mlHome": "-166",
    "mlHomeOpen": "-142",
    "provider": "DraftKings",
    "spread": "CHI -3",
@@ -2178,7 +2449,7 @@
    "totalOpen": "47.5"
   },
   "pick": "Pass",
-  "reason": "CHI about 60% no-vig at -169; no edge worth a pick.",
+  "reason": "CHI about 60% no-vig at -166; no edge worth a pick.",
   "risks": [
    "ESPN model only 48% vs market 60%"
   ],
@@ -2187,7 +2458,7 @@
   "stars": 1,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Soldier Field, Chicago"
  },
  "nfl-401873101": {
@@ -2303,9 +2574,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873101",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
    "mlAway": "+244",
@@ -2327,7 +2598,7 @@
   "stars": 3,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Raymond James Stadium, Tampa"
  },
  "nfl-401873102": {
@@ -2427,9 +2698,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873102",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
    "mlAway": "-202",
@@ -2451,7 +2722,7 @@
   "stars": 2,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Nissan Stadium, Nashville"
  },
  "nfl-401873103": {
@@ -2550,9 +2821,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873103",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
    "mlAway": "+890",
@@ -2574,7 +2845,7 @@
   "stars": 3,
   "start": "2026-12-06T21:05Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Empower Field at Mile High, Denver"
  },
  "nfl-401873104": {
@@ -2682,9 +2953,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873104",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
    "mlAway": "-186",
@@ -2708,11 +2979,11 @@
   "stars": 2,
   "start": "2026-12-06T21:05Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "State Farm Stadium, Glendale"
  },
  "nfl-401873105": {
-  "_lastPick": "BUF ML (-536)",
+  "_lastPick": "BUF ML (-522)",
   "away": {
    "abbr": "BUF",
    "form": "WWWWW",
@@ -2725,7 +2996,7 @@
    "short": "Bills",
    "teamId": "2"
   },
-  "confidence": 80,
+  "confidence": 79,
   "espnId": "401873105",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2799,14 +3070,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873105",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
-   "mlAway": "-536",
+   "mlAway": "-522",
    "mlAwayOpen": "-105",
-   "mlHome": "+407",
+   "mlHome": "+397",
    "mlHomeOpen": "-115",
    "provider": "DraftKings",
    "spread": "BUF -8.5",
@@ -2814,8 +3085,8 @@
    "total": "44.5",
    "totalOpen": "48.5"
   },
-  "pick": "BUF ML (-536)",
-  "reason": "BUF are about 81% no-vig at -536; ESPN's model has 83%. For: line moved toward BUF (-105 → -536); form WWWWW vs WLLWL.",
+  "pick": "BUF ML (-522)",
+  "reason": "BUF are about 81% no-vig at -522; ESPN's model has 83%. For: line moved toward BUF (-105 → -522); form WWWWW vs WLLWL.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2823,7 +3094,7 @@
   "stars": 3,
   "start": "2026-12-06T21:25Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Gillette Stadium, Foxborough"
  },
  "nfl-401873106": {
@@ -2891,9 +3162,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873106",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
    "mlAway": "+266",
@@ -2918,7 +3189,7 @@
   "stars": 2,
   "start": "2026-12-06T21:25Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "U.S. Bank Stadium, Minneapolis"
  },
  "nfl-401873107": {
@@ -3016,14 +3287,14 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873107",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
    "mlAway": "-130",
    "mlAwayOpen": "-118",
-   "mlHome": "+112",
+   "mlHome": "+111",
    "mlHomeOpen": "-102",
    "provider": "DraftKings",
    "spread": "HOU -1.5",
@@ -3032,16 +3303,16 @@
    "totalOpen": "41.5"
   },
   "pick": "Pass",
-  "reason": "HOU about 55% no-vig at -130; no edge worth a pick.",
+  "reason": "HOU about 54% no-vig at -130; no edge worth a pick.",
   "risks": [
-   "ESPN model only 47% vs market 55%"
+   "ESPN model only 47% vs market 54%"
   ],
   "slug": "nfl",
   "sport": "nfl",
   "stars": 1,
   "start": "2026-12-07T01:20Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Acrisure Stadium, Pittsburgh"
  },
  "nfl-401873108": {
@@ -3109,9 +3380,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873108",
   "market": "Moneyline",
   "news": [
-   "Do the 49ers have the best red zone offense ever? Here's what the numbers say",
-   "Fantasy football Week 13 inactives: Who's in and who's out?",
-   "Fantasy playbook: Week 13's lineup locks and projected scores for each game"
+   "NFL Week 13 predictions: Upsets, fantasy sleepers, stat lines, TD scorers, more",
+   "Can Panthers keep RB Chuba Hubbard fresh down the stretch?",
+   "How Raiders GM John Spytek honors late daughter through 'My Cause My Cleats'"
   ],
   "odds": {
    "mlAway": "+240",
@@ -3135,11 +3406,11 @@
   "stars": 2,
   "start": "2026-12-08T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Lumen Field, Seattle"
  },
  "soccer-401874788": {
-  "_lastPick": "Napoli ML (-300)",
+  "_lastPick": "Napoli ML (-310)",
   "away": {
    "abbr": "LEC",
    "form": "LLDLL",
@@ -3173,16 +3444,16 @@
    "mlAway": "+650",
    "mlAwayOpen": "+600",
    "mlDraw": "+425",
-   "mlHome": "-300",
+   "mlHome": "-310",
    "mlHomeOpen": "-310",
    "provider": "DraftKings",
-   "spread": "NAP -300",
+   "spread": "NAP -310",
    "spreadOpen": "NAP -1.5",
    "total": "3.5",
    "totalOpen": "2.5"
   },
-  "pick": "Napoli ML (-300)",
-  "reason": "Napoli are about 70% no-vig at -300.",
+  "pick": "Napoli ML (-310)",
+  "reason": "Napoli are about 70% no-vig at -310.",
   "risks": [],
   "side": "home",
   "slug": "ita.1",
@@ -3190,11 +3461,11 @@
   "stars": 2,
   "start": "2026-12-05T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stadio Diego Armando Maradona, Napoli"
  },
  "soccer-401874975": {
-  "_lastPick": "Como ML (-250)",
+  "_lastPick": "Como ML (-235)",
   "away": {
    "abbr": "COMO",
    "form": "LWWWL",
@@ -3203,7 +3474,7 @@
    "short": "Como",
    "teamId": "2572"
   },
-  "confidence": 63,
+  "confidence": 62,
   "espnId": "401874975",
   "espnLeague": "ita.1",
   "espnSport": "soccer",
@@ -3225,19 +3496,19 @@
    "January transfer window preview: What do Europe's big clubs need?"
   ],
   "odds": {
-   "mlAway": "-250",
+   "mlAway": "-235",
    "mlAwayOpen": "-220",
    "mlDraw": "+350",
-   "mlHome": "+600",
+   "mlHome": "+550",
    "mlHomeOpen": "+475",
    "provider": "DraftKings",
-   "spread": "COMO -250",
+   "spread": "COMO -235",
    "spreadOpen": "COMO -1.5",
-   "total": "3.5",
+   "total": "2.5",
    "totalOpen": "3.5"
   },
-  "pick": "Como ML (-250)",
-  "reason": "Como are about 66% no-vig at -250.",
+  "pick": "Como ML (-235)",
+  "reason": "Como are about 65% no-vig at -235.",
   "risks": [],
   "side": "away",
   "slug": "ita.1",
@@ -3245,7 +3516,7 @@
   "stars": 2,
   "start": "2026-12-05T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "U-Power Stadium, Monza"
  },
  "soccer-401874984": {
@@ -3352,7 +3623,7 @@
   "stars": 3,
   "start": "2026-12-06T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "San Siro, Milano"
  },
  "soccer-401875006": {
@@ -3409,7 +3680,7 @@
   "stars": 2,
   "start": "2026-12-06T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Allianz Stadium, Torino"
  },
  "soccer-401875011": {
@@ -3461,7 +3732,7 @@
   "stars": 1,
   "start": "2026-12-07T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stadio Pier Luigi Penzo, Venezia"
  },
  "soccer-401875017": {
@@ -3513,7 +3784,7 @@
   "stars": 1,
   "start": "2026-12-06T11:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stadio Luigi Ferraris, Genova"
  },
  "soccer-401875023": {
@@ -3526,7 +3797,7 @@
    "short": "Inter Milan",
    "teamId": "110"
   },
-  "confidence": 60,
+  "confidence": 57,
   "espnId": "401875023",
   "espnLeague": "ita.1",
   "espnSport": "soccer",
@@ -3541,34 +3812,36 @@
   "id": "soccer-401875023",
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401875023",
-  "market": "Moneyline",
+  "market": null,
   "news": [
    "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
    "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
    "January transfer window preview: What do Europe's big clubs need?"
   ],
   "odds": {
-   "mlAway": "-220",
+   "mlAway": "-205",
    "mlAwayOpen": "-255",
-   "mlDraw": "+400",
+   "mlDraw": "+380",
    "mlHome": "+400",
    "mlHomeOpen": "+425",
    "provider": "DraftKings",
-   "spread": "INT -220",
+   "spread": "INT -205",
    "spreadOpen": "INT -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Inter Milan ML (-220)",
-  "reason": "Inter Milan are about 63% no-vig at -220.",
-  "risks": [],
-  "side": "away",
+  "pick": "Pass",
+  "reason": "Inter Milan about 62% no-vig at -205; no edge worth a pick.",
+  "risks": [
+   "line drifted away (-255 → -205)"
+  ],
+  "side": null,
   "slug": "ita.1",
   "sport": "soccer",
-  "stars": 2,
+  "stars": 1,
   "start": "2026-12-05T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stadio Benito Stirpe, Frosinone"
  },
  "soccer-401875029": {
@@ -3620,7 +3893,7 @@
   "stars": 1,
   "start": "2026-12-06T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Olimpico, Roma"
  },
  "soccer-401875107": {
@@ -3672,7 +3945,7 @@
   "stars": 1,
   "start": "2026-12-07T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stadio Artemio Franchi, Firenze"
  },
  "soccer-401876377": {
@@ -3724,7 +3997,7 @@
   "stars": 1,
   "start": "2026-12-06T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stade de l'Aube, Paris"
  },
  "soccer-401876378": {
@@ -3791,7 +4064,7 @@
    "short": "Lorient",
    "teamId": "273"
   },
-  "confidence": 43,
+  "confidence": 42,
   "espnId": "401876379",
   "espnLeague": "fra.1",
   "espnSport": "soccer",
@@ -3812,9 +4085,9 @@
    "January transfer window preview: What do Europe's big clubs need?"
   ],
   "odds": {
-   "mlAway": "+265",
+   "mlAway": "+255",
    "mlAwayOpen": "+260",
-   "mlDraw": "+240",
+   "mlDraw": "+245",
    "mlHome": "+110",
    "mlHomeOpen": "+105",
    "provider": "DraftKings",
@@ -3824,14 +4097,14 @@
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Strasbourg about 46% no-vig at +110; no edge worth a pick.",
+  "reason": "Strasbourg about 45% no-vig at +110; no edge worth a pick.",
   "risks": [],
   "slug": "fra.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-05T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stade de la Meinau, Strasbourg"
  },
  "soccer-401876380": {
@@ -3886,7 +4159,7 @@
   "stars": 1,
   "start": "2026-12-06T16:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Roazhon Park, Rennes"
  },
  "soccer-401876381": {
@@ -3941,7 +4214,7 @@
   "stars": 2,
   "start": "2026-12-05T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stade Jean Bouin, Paris"
  },
  "soccer-401876382": {
@@ -3976,7 +4249,7 @@
    "January transfer window preview: What do Europe's big clubs need?"
   ],
   "odds": {
-   "mlAway": "+900",
+   "mlAway": "+1000",
    "mlAwayOpen": "+750",
    "mlDraw": "+500",
    "mlHome": "-370",
@@ -3984,7 +4257,7 @@
    "provider": "DraftKings",
    "spread": "MON -370",
    "spreadOpen": "MON -1.5",
-   "total": "3.5",
+   "total": "2.5",
    "totalOpen": "3.5"
   },
   "pick": "Monaco ML (-370)",
@@ -3996,7 +4269,7 @@
   "stars": 3,
   "start": "2026-12-05T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stade Louis II, Monaco"
  },
  "soccer-401876383": {
@@ -4048,7 +4321,7 @@
   "stars": 1,
   "start": "2026-12-06T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stade Vélodrome, Marseille"
  },
  "soccer-401876384": {
@@ -4061,7 +4334,7 @@
    "short": "Auxerre",
    "teamId": "172"
   },
-  "confidence": 64,
+  "confidence": 65,
   "espnId": "401876384",
   "espnLeague": "fra.1",
   "espnSport": "soccer",
@@ -4083,9 +4356,9 @@
    "January transfer window preview: What do Europe's big clubs need?"
   ],
   "odds": {
-   "mlAway": "+650",
+   "mlAway": "+700",
    "mlAwayOpen": "+500",
-   "mlDraw": "+380",
+   "mlDraw": "+370",
    "mlHome": "-240",
    "mlHomeOpen": "-200",
    "provider": "DraftKings",
@@ -4095,7 +4368,7 @@
    "totalOpen": "2.5"
   },
   "pick": "Lille ML (-240)",
-  "reason": "Lille are about 67% no-vig at -240.",
+  "reason": "Lille are about 68% no-vig at -240.",
   "risks": [],
   "side": "home",
   "slug": "fra.1",
@@ -4103,7 +4376,7 @@
   "stars": 2,
   "start": "2026-12-05T16:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Decathlon Arena - Stade Pierre-Mauroy, Lille"
  },
  "soccer-401876385": {
@@ -4138,9 +4411,9 @@
    "January transfer window preview: What do Europe's big clubs need?"
   ],
   "odds": {
-   "mlAway": "+700",
+   "mlAway": "+750",
    "mlAwayOpen": "+500",
-   "mlDraw": "+475",
+   "mlDraw": "+450",
    "mlHome": "-295",
    "mlHomeOpen": "-225",
    "provider": "DraftKings",
@@ -4158,7 +4431,7 @@
   "stars": 3,
   "start": "2026-12-05T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stade Bollaert-Delelis, Lens"
  },
  "soccer-401878747": {
@@ -4170,7 +4443,7 @@
    "short": "Brighton",
    "teamId": "331"
   },
-  "confidence": 38,
+  "confidence": 40,
   "espnId": "401878747",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4186,31 +4459,31 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878747",
   "news": [
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-   "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-   "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash"
+   "Premier League live updates: Chelsea lead Liverpool; protests at Man United",
+   "Man United fans trying to disrupt Coventry clash, stopping players from leaving Carrington",
+   "Newcastle captain Dan Burn signs one-year contract extension"
   ],
   "odds": {
-   "mlAway": "+140",
+   "mlAway": "+130",
    "mlAwayOpen": "+135",
-   "mlDraw": "+240",
-   "mlHome": "+200",
+   "mlDraw": "+235",
+   "mlHome": "+220",
    "mlHomeOpen": "+190",
    "provider": "DraftKings",
-   "spread": "BHA +140",
+   "spread": "BHA +130",
    "spreadOpen": "BHA -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Brighton about 40% no-vig at +140; no edge worth a pick.",
+  "reason": "Brighton about 42% no-vig at +130; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-05T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "The City Ground, Nottingham"
  },
  "soccer-401878748": {
@@ -4238,9 +4511,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878748",
   "news": [
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-   "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-   "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash"
+   "Premier League live updates: Chelsea lead Liverpool; protests at Man United",
+   "Man United fans trying to disrupt Coventry clash, stopping players from leaving Carrington",
+   "Newcastle captain Dan Burn signs one-year contract extension"
   ],
   "odds": {
    "mlAway": "+350",
@@ -4262,7 +4535,7 @@
   "stars": 1,
   "start": "2026-12-06T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "St. James' Park, Newcastle-upon-Tyne"
  },
  "soccer-401879209": {
@@ -4290,9 +4563,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879209",
   "news": [
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-   "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-   "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash"
+   "Premier League live updates: Chelsea lead Liverpool; protests at Man United",
+   "Man United fans trying to disrupt Coventry clash, stopping players from leaving Carrington",
+   "Newcastle captain Dan Burn signs one-year contract extension"
   ],
   "odds": {
    "mlAway": "-105",
@@ -4316,7 +4589,7 @@
   "stars": 1,
   "start": "2026-12-06T16:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Tottenham Hotspur Stadium, London"
  },
  "soccer-401879210": {
@@ -4329,7 +4602,7 @@
    "short": "Coventry",
    "teamId": "388"
   },
-  "confidence": 54,
+  "confidence": 52,
   "espnId": "401879210",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4346,26 +4619,26 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879210",
   "market": null,
   "news": [
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-   "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-   "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash"
+   "Premier League live updates: Chelsea lead Liverpool; protests at Man United",
+   "Man United fans trying to disrupt Coventry clash, stopping players from leaving Carrington",
+   "Newcastle captain Dan Burn signs one-year contract extension"
   ],
   "odds": {
-   "mlAway": "+425",
+   "mlAway": "+400",
    "mlAwayOpen": "+475",
-   "mlDraw": "+360",
-   "mlHome": "-175",
+   "mlDraw": "+340",
+   "mlHome": "-165",
    "mlHomeOpen": "-210",
    "provider": "DraftKings",
-   "spread": "MAN -175",
+   "spread": "MAN -165",
    "spreadOpen": "MAN -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Man Utd about 61% no-vig at -175; no edge worth a pick.",
+  "reason": "Man Utd about 59% no-vig at -165; no edge worth a pick.",
   "risks": [
-   "line drifted away (-210 → -175)",
+   "line drifted away (-210 → -165)",
    "opponent in better form (WLWLW)",
    "history stats favor the opponent"
   ],
@@ -4375,11 +4648,11 @@
   "stars": 1,
   "start": "2026-12-05T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Old Trafford, Manchester"
  },
  "soccer-401879211": {
-  "_lastPick": "Leeds ML (-230)",
+  "_lastPick": "Leeds ML (-215)",
   "away": {
    "abbr": "IPS",
    "form": "LDLLD",
@@ -4388,7 +4661,7 @@
    "short": "Ipswich",
    "teamId": "373"
   },
-  "confidence": 66,
+  "confidence": 64,
   "espnId": "401879211",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4405,32 +4678,32 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879211",
   "market": "Moneyline",
   "news": [
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-   "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-   "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash"
+   "Premier League live updates: Chelsea lead Liverpool; protests at Man United",
+   "Man United fans trying to disrupt Coventry clash, stopping players from leaving Carrington",
+   "Newcastle captain Dan Burn signs one-year contract extension"
   ],
   "odds": {
-   "mlAway": "+650",
+   "mlAway": "+600",
    "mlAwayOpen": "+475",
-   "mlDraw": "+370",
-   "mlHome": "-230",
+   "mlDraw": "+360",
+   "mlHome": "-215",
    "mlHomeOpen": "-190",
    "provider": "DraftKings",
-   "spread": "LEE -230",
+   "spread": "LEE -215",
    "spreadOpen": "LEE -1.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
-  "pick": "Leeds ML (-230)",
-  "reason": "Leeds are about 67% no-vig at -230. For: line moved toward Leeds (-190 → -230); form LWWWL vs LDLLD; last-5 shots-on-target margin: LEE +2.0, IPS -5.0.",
+  "pick": "Leeds ML (-215)",
+  "reason": "Leeds are about 65% no-vig at -215. For: form LWWWL vs LDLLD; last-5 shots-on-target margin: LEE +2.0, IPS -5.0.",
   "risks": [],
   "side": "home",
   "slug": "eng.1",
   "sport": "soccer",
-  "stars": 3,
+  "stars": 2,
   "start": "2026-12-05T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Elland Road, Leeds"
  },
  "soccer-401879212": {
@@ -4458,9 +4731,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879212",
   "news": [
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-   "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-   "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash"
+   "Premier League live updates: Chelsea lead Liverpool; protests at Man United",
+   "Man United fans trying to disrupt Coventry clash, stopping players from leaving Carrington",
+   "Newcastle captain Dan Burn signs one-year contract extension"
   ],
   "odds": {
    "mlAway": "+205",
@@ -4484,7 +4757,7 @@
   "stars": 1,
   "start": "2026-12-06T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Hill Dickinson Stadium, Liverpool"
  },
  "soccer-401879213": {
@@ -4535,7 +4808,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-05T12:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-05T04:36:25Z",
   "venue": "Stamford Bridge, London"
  },
@@ -4548,7 +4821,7 @@
    "short": "Man City",
    "teamId": "382"
   },
-  "confidence": 43,
+  "confidence": 44,
   "espnId": "401879214",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4564,24 +4837,24 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879214",
   "news": [
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-   "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-   "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash"
+   "Premier League live updates: Chelsea lead Liverpool; protests at Man United",
+   "Man United fans trying to disrupt Coventry clash, stopping players from leaving Carrington",
+   "Newcastle captain Dan Burn signs one-year contract extension"
   ],
   "odds": {
-   "mlAway": "+105",
+   "mlAway": "+100",
    "mlAwayOpen": "-105",
-   "mlDraw": "+295",
-   "mlHome": "+225",
+   "mlDraw": "+290",
+   "mlHome": "+240",
    "mlHomeOpen": "+245",
    "provider": "DraftKings",
-   "spread": "MNC +105",
+   "spread": "MNC +100",
    "spreadOpen": "MNC -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Man City about 47% no-vig at +105; no edge worth a pick.",
+  "reason": "Man City about 48% no-vig at +100; no edge worth a pick.",
   "risks": [
    "opponent in better form (DWWLW)"
   ],
@@ -4590,7 +4863,7 @@
   "stars": 1,
   "start": "2026-12-05T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Gtech Community Stadium, Brentford"
  },
  "soccer-401879215": {
@@ -4602,7 +4875,7 @@
    "short": "C Palace",
    "teamId": "384"
   },
-  "confidence": 56,
+  "confidence": 55,
   "espnId": "401879215",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4618,14 +4891,14 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879215",
   "news": [
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-   "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-   "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash"
+   "Premier League live updates: Chelsea lead Liverpool; protests at Man United",
+   "Man United fans trying to disrupt Coventry clash, stopping players from leaving Carrington",
+   "Newcastle captain Dan Burn signs one-year contract extension"
   ],
   "odds": {
-   "mlAway": "+390",
+   "mlAway": "+400",
    "mlAwayOpen": "+380",
-   "mlDraw": "+320",
+   "mlDraw": "+310",
    "mlHome": "-150",
    "mlHomeOpen": "-160",
    "provider": "DraftKings",
@@ -4635,18 +4908,18 @@
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Aston Villa about 58% no-vig at -150; no edge worth a pick.",
+  "reason": "Aston Villa about 57% no-vig at -150; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-05T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Villa Park, Birmingham"
  },
  "soccer-401879216": {
-  "_lastPick": "Bournemouth ML (-270)",
+  "_lastPick": "Bournemouth ML (-265)",
   "away": {
    "abbr": "HUL",
    "form": "DWWLD",
@@ -4655,7 +4928,7 @@
    "short": "Hull",
    "teamId": "306"
   },
-  "confidence": 67,
+  "confidence": 68,
   "espnId": "401879216",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4672,24 +4945,24 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879216",
   "market": "Moneyline",
   "news": [
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move",
-   "Newcastle boss told of Tyne-Wear derby importance at petrol station",
-   "Arteta frustrated by Arsenal's run of draws ahead of Spurs clash"
+   "Premier League live updates: Chelsea lead Liverpool; protests at Man United",
+   "Man United fans trying to disrupt Coventry clash, stopping players from leaving Carrington",
+   "Newcastle captain Dan Burn signs one-year contract extension"
   ],
   "odds": {
-   "mlAway": "+700",
+   "mlAway": "+750",
    "mlAwayOpen": "+550",
    "mlDraw": "+400",
-   "mlHome": "-270",
+   "mlHome": "-265",
    "mlHomeOpen": "-230",
    "provider": "DraftKings",
-   "spread": "BOU -270",
+   "spread": "BOU -265",
    "spreadOpen": "BOU -1.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
-  "pick": "Bournemouth ML (-270)",
-  "reason": "Bournemouth are about 69% no-vig at -270. For: last-5 shots-on-target margin: BOU +2.8, HUL +0.0.",
+  "pick": "Bournemouth ML (-265)",
+  "reason": "Bournemouth are about 70% no-vig at -265. For: last-5 shots-on-target margin: BOU +2.8, HUL +0.0.",
   "risks": [],
   "side": "home",
   "slug": "eng.1",
@@ -4697,7 +4970,7 @@
   "stars": 3,
   "start": "2026-12-05T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Vitality Stadium, Bournemouth"
  },
  "soccer-401882777": {
@@ -4709,7 +4982,7 @@
    "short": "Real Sociedad",
    "teamId": "89"
   },
-  "confidence": 46,
+  "confidence": 43,
   "espnId": "401882777",
   "espnLeague": "esp.1",
   "espnSport": "soccer",
@@ -4730,28 +5003,28 @@
    "Real Madrid captain Federico Valverde signs new contract, extends stay to 2031"
   ],
   "odds": {
-   "mlAway": "+260",
+   "mlAway": "+225",
    "mlAwayOpen": "+300",
-   "mlDraw": "+320",
-   "mlHome": "-110",
+   "mlDraw": "+300",
+   "mlHome": "+105",
    "mlHomeOpen": "-140",
    "provider": "DraftKings",
-   "spread": "VIL -110",
+   "spread": "VIL +105",
    "spreadOpen": "VIL -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Villarreal about 50% no-vig at -110; no edge worth a pick.",
+  "reason": "Villarreal about 47% no-vig at +105; no edge worth a pick.",
   "risks": [
-   "line drifted away (-140 → -110)"
+   "line drifted away (-140 → +105)"
   ],
   "slug": "esp.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-05T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Estadio de la Cerámica, Villarreal"
  },
  "soccer-401882778": {
@@ -4806,7 +5079,7 @@
   "stars": 2,
   "start": "2026-12-07T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Ramón Sánchez Pizjuán Stadium, Sevilla"
  },
  "soccer-401882779": {
@@ -4858,7 +5131,7 @@
   "stars": 1,
   "start": "2026-12-05T15:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Estadio de Vallecas, Madrid"
  },
  "soccer-401882780": {
@@ -4891,9 +5164,9 @@
    "Real Madrid captain Federico Valverde signs new contract, extends stay to 2031"
   ],
   "odds": {
-   "mlAway": "+180",
+   "mlAway": "+185",
    "mlAwayOpen": "+180",
-   "mlDraw": "+270",
+   "mlDraw": "+265",
    "mlHome": "+135",
    "mlHomeOpen": "+135",
    "provider": "DraftKings",
@@ -4909,7 +5182,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-05T13:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-05T04:36:25Z",
   "venue": "El Sardineros, Santander"
  },
@@ -4962,7 +5235,7 @@
   "stars": 1,
   "start": "2026-12-06T13:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "El Sadar, Pamplona"
  },
  "soccer-401882782": {
@@ -4974,7 +5247,7 @@
    "short": "Valencia",
    "teamId": "94"
   },
-  "confidence": 34,
+  "confidence": 31,
   "espnId": "401882782",
   "espnLeague": "esp.1",
   "espnSport": "soccer",
@@ -4995,20 +5268,21 @@
    "Real Madrid captain Federico Valverde signs new contract, extends stay to 2031"
   ],
   "odds": {
-   "mlAway": "+225",
+   "mlAway": "+210",
    "mlAwayOpen": "+225",
    "mlDraw": "+190",
-   "mlHome": "+155",
+   "mlHome": "+160",
    "mlHomeOpen": "+135",
    "provider": "DraftKings",
-   "spread": "GET +155",
+   "spread": "GET +160",
    "spreadOpen": "GET -0.5",
    "total": "1.5",
    "totalOpen": "1.5"
   },
   "pick": "Pass",
-  "reason": "Getafe about 38% no-vig at +155; no edge worth a pick.",
+  "reason": "Getafe about 37% no-vig at +160; no edge worth a pick.",
   "risks": [
+   "line drifted away (+135 → +160)",
    "opponent in better form (WDWWL)"
   ],
   "slug": "esp.1",
@@ -5016,11 +5290,11 @@
   "stars": 1,
   "start": "2026-12-06T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Estadio Coliseum, Getafe"
  },
  "soccer-401882783": {
-  "_lastPick": "Barcelona ML (-600)",
+  "_lastPick": "Barcelona ML (-525)",
   "away": {
    "abbr": "CEL",
    "form": "LLLLW",
@@ -5029,7 +5303,7 @@
    "short": "Celta Vigo",
    "teamId": "85"
   },
-  "confidence": 79,
+  "confidence": 77,
   "espnId": "401882783",
   "espnLeague": "esp.1",
   "espnSport": "soccer",
@@ -5053,19 +5327,19 @@
   "odds": {
    "mlAway": "+1200",
    "mlAwayOpen": "+1500",
-   "mlDraw": "+800",
-   "mlHome": "-600",
+   "mlDraw": "+650",
+   "mlHome": "-525",
    "mlHomeOpen": "-1100",
    "provider": "DraftKings",
-   "spread": "BAR -600",
+   "spread": "BAR -525",
    "spreadOpen": "BAR -2.5",
    "total": "3.5",
    "totalOpen": "4.5"
   },
-  "pick": "Barcelona ML (-600)",
-  "reason": "Barcelona are about 82% no-vig at -600. For: form WWWWW vs LLLLW; last-5 shots-on-target margin: BAR +6.8, CEL -1.0.",
+  "pick": "Barcelona ML (-525)",
+  "reason": "Barcelona are about 80% no-vig at -525. For: form WWWWW vs LLLLW; last-5 shots-on-target margin: BAR +6.8, CEL -1.0.",
   "risks": [
-   "line drifted away (-1100 → -600)"
+   "line drifted away (-1100 → -525)"
   ],
   "side": "home",
   "slug": "esp.1",
@@ -5073,7 +5347,7 @@
   "stars": 3,
   "start": "2026-12-05T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Spotify Camp Nou, Barcelona"
  },
  "soccer-401882784": {
@@ -5125,7 +5399,7 @@
   "stars": 1,
   "start": "2026-12-06T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Riyadh Air Metropolitano, Madrid"
  },
  "soccer-401882785": {
@@ -5180,7 +5454,7 @@
   "stars": 2,
   "start": "2026-12-06T15:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "San Mamés, Bilbao"
  },
  "soccer-401882786": {
@@ -5260,9 +5534,9 @@
   "league": "Bundesliga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401884710",
   "news": [
+   "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
    "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
-   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move"
+   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?"
   ],
   "odds": {
    "mlAway": "-120",
@@ -5284,7 +5558,7 @@
   "stars": 1,
   "start": "2026-12-06T16:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg"
  },
  "soccer-401884711": {
@@ -5312,31 +5586,31 @@
   "league": "Bundesliga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401884711",
   "news": [
+   "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
    "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
-   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move"
+   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?"
   ],
   "odds": {
-   "mlAway": "-170",
+   "mlAway": "-165",
    "mlAwayOpen": "-145",
    "mlDraw": "+310",
-   "mlHome": "+380",
+   "mlHome": "+370",
    "mlHomeOpen": "+310",
    "provider": "DraftKings",
-   "spread": "DOR -170",
+   "spread": "DOR -165",
    "spreadOpen": "DOR -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Dortmund about 58% no-vig at -170; no edge worth a pick.",
+  "reason": "Dortmund about 58% no-vig at -165; no edge worth a pick.",
   "risks": [],
   "slug": "ger.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-06T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Veltins Arena, Gelsenkirchen"
  },
  "soccer-401884712": {
@@ -5364,14 +5638,14 @@
   "league": "Bundesliga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401884712",
   "news": [
+   "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
    "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
-   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move"
+   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?"
   ],
   "odds": {
    "mlAway": "+180",
    "mlAwayOpen": "+160",
-   "mlDraw": "+230",
+   "mlDraw": "+225",
    "mlHome": "+140",
    "mlHomeOpen": "+145",
    "provider": "DraftKings",
@@ -5388,7 +5662,7 @@
   "stars": 1,
   "start": "2026-12-05T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Stadion An der Alten Försterei, Berlin"
  },
  "soccer-401884713": {
@@ -5400,7 +5674,7 @@
    "short": "Cologne",
    "teamId": "122"
   },
-  "confidence": 44,
+  "confidence": 45,
   "espnId": "401884713",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -5416,31 +5690,31 @@
   "league": "Bundesliga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401884713",
   "news": [
+   "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
    "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
-   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move"
+   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?"
   ],
   "odds": {
-   "mlAway": "+225",
+   "mlAway": "+235",
    "mlAwayOpen": "+180",
-   "mlDraw": "+280",
-   "mlHome": "-105",
+   "mlDraw": "+285",
+   "mlHome": "-110",
    "mlHomeOpen": "+105",
    "provider": "DraftKings",
-   "spread": "FCA -105",
+   "spread": "FCA -110",
    "spreadOpen": "FCA -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Augsburg about 47% no-vig at -105; no edge worth a pick.",
+  "reason": "Augsburg about 48% no-vig at -110; no edge worth a pick.",
   "risks": [],
   "slug": "ger.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-05T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "WWK Arena, Augsburg"
  },
  "soccer-401884714": {
@@ -5468,9 +5742,9 @@
   "league": "Bundesliga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401884714",
   "news": [
+   "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
    "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
-   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move"
+   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?"
   ],
   "odds": {
    "mlAway": "+205",
@@ -5492,7 +5766,7 @@
   "stars": 1,
   "start": "2026-12-05T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Deutsche Bank Park, Frankfurt"
  },
  "soccer-401884715": {
@@ -5504,7 +5778,7 @@
    "short": "Hoffenheim",
    "teamId": "7911"
   },
-  "confidence": 48,
+  "confidence": 49,
   "espnId": "401884715",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -5520,14 +5794,14 @@
   "league": "Bundesliga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401884715",
   "news": [
+   "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
    "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
-   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move"
+   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?"
   ],
   "odds": {
-   "mlAway": "+265",
+   "mlAway": "+285",
    "mlAwayOpen": "+195",
-   "mlDraw": "+290",
+   "mlDraw": "+280",
    "mlHome": "-125",
    "mlHomeOpen": "+105",
    "provider": "DraftKings",
@@ -5537,18 +5811,18 @@
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Freiburg about 51% no-vig at -125; no edge worth a pick.",
+  "reason": "Freiburg about 52% no-vig at -125; no edge worth a pick.",
   "risks": [],
   "slug": "ger.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-05T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Europa-Park Stadion, Freiburg im Breisgau"
  },
  "soccer-401884716": {
-  "_lastPick": "Leverkusen ML (-360)",
+  "_lastPick": "Leverkusen ML (-280)",
   "away": {
    "abbr": "BMG",
    "form": "LDLWL",
@@ -5557,7 +5831,7 @@
    "short": "Gladbach",
    "teamId": "268"
   },
-  "confidence": 70,
+  "confidence": 64,
   "espnId": "401884716",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -5574,32 +5848,34 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401884716",
   "market": "Moneyline",
   "news": [
+   "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
    "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
-   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move"
+   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?"
   ],
   "odds": {
-   "mlAway": "+650",
+   "mlAway": "+550",
    "mlAwayOpen": "+650",
-   "mlDraw": "+500",
-   "mlHome": "-360",
+   "mlDraw": "+425",
+   "mlHome": "-280",
    "mlHomeOpen": "-390",
    "provider": "DraftKings",
-   "spread": "B04 -360",
+   "spread": "B04 -280",
    "spreadOpen": "B04 -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Leverkusen ML (-360)",
-  "reason": "Leverkusen are about 72% no-vig at -360. For: form LWWWW vs LDLWL.",
-  "risks": [],
+  "pick": "Leverkusen ML (-280)",
+  "reason": "Leverkusen are about 68% no-vig at -280. For: form LWWWW vs LDLWL.",
+  "risks": [
+   "line drifted away (-390 → -280)"
+  ],
   "side": "home",
   "slug": "ger.1",
   "sport": "soccer",
-  "stars": 3,
+  "stars": 2,
   "start": "2026-12-05T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "BayArena, Leverkusen"
  },
  "soccer-401884717": {
@@ -5612,7 +5888,7 @@
    "short": "Mainz",
    "teamId": "2950"
   },
-  "confidence": 58,
+  "confidence": 48,
   "espnId": "401884717",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -5627,34 +5903,36 @@
   "id": "soccer-401884717",
   "league": "Bundesliga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401884717",
-  "market": "Moneyline",
+  "market": null,
   "news": [
+   "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest",
    "Third-choice GK Ulreich's heroics lift depleted Bayern against Paderborn",
-   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?",
-   "Transfer rumors, news: Leverkusen's Tillman linked with Premier League move"
+   "Do Bayern need to enter the transfer market despite victory vs. Paderborn?"
   ],
   "odds": {
-   "mlAway": "+390",
+   "mlAway": "+285",
    "mlAwayOpen": "+350",
-   "mlDraw": "+360",
-   "mlHome": "-190",
+   "mlDraw": "+300",
+   "mlHome": "-135",
    "mlHomeOpen": "-190",
    "provider": "DraftKings",
-   "spread": "RBL -190",
+   "spread": "RBL -135",
    "spreadOpen": "RBL -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "RB Leipzig ML (-190)",
-  "reason": "RB Leipzig are about 61% no-vig at -190.",
-  "risks": [],
-  "side": "home",
+  "pick": "Pass",
+  "reason": "RB Leipzig about 53% no-vig at -135; no edge worth a pick.",
+  "risks": [
+   "line drifted away (-190 → -135)"
+  ],
+  "side": null,
   "slug": "ger.1",
   "sport": "soccer",
-  "stars": 2,
+  "stars": 1,
   "start": "2026-12-05T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Red Bull Arena, Leipzig"
  },
  "soccer-401884718": {
@@ -5762,7 +6040,7 @@
   "stars": 1,
   "start": "2026-12-06T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Estadio Banorte, Mexico City"
  },
  "soccer-401931987": {
@@ -5810,7 +6088,7 @@
   "stars": 1,
   "start": "2026-12-07T02:07Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Estadio Akron, Guadalajara"
  },
  "soccer-401933716": {
@@ -5896,7 +6174,7 @@
   "stars": 2,
   "start": "2026-12-06T23:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "BC Place, Vancouver"
  },
  "soccer-401937455": {
@@ -5907,7 +6185,7 @@
    "short": "Cincinnati",
    "teamId": "18267"
   },
-  "confidence": 38,
+  "confidence": 37,
   "espnId": "401937455",
   "espnLeague": "usa.1",
   "espnSport": "soccer",
@@ -5927,28 +6205,28 @@
    "How much does MLS miss its star foreign players in the playoffs?"
   ],
   "odds": {
-   "mlAway": "+190",
+   "mlAway": "+180",
    "mlAwayOpen": "+205",
    "mlDraw": "+270",
-   "mlHome": "+115",
+   "mlHome": "+120",
    "mlHomeOpen": "-105",
    "provider": "DraftKings",
-   "spread": "CLT +115",
+   "spread": "CLT +120",
    "spreadOpen": "CLT -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Charlotte about 43% no-vig at +115; no edge worth a pick.",
+  "reason": "Charlotte about 42% no-vig at +120; no edge worth a pick.",
   "risks": [
-   "line drifted away (-105 → +115)"
+   "line drifted away (-105 → +120)"
   ],
   "slug": "usa.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-06T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Bank of America Stadium, Charlotte, North Carolina"
  },
  "soccer-401937600": {
@@ -5959,7 +6237,7 @@
    "short": "St. Louis",
    "teamId": "21812"
   },
-  "confidence": 46,
+  "confidence": 45,
   "espnId": "401937600",
   "espnLeague": "usa.1",
   "espnSport": "soccer",
@@ -5979,26 +6257,26 @@
    "How much does MLS miss its star foreign players in the playoffs?"
   ],
   "odds": {
-   "mlAway": "+265",
+   "mlAway": "+260",
    "mlAwayOpen": "+215",
-   "mlDraw": "+265",
-   "mlHome": "-115",
+   "mlDraw": "+255",
+   "mlHome": "-110",
    "mlHomeOpen": "+100",
    "provider": "DraftKings",
-   "spread": "DAL -115",
+   "spread": "DAL -110",
    "spreadOpen": "DAL -0.5",
    "total": "2.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Dallas about 49% no-vig at -115; no edge worth a pick.",
+  "reason": "Dallas about 48% no-vig at -110; no edge worth a pick.",
   "risks": [],
   "slug": "usa.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-06T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Toyota Stadium, Toyota Stadium"
  },
  "soccer-401937601": {
@@ -6009,7 +6287,7 @@
    "short": "Columbus",
    "teamId": "183"
   },
-  "confidence": 35,
+  "confidence": 34,
   "espnId": "401937601",
   "espnLeague": "usa.1",
   "espnSport": "soccer",
@@ -6031,17 +6309,17 @@
   "odds": {
    "mlAway": "+175",
    "mlAwayOpen": "+165",
-   "mlDraw": "+235",
-   "mlHome": "+140",
+   "mlDraw": "+220",
+   "mlHome": "+145",
    "mlHomeOpen": "+145",
    "provider": "DraftKings",
-   "spread": "NE +140",
+   "spread": "NE +145",
    "spreadOpen": "NE -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "New England about 39% no-vig at +140; no edge worth a pick.",
+  "reason": "New England about 38% no-vig at +145; no edge worth a pick.",
   "risks": [
    "opponent in better form (WWWWW)"
   ],
@@ -6050,7 +6328,7 @@
   "stars": 1,
   "start": "2026-12-06T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T04:36:25Z",
+  "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Gillette Stadium, Foxborough, Massachusetts"
  }
 }
