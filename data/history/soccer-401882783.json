@@ -1,0 +1,264 @@
+{
+ "id": "soccer-401882783",
+ "sport": "soccer",
+ "league": "LaLiga",
+ "start": "2026-12-05T20:00Z",
+ "home": {
+  "name": "Barcelona",
+  "abbr": "BAR",
+  "teamId": "83",
+  "score": 4.0
+ },
+ "away": {
+  "name": "Celta Vigo",
+  "abbr": "CEL",
+  "teamId": "85",
+  "score": 1.0
+ },
+ "odds": {
+  "mlAway": "+1300",
+  "mlAwayOpen": "+1500",
+  "mlDraw": "+700",
+  "mlHome": "-575",
+  "mlHomeOpen": "-1100",
+  "provider": "DraftKings",
+  "spread": "BAR -575",
+  "spreadOpen": "BAR -2.5",
+  "total": "3.5",
+  "totalOpen": "4.5"
+ },
+ "espnWinProb": null,
+ "teams": {
+  "home": {
+   "abbr": "BAR",
+   "stats": {
+    "foulsCommitted": "14",
+    "yellowCards": "1",
+    "redCards": "0",
+    "offsides": "0",
+    "wonCorners": "2",
+    "saves": "4",
+    "possessionPct": "63.9",
+    "totalShots": "21",
+    "shotsOnTarget": "6",
+    "shotPct": "0.3",
+    "penaltyKickGoals": "0",
+    "penaltyKickShots": "0",
+    "accuratePasses": "614",
+    "totalPasses": "666",
+    "passPct": "0.9",
+    "accurateCrosses": "2",
+    "totalCrosses": "11",
+    "crossPct": "0.2",
+    "totalLongBalls": "37",
+    "accurateLongBalls": "25",
+    "longballPct": "0.7",
+    "blockedShots": "1",
+    "effectiveTackles": "7",
+    "totalTackles": "10",
+    "tacklePct": "0.7",
+    "interceptions": "5",
+    "effectiveClearance": "24",
+    "totalClearance": "24"
+   }
+  },
+  "away": {
+   "abbr": "CEL",
+   "stats": {
+    "foulsCommitted": "14",
+    "yellowCards": "5",
+    "redCards": "0",
+    "offsides": "5",
+    "wonCorners": "3",
+    "saves": "2",
+    "possessionPct": "36.1",
+    "totalShots": "8",
+    "shotsOnTarget": "5",
+    "shotPct": "0.6",
+    "penaltyKickGoals": "0",
+    "penaltyKickShots": "0",
+    "accuratePasses": "284",
+    "totalPasses": "368",
+    "passPct": "0.8",
+    "accurateCrosses": "0",
+    "totalCrosses": "10",
+    "crossPct": "0.0",
+    "totalLongBalls": "44",
+    "accurateLongBalls": "13",
+    "longballPct": "0.3",
+    "blockedShots": "2",
+    "effectiveTackles": "15",
+    "totalTackles": "23",
+    "tacklePct": "0.7",
+    "interceptions": "6",
+    "effectiveClearance": "15",
+    "totalClearance": "15"
+   }
+  }
+ },
+ "keyEvents": [
+  {
+   "type": "Kickoff",
+   "clock": "",
+   "team": null,
+   "text": "First Half begins."
+  },
+  {
+   "type": "Start Delay",
+   "clock": "4'",
+   "team": null,
+   "text": ""
+  },
+  {
+   "type": "End Delay",
+   "clock": "6'",
+   "team": null,
+   "text": ""
+  },
+  {
+   "type": "Goal",
+   "clock": "42'",
+   "team": null,
+   "text": "Goal! Barcelona 1, Celta Vigo 0. Gavi (Barcelona) right footed shot from outside the box to the bottom right corner."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "45'+4'",
+   "team": null,
+   "text": "Marcos Alonso (Celta Vigo) is shown the yellow card for a bad foul."
+  },
+  {
+   "type": "Halftime",
+   "clock": "45'+4'",
+   "team": null,
+   "text": ""
+  },
+  {
+   "type": "Substitution",
+   "clock": "45'",
+   "team": null,
+   "text": "Substitution, Celta Vigo. Javi Galán replaces Marcos Alonso."
+  },
+  {
+   "type": "Substitution",
+   "clock": "45'",
+   "team": null,
+   "text": "Substitution, Celta Vigo. Hugo Álvarez replaces Couhaib Driouech."
+  },
+  {
+   "type": "Substitution",
+   "clock": "45'",
+   "team": null,
+   "text": "Substitution, Celta Vigo. Williot Swedberg replaces Álvaro Núñez."
+  },
+  {
+   "type": "Start 2nd Half",
+   "clock": "45'",
+   "team": null,
+   "text": "Second Half begins Barcelona 1, Celta Vigo 0."
+  },
+  {
+   "type": "Substitution",
+   "clock": "56'",
+   "team": null,
+   "text": "Substitution, Barcelona. Raphinha replaces Gabriel Jesus."
+  },
+  {
+   "type": "Substitution",
+   "clock": "56'",
+   "team": null,
+   "text": "Substitution, Barcelona. Pedri replaces Gavi."
+  },
+  {
+   "type": "Goal",
+   "clock": "57'",
+   "team": null,
+   "text": "Goal! Barcelona 2, Celta Vigo 0. Anthony Gordon (Barcelona) right footed shot from the left side of the box to the bottom right corner. Assisted by João Cancelo."
+  },
+  {
+   "type": "Substitution",
+   "clock": "58'",
+   "team": null,
+   "text": "Substitution, Celta Vigo. Hugo Burcio replaces Andrés Antañón."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "65'",
+   "team": null,
+   "text": "Javi Galán (Celta Vigo) is shown the yellow card for a bad foul."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "67'",
+   "team": null,
+   "text": "Hugo Burcio (Celta Vigo) is shown the yellow card for a bad foul."
+  },
+  {
+   "type": "Goal",
+   "clock": "68'",
+   "team": null,
+   "text": "Goal! Barcelona 3, Celta Vigo 0. Raphinha (Barcelona) left footed shot from the centre of the box to the high centre of the goal. Assisted by Fermín López."
+  },
+  {
+   "type": "Substitution",
+   "clock": "72'",
+   "team": null,
+   "text": "Substitution, Barcelona. Gerard Martín replaces Rodri."
+  },
+  {
+   "type": "Substitution",
+   "clock": "72'",
+   "team": null,
+   "text": "Substitution, Barcelona. Dani Olmo replaces Anthony Gordon."
+  },
+  {
+   "type": "Substitution",
+   "clock": "73'",
+   "team": null,
+   "text": "Substitution, Celta Vigo. Iago Aspas replaces Pablo Durán."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "76'",
+   "team": null,
+   "text": "Javi Rueda (Celta Vigo) is shown the yellow card for a bad foul."
+  },
+  {
+   "type": "Substitution",
+   "clock": "80'",
+   "team": null,
+   "text": "Substitution, Barcelona. Brian Fariñas replaces Eric García."
+  },
+  {
+   "type": "Goal",
+   "clock": "81'",
+   "team": null,
+   "text": "Goal! Barcelona 4, Celta Vigo 0. Raphinha (Barcelona) right footed shot from very close range to the centre of the goal. Assisted by Karim Adeyemi."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "83'",
+   "team": null,
+   "text": "Fermín López (Barcelona) is shown the yellow card."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "84'",
+   "team": null,
+   "text": "Ilaix Moriba (Celta Vigo) is shown the yellow card for a bad foul."
+  },
+  {
+   "type": "Goal",
+   "clock": "89'",
+   "team": null,
+   "text": "Goal! Barcelona 4, Celta Vigo 1. Williot Swedberg (Celta Vigo) right footed shot from the right side of the box to the centre of the goal."
+  },
+  {
+   "type": "End Regular Time",
+   "clock": "90'+4'",
+   "team": null,
+   "text": ""
+  }
+ ],
+ "scoringPlays": []
+}

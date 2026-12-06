@@ -1,232 +1,4 @@
 {
- "nba-401909450": {
-  "away": {
-   "abbr": "PHI",
-   "form": "WWLWW",
-   "injuries": [
-    "Dean Wade (F) – Out, Hamstring",
-    "Jaylen Brown (G) – Out, Hamstring"
-   ],
-   "name": "Philadelphia 76ers",
-   "record": "18-6",
-   "short": "76ers",
-   "teamId": "20"
-  },
-  "confidence": 45,
-  "espnId": "401909450",
-  "espnLeague": "nba",
-  "espnSport": "basketball",
-  "espnWinProb": {
-   "away": 49.8,
-   "home": 50.2
-  },
-  "home": {
-   "abbr": "ATL",
-   "form": "LLWWW",
-   "injuries": [
-    "Asa Newell (F) – Out, Toe",
-    "CJ McCollum (G) – Out, Calf"
-   ],
-   "name": "Atlanta Hawks",
-   "record": "14-8",
-   "short": "Hawks",
-   "teamId": "1"
-  },
-  "id": "nba-401909450",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Hamstring",
-     "player": "Dean Wade",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Hamstring",
-     "player": "Jaylen Brown",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Achilles",
-     "player": "Ariel Hukporti",
-     "pos": "C",
-     "stale": true,
-     "status": "Out"
-    }
-   ],
-   "home": [
-    {
-     "detail": "Toe",
-     "player": "Asa Newell",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Calf",
-     "player": "CJ McCollum",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Foot",
-     "player": "Mouhamed Gueye",
-     "pos": "F",
-     "stale": true,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Henri Veesaar",
-     "pos": "C",
-     "stale": true,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NBA",
-  "link": "https://www.espn.com/nba/game/_/gameId/401909450",
-  "news": [
-   "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
-   "Stephen Curry back at Warriors practice as he nears return",
-   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
-  ],
-  "odds": {
-   "mlAway": "-110",
-   "mlAwayOpen": "-158",
-   "mlHome": "-108",
-   "mlHomeOpen": "+133",
-   "provider": "DraftKings",
-   "spread": "PHI -1.5",
-   "spreadOpen": "PHI -3.5",
-   "total": "226.5",
-   "totalOpen": "227.5"
-  },
-  "pick": "Pass",
-  "reason": "PHI about 50% no-vig at -110; no edge worth a pick.",
-  "risks": [
-   "line drifted away (-158 → -110)"
-  ],
-  "slug": "nba",
-  "sport": "nba",
-  "stars": 1,
-  "start": "2026-12-05T00:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-04T23:25:08Z",
-  "venue": "State Farm Arena, Atlanta"
- },
- "nba-401909451": {
-  "_lastPick": "SA ML (-327)",
-  "away": {
-   "abbr": "SA",
-   "form": "WLWWL",
-   "injuries": [
-    "Tobias Harris (F) – Out, Calf",
-    "Jayden Quaintance (F) – Out, Knee"
-   ],
-   "name": "San Antonio Spurs",
-   "record": "18-5",
-   "short": "Spurs",
-   "teamId": "24"
-  },
-  "confidence": 72,
-  "espnId": "401909451",
-  "espnLeague": "nba",
-  "espnSport": "basketball",
-  "espnWinProb": {
-   "away": 75.9,
-   "home": 24.1
-  },
-  "home": {
-   "abbr": "DAL",
-   "form": "LLWWW",
-   "injuries": [
-    "Tobi Lawal (F) – Out, Groin",
-    "Tarik Biberovic (F) – Out, Heel",
-    "Dereck Lively II (C) – Out, Foot"
-   ],
-   "name": "Dallas Mavericks",
-   "record": "12-9",
-   "short": "Mavericks",
-   "teamId": "6"
-  },
-  "id": "nba-401909451",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Calf",
-     "player": "Tobias Harris",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Jayden Quaintance",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    }
-   ],
-   "home": [
-    {
-     "detail": "Groin",
-     "player": "Tobi Lawal",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Heel",
-     "player": "Tarik Biberovic",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Foot",
-     "player": "Dereck Lively II",
-     "pos": "C",
-     "stale": false,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NBA",
-  "link": "https://www.espn.com/nba/game/_/gameId/401909451",
-  "market": "Moneyline",
-  "news": [
-   "Pistons' Cade Cunningham ruled out for NBA Cup game vs. Celtics",
-   "Stephen Curry back at Warriors practice as he nears return",
-   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
-  ],
-  "odds": {
-   "mlAway": "-327",
-   "mlAwayOpen": "-361",
-   "mlHome": "+263",
-   "mlHomeOpen": "+288",
-   "provider": "DraftKings",
-   "spread": "SA -8.5",
-   "spreadOpen": "SA -9.5",
-   "total": "224.5",
-   "totalOpen": "221.5"
-  },
-  "pick": "SA ML (-327)",
-  "reason": "SA are about 74% no-vig at -327; ESPN's model has 76%. For: last-5 scoring margin: DAL -1.4, SA +4.6. Capped at 2★: NBA capped by lessons.",
-  "risks": [],
-  "side": "away",
-  "slug": "nba",
-  "sport": "nba",
-  "stars": 2,
-  "start": "2026-12-05T02:30Z",
-  "state": "in",
-  "updatedAt": "2026-12-04T23:25:08Z",
-  "venue": "American Airlines Center, Dallas"
- },
  "nba-401909452": {
   "_lastPick": "BOS ML (-218)",
   "away": {
@@ -315,12 +87,12 @@
   "sport": "nba",
   "stars": 2,
   "start": "2026-12-06T00:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-05T21:33:11Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401909453": {
-  "_lastPick": "POR ML (-181)",
+  "_lastPick": "POR ML (-170)",
   "away": {
    "abbr": "MEM",
    "form": "LLLWW",
@@ -340,8 +112,8 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 39.3,
-   "home": 60.7
+   "away": 37.5,
+   "home": 62.5
   },
   "home": {
    "abbr": "POR",
@@ -437,23 +209,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401909453",
   "market": "Moneyline",
   "news": [
+   "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
    "Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday",
-   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win"
   ],
   "odds": {
-   "mlAway": "+152",
+   "mlAway": "+142",
    "mlAwayOpen": "+113",
-   "mlHome": "-181",
+   "mlHome": "-170",
    "mlHomeOpen": "-134",
    "provider": "DraftKings",
-   "spread": "POR -4.5",
+   "spread": "POR -3.5",
    "spreadOpen": "POR -2.5",
-   "total": "223.5",
+   "total": "222.5",
    "totalOpen": "226.5"
   },
-  "pick": "POR ML (-181)",
-  "reason": "POR are about 62% no-vig at -181; ESPN's model has 61%. For: line moved toward POR (-134 → -181).",
+  "pick": "POR ML (-170)",
+  "reason": "POR are about 60% no-vig at -170; ESPN's model has 62%. For: line moved toward POR (-134 → -170).",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -461,7 +233,7 @@
   "stars": 2,
   "start": "2026-12-06T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Moda Center, Portland"
  },
  "nba-401937079": {
@@ -494,14 +266,15 @@
   "stars": 1,
   "start": "2026-12-08T05:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z"
+  "updatedAt": "2026-12-06T02:42:41Z"
  },
  "nba-401937080": {
   "away": {
-   "abbr": "TBD",
-   "name": "TBD",
-   "short": "TBD",
-   "teamId": "-2"
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "record": "19-5",
+   "short": "Spurs",
+   "teamId": "24"
   },
   "espnId": "401937080",
   "espnLeague": "nba",
@@ -526,7 +299,7 @@
   "stars": 1,
   "start": "2026-12-08T05:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z"
+  "updatedAt": "2026-12-06T02:42:41Z"
  },
  "nba-401937096": {
   "_lastPick": "HOU ML (-410)",
@@ -534,7 +307,7 @@
    "abbr": "PHX",
    "form": "WLLLL",
    "injuries": [
-    "Dejounte Murray (G) – Out, Ankle"
+    "Dejounte Murray (G) – Out, Not Injury Related"
    ],
    "name": "Phoenix Suns",
    "record": "10-11",
@@ -562,7 +335,7 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Ankle",
+     "detail": "Not Injury Related",
      "player": "Dejounte Murray",
      "pos": "G",
      "stale": false,
@@ -582,9 +355,9 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401937096",
   "market": "Moneyline",
   "news": [
+   "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
    "Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday",
-   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win"
   ],
   "odds": {
    "mlAway": "+322",
@@ -594,7 +367,7 @@
    "provider": "DraftKings",
    "spread": "HOU -9.5",
    "spreadOpen": "HOU -8.5",
-   "total": "219.5",
+   "total": "220.5",
    "totalOpen": "220.5"
   },
   "pick": "HOU ML (-410)",
@@ -606,7 +379,7 @@
   "stars": 2,
   "start": "2026-12-06T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Toyota Center (Houston), Houston"
  },
  "nba-401937097": {
@@ -627,14 +400,15 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 38.4,
-   "home": 61.6
+   "away": 38.8,
+   "home": 61.2
   },
   "home": {
    "abbr": "UTAH",
    "form": "LWWLL",
    "injuries": [
-    "Svi Mykhailiuk (G) – Out, Calf"
+    "Svi Mykhailiuk (G) – Out, Calf",
+    "Josh Green (G) – Out, Ankle"
    ],
    "name": "Utah Jazz",
    "record": "5-18",
@@ -668,6 +442,13 @@
      "status": "Out"
     },
     {
+     "detail": "Ankle",
+     "player": "Josh Green",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
      "detail": "Hand",
      "player": "Lauri Markkanen",
      "pos": "F",
@@ -686,9 +467,9 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401937097",
   "news": [
+   "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
    "Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday",
-   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win"
   ],
   "odds": {
    "mlAway": "+136",
@@ -711,7 +492,7 @@
   "stars": 1,
   "start": "2026-12-06T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Delta Center, Salt Lake City"
  },
  "nba-401937098": {
@@ -729,13 +510,13 @@
    "short": "Magic",
    "teamId": "19"
   },
-  "confidence": 52,
+  "confidence": 51,
   "espnId": "401937098",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 39.3,
-   "home": 60.7
+   "away": 41.8,
+   "home": 58.2
   },
   "home": {
    "abbr": "CLE",
@@ -809,9 +590,9 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401937098",
   "news": [
+   "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
    "Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday",
-   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win"
   ],
   "odds": {
    "mlAway": "+113",
@@ -821,7 +602,7 @@
    "provider": "DraftKings",
    "spread": "CLE -2.5",
    "spreadOpen": "CLE -3.5",
-   "total": "220.5",
+   "total": "221.5",
    "totalOpen": "221.5"
   },
   "pick": "Pass",
@@ -835,11 +616,11 @@
   "stars": 1,
   "start": "2026-12-06T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401937099": {
-  "_lastPick": "NY ML (-484)",
+  "_lastPick": "NY ML (-574)",
   "away": {
    "abbr": "WSH",
    "form": "LLLLW",
@@ -851,19 +632,19 @@
    "short": "Wizards",
    "teamId": "27"
   },
-  "confidence": 77,
+  "confidence": 80,
   "espnId": "401937099",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 20.6,
-   "home": 79.4
+   "away": 16.0,
+   "home": 84.0
   },
   "home": {
    "abbr": "NY",
    "form": "LLLLW",
    "injuries": [
-    "Andre Drummond (C) – Out, Concussion"
+    "Jordan Clarkson (G) – Out, Foot"
    ],
    "name": "New York Knicks",
    "record": "12-10",
@@ -897,9 +678,9 @@
    ],
    "home": [
     {
-     "detail": "Concussion",
-     "player": "Andre Drummond",
-     "pos": "C",
+     "detail": "Foot",
+     "player": "Jordan Clarkson",
+     "pos": "G",
      "stale": false,
      "status": "Out"
     }
@@ -909,23 +690,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401937099",
   "market": "Moneyline",
   "news": [
+   "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
    "Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday",
-   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win"
   ],
   "odds": {
-   "mlAway": "+371",
+   "mlAway": "+429",
    "mlAwayOpen": "+412",
-   "mlHome": "-484",
+   "mlHome": "-574",
    "mlHomeOpen": "-546",
    "provider": "DraftKings",
    "spread": "NY -11.5",
    "spreadOpen": "NY -12.5",
-   "total": "216.5",
+   "total": "218.5",
    "totalOpen": "215.5"
   },
-  "pick": "NY ML (-484)",
-  "reason": "NY are about 80% no-vig at -484; ESPN's model has 79%.",
+  "pick": "NY ML (-574)",
+  "reason": "NY are about 82% no-vig at -574; ESPN's model has 84%.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -933,11 +714,11 @@
   "stars": 2,
   "start": "2026-12-06T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Madison Square Garden, New York"
  },
  "nba-401937100": {
-  "_lastPick": "MIN ML (-288)",
+  "_lastPick": "MIN ML (-296)",
   "away": {
    "abbr": "LAC",
    "form": "LWLLL",
@@ -954,8 +735,8 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 15.4,
-   "home": 84.6
+   "away": 15.8,
+   "home": 84.2
   },
   "home": {
    "abbr": "MIN",
@@ -983,6 +764,13 @@
     {
      "detail": "Knee",
      "player": "Bradley Beal",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
+    },
+    {
+     "detail": "Shoulder",
+     "player": "Jordan Miller",
      "pos": "G",
      "stale": true,
      "status": "Out"
@@ -1023,23 +811,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401937100",
   "market": "Moneyline",
   "news": [
+   "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
    "Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday",
-   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win"
   ],
   "odds": {
-   "mlAway": "+234",
+   "mlAway": "+241",
    "mlAwayOpen": "+204",
-   "mlHome": "-288",
+   "mlHome": "-296",
    "mlHomeOpen": "-248",
    "provider": "DraftKings",
    "spread": "MIN -7.5",
    "spreadOpen": "MIN -7.5",
-   "total": "221.5",
+   "total": "219.5",
    "totalOpen": "221.5"
   },
-  "pick": "MIN ML (-288)",
-  "reason": "MIN are about 71% no-vig at -288; ESPN's model has 85%. For: ESPN model 85% vs market 71%; form WWWLW vs LWLLL; last-5 scoring margin: MIN +6.2, LAC -2.6. Capped at 2★: NBA capped by lessons.",
+  "pick": "MIN ML (-296)",
+  "reason": "MIN are about 72% no-vig at -296; ESPN's model has 84%. For: ESPN model 84% vs market 72%; form WWWLW vs LWLLL; last-5 scoring margin: MIN +6.2, LAC -2.6. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1047,7 +835,7 @@
   "stars": 2,
   "start": "2026-12-07T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Target Center, Minneapolis"
  },
  "nba-401937101": {
@@ -1060,13 +848,13 @@
    "short": "Lakers",
    "teamId": "13"
   },
-  "confidence": 51,
+  "confidence": 49,
   "espnId": "401937101",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 48.3,
-   "home": 51.7
+   "away": 43.8,
+   "home": 56.2
   },
   "home": {
    "abbr": "OKC",
@@ -1112,20 +900,27 @@
      "pos": "G",
      "stale": true,
      "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Chet Holmgren",
+     "pos": "C",
+     "stale": true,
+     "status": "Out"
     }
    ]
   },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401937101",
   "news": [
+   "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
    "Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday",
-   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win"
   ],
   "odds": {
-   "mlAway": "-136",
+   "mlAway": "-142",
    "mlAwayOpen": "-136",
-   "mlHome": "+115",
+   "mlHome": "+120",
    "mlHomeOpen": "+115",
    "provider": "DraftKings",
    "spread": "LAL -2.5",
@@ -1134,20 +929,20 @@
    "totalOpen": "223.5"
   },
   "pick": "Pass",
-  "reason": "LAL about 55% no-vig at -136; no edge worth a pick.",
+  "reason": "LAL about 56% no-vig at -142; no edge worth a pick.",
   "risks": [
-   "ESPN model only 48% vs market 55%"
+   "ESPN model only 44% vs market 56%"
   ],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-07T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Paycom Center, Oklahoma City"
  },
  "nba-401937102": {
-  "_lastPick": "DEN ML (-790)",
+  "_lastPick": "DEN ML (-940)",
   "away": {
    "abbr": "SAC",
    "form": "LLLLL",
@@ -1159,7 +954,7 @@
    "short": "Kings",
    "teamId": "23"
   },
-  "confidence": 83,
+  "confidence": 84,
   "espnId": "401937102",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1210,23 +1005,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401937102",
   "market": "Moneyline",
   "news": [
+   "Sources: Warriors expect Stephen Curry back vs. Pelicans on Monday",
    "Fantasy basketball adds and NBA bets: Pistons and Blazers stand out on Saturday",
-   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win",
-   "2026 NBA Cup: Schedule, scores, quarterfinal matchups and updates"
+   "Victor Wembanyama calls Spurs' starting five NBA's best after scoring 40 in win"
   ],
   "odds": {
-   "mlAway": "+554",
+   "mlAway": "+630",
    "mlAwayOpen": "+466",
-   "mlHome": "-790",
+   "mlHome": "-940",
    "mlHomeOpen": "-640",
    "provider": "DraftKings",
    "spread": "DEN -14.5",
    "spreadOpen": "DEN -14.5",
-   "total": "228.5",
+   "total": "229.5",
    "totalOpen": "228.5"
   },
-  "pick": "DEN ML (-790)",
-  "reason": "DEN are about 85% no-vig at -790; ESPN's model has 88%.",
+  "pick": "DEN ML (-940)",
+  "reason": "DEN are about 87% no-vig at -940; ESPN's model has 88%.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1234,7 +1029,7 @@
   "stars": 2,
   "start": "2026-12-07T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Ball Arena, Denver"
  },
  "nba-401937103": {
@@ -1269,7 +1064,7 @@
   "stars": 1,
   "start": "2026-12-08T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Gainbridge Fieldhouse, Indianapolis"
  },
  "nba-401937104": {
@@ -1304,7 +1099,7 @@
   "stars": 1,
   "start": "2026-12-08T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Scotiabank Arena, Toronto"
  },
  "nba-401937105": {
@@ -1339,7 +1134,7 @@
   "stars": 1,
   "start": "2026-12-08T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "United Center, Chicago"
  },
  "nba-401937106": {
@@ -1374,7 +1169,7 @@
   "stars": 1,
   "start": "2026-12-08T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "ncaaf-401858318": {
@@ -1491,64 +1286,9 @@
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-06T01:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-05T21:33:11Z",
   "venue": "Alamodome, San Antonio"
- },
- "ncaaf-401869533": {
-  "away": {
-   "abbr": "TTU",
-   "form": "WWWWW",
-   "name": "#9 Texas Tech",
-   "record": "11-1",
-   "short": "Texas Tech",
-   "teamId": "2641"
-  },
-  "confidence": 49,
-  "espnId": "401869533",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 46.2,
-   "home": 53.8
-  },
-  "home": {
-   "abbr": "UTAH",
-   "form": "WWWWW",
-   "name": "#2 Utah",
-   "record": "12-0",
-   "short": "Utah",
-   "teamId": "254"
-  },
-  "id": "ncaaf-401869533",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401869533",
-  "news": [
-   "UCLA adds four-star QB Dane Weber to 2027 recruiting class",
-   "College football conference championship games this weekend",
-   "Where to watch 2026 CFP Selection Show"
-  ],
-  "odds": {
-   "mlAway": "-105",
-   "mlAwayOpen": "+110",
-   "mlHome": "-115",
-   "mlHomeOpen": "-130",
-   "provider": "DraftKings",
-   "spread": "UTAH -1.5",
-   "spreadOpen": "UTAH -2.5",
-   "total": "62.5",
-   "totalOpen": "56.5"
-  },
-  "pick": "Pass",
-  "reason": "UTAH about 51% no-vig at -115; no edge worth a pick.",
-  "risks": [],
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 1,
-  "start": "2026-12-05T01:00Z",
-  "state": "in",
-  "updatedAt": "2026-12-04T23:25:08Z",
-  "venue": "AT&T Stadium, Arlington"
  },
  "ncaaf-401869534": {
   "_lastPick": "IU ML (-650)",
@@ -1604,67 +1344,9 @@
   "sport": "ncaaf",
   "stars": 3,
   "start": "2026-12-06T01:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-05T21:33:11Z",
   "venue": "Lucas Oil Stadium, Indianapolis"
- },
- "ncaaf-401869535": {
-  "_lastPick": "LIB ML (-500)",
-  "away": {
-   "abbr": "JXST",
-   "form": "WWLWW",
-   "name": "Jacksonville State Gamecocks",
-   "record": "10-3",
-   "short": "Jax State",
-   "teamId": "55"
-  },
-  "confidence": 79,
-  "espnId": "401869535",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 18.7,
-   "home": 81.3
-  },
-  "home": {
-   "abbr": "LIB",
-   "form": "WWWWW",
-   "name": "Liberty Flames",
-   "record": "11-2",
-   "short": "Liberty",
-   "teamId": "2335"
-  },
-  "id": "ncaaf-401869535",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401869535",
-  "market": "Moneyline",
-  "news": [
-   "What every CFB team is wearing this conference championship weekend",
-   "Should Texas lose its CFP bye if Longhorns don't beat Georgia?",
-   "Connelly: Breaking down all 10 conference championship games"
-  ],
-  "odds": {
-   "mlAway": "+380",
-   "mlAwayOpen": "+370",
-   "mlHome": "-500",
-   "mlHomeOpen": "-485",
-   "provider": "DraftKings",
-   "spread": "LIB -11.5",
-   "spreadOpen": "LIB -12.5",
-   "total": "51.5",
-   "totalOpen": "52.5"
-  },
-  "pick": "LIB ML (-500)",
-  "reason": "LIB are about 80% no-vig at -500; ESPN's model has 81%. For: last-5 scoring margin: LIB +19.7, JXST +3.0.",
-  "risks": [],
-  "side": "home",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 3,
-  "start": "2026-12-04T23:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-04T16:20:33Z",
-  "venue": "Williams Stadium (VA), Lynchburg"
  },
  "ncaaf-401869536": {
   "_lastPick": "TOL ML (-305)",
@@ -1788,7 +1470,7 @@
    "abbr": "TEX",
    "form": "WWWWW",
    "name": "#3 Texas",
-   "record": "10-2",
+   "record": "10-3",
    "short": "Texas",
    "teamId": "251"
   },
@@ -1804,7 +1486,7 @@
    "abbr": "UGA",
    "form": "WWWWW",
    "name": "#1 Georgia",
-   "record": "11-1",
+   "record": "12-1",
    "short": "Georgia",
    "teamId": "61"
   },
@@ -1838,128 +1520,12 @@
   "sport": "ncaaf",
   "stars": 2,
   "start": "2026-12-05T21:00Z",
-  "state": "in",
+  "state": "post",
   "updatedAt": "2026-12-05T13:43:40Z",
   "venue": "Mercedes-Benz Stadium, Atlanta"
  },
- "ncaaf-401869546": {
-  "_lastPick": "GASO ML (-170)",
-  "away": {
-   "abbr": "LT",
-   "form": "LWWWW",
-   "name": "Louisiana Tech Bulldogs",
-   "record": "9-4",
-   "short": "Louisiana Tech",
-   "teamId": "2348"
-  },
-  "confidence": 60,
-  "espnId": "401869546",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 34.7,
-   "home": 65.3
-  },
-  "home": {
-   "abbr": "GASO",
-   "form": "WWWWW",
-   "name": "Georgia Southern Eagles",
-   "record": "9-4",
-   "short": "GA Southern",
-   "teamId": "290"
-  },
-  "id": "ncaaf-401869546",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401869546",
-  "market": "Moneyline",
-  "news": [
-   "UCLA adds four-star QB Dane Weber to 2027 recruiting class",
-   "College football conference championship games this weekend",
-   "Where to watch 2026 CFP Selection Show"
-  ],
-  "odds": {
-   "mlAway": "+142",
-   "mlAwayOpen": "+140",
-   "mlHome": "-170",
-   "mlHomeOpen": "-166",
-   "provider": "DraftKings",
-   "spread": "GASO -3.5",
-   "spreadOpen": "GASO -3.5",
-   "total": "50.5",
-   "totalOpen": "49.5"
-  },
-  "pick": "GASO ML (-170)",
-  "reason": "GASO are about 60% no-vig at -170; ESPN's model has 65%. For: last-5 scoring margin: GASO +31.0, LT +13.0.",
-  "risks": [],
-  "side": "home",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 2,
-  "start": "2026-12-05T00:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-04T23:25:08Z",
-  "venue": "Allen E. Paulson Stadium, Statesboro"
- },
- "ncaaf-401874049": {
-  "_lastPick": "UNM ML (-355)",
-  "away": {
-   "abbr": "NDSU",
-   "form": "WWWWL",
-   "name": "North Dakota State Bison",
-   "record": "10-2",
-   "short": "N Dakota St",
-   "teamId": "2449"
-  },
-  "confidence": 73,
-  "espnId": "401874049",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 22.5,
-   "home": 77.5
-  },
-  "home": {
-   "abbr": "UNM",
-   "form": "WWLWW",
-   "name": "New Mexico Lobos",
-   "record": "10-2",
-   "short": "New Mexico",
-   "teamId": "167"
-  },
-  "id": "ncaaf-401874049",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401874049",
-  "market": "Moneyline",
-  "news": [
-   "UCLA adds four-star QB Dane Weber to 2027 recruiting class",
-   "College football conference championship games this weekend",
-   "Where to watch 2026 CFP Selection Show"
-  ],
-  "odds": {
-   "mlAway": "+280",
-   "mlAwayOpen": "+200",
-   "mlHome": "-355",
-   "mlHomeOpen": "-245",
-   "provider": "DraftKings",
-   "spread": "UNM -9.5",
-   "spreadOpen": "UNM -7.5",
-   "total": "38.5",
-   "totalOpen": "43.5"
-  },
-  "pick": "UNM ML (-355)",
-  "reason": "UNM are about 75% no-vig at -355; ESPN's model has 78%. For: line moved toward UNM (-245 → -355).",
-  "risks": [],
-  "side": "home",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 3,
-  "start": "2026-12-05T02:00Z",
-  "state": "in",
-  "updatedAt": "2026-12-04T23:25:08Z",
-  "venue": "University Stadium (NM), Albuquerque"
- },
  "nfl-401873095": {
-  "_lastPick": "SF ML (-344)",
+  "_lastPick": "SF ML (-363)",
   "away": {
    "abbr": "SF",
    "form": "WWWWL",
@@ -1971,7 +1537,7 @@
    "short": "49ers",
    "teamId": "25"
   },
-  "confidence": 72,
+  "confidence": 73,
   "espnId": "401873095",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -1983,8 +1549,8 @@
    "abbr": "NYG",
    "form": "WWLWW",
    "injuries": [
-    "Tavierre Thomas (S) – Out, Hamstring",
-    "Jaxson Dart (QB) – Injured Reserve, Knee - Meniscus"
+    "Tyrone Tracy Jr. (RB) – Injured Reserve, Hamstring",
+    "Tavierre Thomas (S) – Out, Hamstring"
    ],
    "name": "New York Giants",
    "record": "7-3-1",
@@ -2005,17 +1571,17 @@
    "home": [
     {
      "detail": "Hamstring",
+     "player": "Tyrone Tracy Jr.",
+     "pos": "RB",
+     "stale": false,
+     "status": "Injured Reserve"
+    },
+    {
+     "detail": "Hamstring",
      "player": "Tavierre Thomas",
      "pos": "S",
      "stale": false,
      "status": "Out"
-    },
-    {
-     "detail": "Knee - Meniscus",
-     "player": "Jaxson Dart",
-     "pos": "QB",
-     "stale": false,
-     "status": "Injured Reserve"
     }
    ]
   },
@@ -2023,23 +1589,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873095",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "-344",
+   "mlAway": "-363",
    "mlAwayOpen": "-162",
-   "mlHome": "+277",
+   "mlHome": "+290",
    "mlHomeOpen": "+136",
    "provider": "DraftKings",
-   "spread": "SF -7",
+   "spread": "SF -7.5",
    "spreadOpen": "SF -3",
-   "total": "46.5",
+   "total": "47.5",
    "totalOpen": "47.5"
   },
-  "pick": "SF ML (-344)",
-  "reason": "SF are about 74% no-vig at -344; ESPN's model has 74%. For: line moved toward SF (-162 → -344); last-5 scoring margin: NYG +2.0, SF +11.3.",
+  "pick": "SF ML (-363)",
+  "reason": "SF are about 75% no-vig at -363; ESPN's model has 74%. For: line moved toward SF (-162 → -363); last-5 scoring margin: NYG +2.0, SF +11.3.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2047,11 +1613,11 @@
   "stars": 3,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "MetLife Stadium, East Rutherford"
  },
  "nfl-401873097": {
-  "_lastPick": "CIN ML (-325)",
+  "_lastPick": "CIN ML (-370)",
   "away": {
    "abbr": "CIN",
    "form": "WLWWW",
@@ -2064,7 +1630,7 @@
    "short": "Bengals",
    "teamId": "4"
   },
-  "confidence": 76,
+  "confidence": 77,
   "espnId": "401873097",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2145,14 +1711,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873097",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "-325",
+   "mlAway": "-370",
    "mlAwayOpen": "-218",
-   "mlHome": "+263",
+   "mlHome": "+294",
    "mlHomeOpen": "+180",
    "provider": "DraftKings",
    "spread": "CIN -7",
@@ -2160,8 +1726,8 @@
    "total": "40.5",
    "totalOpen": "45.5"
   },
-  "pick": "CIN ML (-325)",
-  "reason": "CIN are about 74% no-vig at -325; ESPN's model has 87%. For: ESPN model 87% vs market 74%; line moved toward CIN (-218 → -325).",
+  "pick": "CIN ML (-370)",
+  "reason": "CIN are about 76% no-vig at -370; ESPN's model has 87%. For: ESPN model 87% vs market 76%; line moved toward CIN (-218 → -370).",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2169,17 +1735,18 @@
   "stars": 4,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Huntington Bank Field, Cleveland"
  },
  "nfl-401873098": {
-  "_lastPick": "DET ML (-326)",
+  "_lastPick": "DET ML (-312)",
   "away": {
    "abbr": "DET",
    "form": "LWWWW",
    "injuries": [
-    "Ennis Rakestraw Jr. (CB) – Out, Shoulder",
-    "Malcolm Rodriguez (LB) – Out, Ankle"
+    "Malcolm Rodriguez (LB) – Injured Reserve, Ankle",
+    "Isiah Pacheco (RB) – Injured Reserve, Back",
+    "Ennis Rakestraw Jr. (CB) – Out, Shoulder"
    ],
    "name": "Detroit Lions",
    "record": "8-3",
@@ -2198,8 +1765,8 @@
    "abbr": "ATL",
    "form": "LLLLW",
    "injuries": [
-    "Billy Bowman Jr. (CB) – Out, Hamstring",
-    "Divine Deablo (LB) – Doubtful, Hamstring"
+    "Divine Deablo (LB) – Injured Reserve, Hamstring",
+    "Billy Bowman Jr. (CB) – Out, Hamstring"
    ],
    "name": "Atlanta Falcons",
    "record": "3-8",
@@ -2210,16 +1777,23 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Shoulder",
-     "player": "Ennis Rakestraw Jr.",
-     "pos": "CB",
-     "stale": false,
-     "status": "Out"
-    },
-    {
      "detail": "Ankle",
      "player": "Malcolm Rodriguez",
      "pos": "LB",
+     "stale": false,
+     "status": "Injured Reserve"
+    },
+    {
+     "detail": "Back",
+     "player": "Isiah Pacheco",
+     "pos": "RB",
+     "stale": false,
+     "status": "Injured Reserve"
+    },
+    {
+     "detail": "Shoulder",
+     "player": "Ennis Rakestraw Jr.",
+     "pos": "CB",
      "stale": false,
      "status": "Out"
     }
@@ -2227,17 +1801,17 @@
    "home": [
     {
      "detail": "Hamstring",
+     "player": "Divine Deablo",
+     "pos": "LB",
+     "stale": false,
+     "status": "Injured Reserve"
+    },
+    {
+     "detail": "Hamstring",
      "player": "Billy Bowman Jr.",
      "pos": "CB",
      "stale": false,
      "status": "Out"
-    },
-    {
-     "detail": "Hamstring",
-     "player": "Divine Deablo",
-     "pos": "LB",
-     "stale": false,
-     "status": "Doubtful"
     }
    ]
   },
@@ -2245,14 +1819,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873098",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "-326",
+   "mlAway": "-312",
    "mlAwayOpen": "-185",
-   "mlHome": "+260",
+   "mlHome": "+253",
    "mlHomeOpen": "+154",
    "provider": "DraftKings",
    "spread": "DET -6.5",
@@ -2260,8 +1834,8 @@
    "total": "53.5",
    "totalOpen": "47.5"
   },
-  "pick": "DET ML (-326)",
-  "reason": "DET are about 73% no-vig at -326; ESPN's model has 80%. For: ESPN model 80% vs market 73%; line moved toward DET (-185 → -326); form LWWWW vs LLLLW.",
+  "pick": "DET ML (-312)",
+  "reason": "DET are about 73% no-vig at -312; ESPN's model has 80%. For: ESPN model 80% vs market 73%; line moved toward DET (-185 → -312); form LWWWW vs LLLLW.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2269,15 +1843,17 @@
   "stars": 4,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Mercedes-Benz Stadium, Atlanta"
  },
  "nfl-401873099": {
-  "_lastPick": "GB ML (-272)",
+  "_lastPick": "GB ML (-268)",
   "away": {
    "abbr": "GB",
    "form": "LLWWL",
-   "injuries": [],
+   "injuries": [
+    "Jonathan Ford (DT) – Injured Reserve, Calf"
+   ],
    "name": "Green Bay Packers",
    "record": "6-5",
    "short": "Packers",
@@ -2304,7 +1880,15 @@
   },
   "id": "nfl-401873099",
   "injuriesRaw": {
-   "away": [],
+   "away": [
+    {
+     "detail": "Calf",
+     "player": "Jonathan Ford",
+     "pos": "DT",
+     "stale": false,
+     "status": "Injured Reserve"
+    }
+   ],
    "home": [
     {
      "detail": "Shoulder - AC Joint",
@@ -2333,14 +1917,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873099",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "-272",
+   "mlAway": "-268",
    "mlAwayOpen": "-230",
-   "mlHome": "+223",
+   "mlHome": "+220",
    "mlHomeOpen": "+190",
    "provider": "DraftKings",
    "spread": "GB -5.5",
@@ -2348,8 +1932,8 @@
    "total": "43.5",
    "totalOpen": "45.5"
   },
-  "pick": "GB ML (-272)",
-  "reason": "GB are about 70% no-vig at -272; ESPN's model has 74%. For: NO QB Tyler Shough out.",
+  "pick": "GB ML (-268)",
+  "reason": "GB are about 70% no-vig at -268; ESPN's model has 74%. For: NO QB Tyler Shough out.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2357,7 +1941,7 @@
   "stars": 3,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Caesars Superdome, New Orleans"
  },
  "nfl-401873100": {
@@ -2374,7 +1958,7 @@
    "short": "Jaguars",
    "teamId": "30"
   },
-  "confidence": 52,
+  "confidence": 53,
   "espnId": "401873100",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2447,14 +2031,14 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873100",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "+138",
+   "mlAway": "+143",
    "mlAwayOpen": "+120",
-   "mlHome": "-164",
+   "mlHome": "-169",
    "mlHomeOpen": "-142",
    "provider": "DraftKings",
    "spread": "CHI -3",
@@ -2463,7 +2047,7 @@
    "totalOpen": "47.5"
   },
   "pick": "Pass",
-  "reason": "CHI about 60% no-vig at -164; no edge worth a pick.",
+  "reason": "CHI about 60% no-vig at -169; no edge worth a pick.",
   "risks": [
    "ESPN model only 48% vs market 60%"
   ],
@@ -2472,11 +2056,11 @@
   "stars": 1,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Soldier Field, Chicago"
  },
  "nfl-401873101": {
-  "_lastPick": "TB ML (-296)",
+  "_lastPick": "TB ML (-290)",
   "away": {
    "abbr": "LAC",
    "form": "LLWLL",
@@ -2580,14 +2164,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873101",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "+241",
+   "mlAway": "+237",
    "mlAwayOpen": "-125",
-   "mlHome": "-296",
+   "mlHome": "-290",
    "mlHomeOpen": "+105",
    "provider": "DraftKings",
    "spread": "TB -6",
@@ -2595,8 +2179,8 @@
    "total": "41.5",
    "totalOpen": "46.5"
   },
-  "pick": "TB ML (-296)",
-  "reason": "TB are about 72% no-vig at -296; ESPN's model has 76%. For: line moved toward TB (+105 → -296).",
+  "pick": "TB ML (-290)",
+  "reason": "TB are about 71% no-vig at -290; ESPN's model has 76%. For: line moved toward TB (+105 → -290).",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -2604,7 +2188,7 @@
   "stars": 3,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Raymond James Stadium, Tampa"
  },
  "nfl-401873102": {
@@ -2613,9 +2197,10 @@
    "abbr": "WSH",
    "form": "WWWLW",
    "injuries": [
-    "Ale Kaho (LB) – Out, Hamstring",
+    "Ale Kaho (LB) – Injured Reserve, Hamstring",
     "Luke McCaffrey (WR) – Out, Neck",
-    "Amik Robertson (CB) – Out, Ankle"
+    "Amik Robertson (CB) – Out, Ankle",
+    "Antonio Williams (WR) – Out, Knee - Meniscus"
    ],
    "name": "Washington Commanders",
    "record": "5-5-1",
@@ -2652,7 +2237,7 @@
      "player": "Ale Kaho",
      "pos": "LB",
      "stale": false,
-     "status": "Out"
+     "status": "Injured Reserve"
     },
     {
      "detail": "Neck",
@@ -2665,6 +2250,13 @@
      "detail": "Ankle",
      "player": "Amik Robertson",
      "pos": "CB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee - Meniscus",
+     "player": "Antonio Williams",
+     "pos": "WR",
      "stale": false,
      "status": "Out"
     }
@@ -2704,9 +2296,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873102",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
    "mlAway": "-199",
@@ -2728,11 +2320,11 @@
   "stars": 2,
   "start": "2026-12-06T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Nissan Stadium, Nashville"
  },
  "nfl-401873103": {
-  "_lastPick": "DEN ML (-1520)",
+  "_lastPick": "DEN ML (-1940)",
   "away": {
    "abbr": "MIA",
    "form": "LLLLL",
@@ -2745,7 +2337,7 @@
    "short": "Dolphins",
    "teamId": "15"
   },
-  "confidence": 89,
+  "confidence": 90,
   "espnId": "401873103",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2758,7 +2350,6 @@
    "form": "LWWWW",
    "injuries": [
     "Caleb Lohner (TE) – Injured Reserve, Foot",
-    "RJ Harvey (RB) – Injured Reserve, Knee",
     "Sai'vion Jones (DE) – Injured Reserve, Hamstring",
     "Jonah Elliss (LB) – Injured Reserve, Ankle"
    ],
@@ -2794,13 +2385,6 @@
      "status": "Injured Reserve"
     },
     {
-     "detail": "Knee",
-     "player": "RJ Harvey",
-     "pos": "RB",
-     "stale": false,
-     "status": "Injured Reserve"
-    },
-    {
      "detail": "Hamstring",
      "player": "Sai'vion Jones",
      "pos": "DE",
@@ -2827,14 +2411,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873103",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "+880",
+   "mlAway": "+1020",
    "mlAwayOpen": "+380",
-   "mlHome": "-1520",
+   "mlHome": "-1940",
    "mlHomeOpen": "-500",
    "provider": "DraftKings",
    "spread": "DEN -16.5",
@@ -2842,8 +2426,8 @@
    "total": "36.5",
    "totalOpen": "42.5"
   },
-  "pick": "DEN ML (-1520)",
-  "reason": "DEN are about 90% no-vig at -1520; ESPN's model has 93%. For: line moved toward DEN (-500 → -1520); form LWWWW vs LLLLL.",
+  "pick": "DEN ML (-1940)",
+  "reason": "DEN are about 91% no-vig at -1940; ESPN's model has 93%. For: line moved toward DEN (-500 → -1940); form LWWWW vs LLLLL.",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -2851,11 +2435,11 @@
   "stars": 3,
   "start": "2026-12-06T21:05Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Empower Field at Mile High, Denver"
  },
  "nfl-401873104": {
-  "_lastPick": "PHI ML (-197)",
+  "_lastPick": "PHI ML (-205)",
   "away": {
    "abbr": "PHI",
    "form": "WWLLL",
@@ -2959,14 +2543,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873104",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "-197",
+   "mlAway": "-205",
    "mlAwayOpen": "-425",
-   "mlHome": "+165",
+   "mlHome": "+171",
    "mlHomeOpen": "+330",
    "provider": "DraftKings",
    "spread": "PHI -3.5",
@@ -2974,10 +2558,10 @@
    "total": "37.5",
    "totalOpen": "43.5"
   },
-  "pick": "PHI ML (-197)",
-  "reason": "PHI are about 64% no-vig at -197; ESPN's model has 62%. For: ARI QB Carson Beck out.",
+  "pick": "PHI ML (-205)",
+  "reason": "PHI are about 65% no-vig at -205; ESPN's model has 62%. For: ARI QB Carson Beck out.",
   "risks": [
-   "line drifted away (-425 → -197)"
+   "line drifted away (-425 → -205)"
   ],
   "side": "away",
   "slug": "nfl",
@@ -2985,11 +2569,11 @@
   "stars": 2,
   "start": "2026-12-06T21:05Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "State Farm Stadium, Glendale"
  },
  "nfl-401873105": {
-  "_lastPick": "BUF ML (-509)",
+  "_lastPick": "BUF ML (-458)",
   "away": {
    "abbr": "BUF",
    "form": "WWWWW",
@@ -3002,7 +2586,7 @@
    "short": "Bills",
    "teamId": "2"
   },
-  "confidence": 79,
+  "confidence": 78,
   "espnId": "401873105",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -3068,14 +2652,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873105",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "-509",
+   "mlAway": "-458",
    "mlAwayOpen": "-105",
-   "mlHome": "+389",
+   "mlHome": "+355",
    "mlHomeOpen": "-115",
    "provider": "DraftKings",
    "spread": "BUF -8.5",
@@ -3083,8 +2667,8 @@
    "total": "44.5",
    "totalOpen": "48.5"
   },
-  "pick": "BUF ML (-509)",
-  "reason": "BUF are about 80% no-vig at -509; ESPN's model has 83%. For: line moved toward BUF (-105 → -509); form WWWWW vs WLLWL.",
+  "pick": "BUF ML (-458)",
+  "reason": "BUF are about 79% no-vig at -458; ESPN's model has 83%. For: line moved toward BUF (-105 → -458); form WWWWW vs WLLWL.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -3092,11 +2676,11 @@
   "stars": 3,
   "start": "2026-12-06T21:25Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Gillette Stadium, Foxborough"
  },
  "nfl-401873106": {
-  "_lastPick": "MIN ML (-329)",
+  "_lastPick": "MIN ML (-328)",
   "away": {
    "abbr": "CAR",
    "form": "WWWLL",
@@ -3160,14 +2744,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873106",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "+266",
+   "mlAway": "+265",
    "mlAwayOpen": "+164",
-   "mlHome": "-329",
+   "mlHome": "-328",
    "mlHomeOpen": "-198",
    "provider": "DraftKings",
    "spread": "MIN -7",
@@ -3175,8 +2759,8 @@
    "total": "44.5",
    "totalOpen": "42.5"
   },
-  "pick": "MIN ML (-329)",
-  "reason": "MIN are about 74% no-vig at -329; ESPN's model has 67%. For: line moved toward MIN (-198 → -329).",
+  "pick": "MIN ML (-328)",
+  "reason": "MIN are about 74% no-vig at -328; ESPN's model has 67%. For: line moved toward MIN (-198 → -328).",
   "risks": [
    "ESPN model only 67% vs market 74%",
    "history stats favor the opponent"
@@ -3187,7 +2771,7 @@
   "stars": 2,
   "start": "2026-12-06T21:25Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "U.S. Bank Stadium, Minneapolis"
  },
  "nfl-401873107": {
@@ -3218,7 +2802,8 @@
    "form": "WLLWW",
    "injuries": [
     "Jack Sawyer (LB) – Out, Knee",
-    "Brandin Echols (CB) – Out, Quadriceps"
+    "Brandin Echols (CB) – Out, Quadriceps",
+    "DeShon Elliott (S) – Injured Reserve, Knee"
    ],
    "name": "Pittsburgh Steelers",
    "record": "7-4",
@@ -3271,20 +2856,27 @@
      "pos": "CB",
      "stale": false,
      "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "DeShon Elliott",
+     "pos": "S",
+     "stale": false,
+     "status": "Injured Reserve"
     }
    ]
   },
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873107",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
    "mlAway": "-131",
    "mlAwayOpen": "-118",
-   "mlHome": "+112",
+   "mlHome": "+111",
    "mlHomeOpen": "-102",
    "provider": "DraftKings",
    "spread": "HOU -1.5",
@@ -3293,26 +2885,28 @@
    "totalOpen": "41.5"
   },
   "pick": "Pass",
-  "reason": "HOU about 55% no-vig at -131; no edge worth a pick.",
+  "reason": "HOU about 54% no-vig at -131; no edge worth a pick.",
   "risks": [
-   "ESPN model only 47% vs market 55%"
+   "ESPN model only 47% vs market 54%"
   ],
   "slug": "nfl",
   "sport": "nfl",
   "stars": 1,
   "start": "2026-12-07T01:20Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Acrisure Stadium, Pittsburgh"
  },
  "nfl-401873108": {
-  "_lastPick": "SEA ML (-326)",
+  "_lastPick": "SEA ML (-328)",
   "away": {
    "abbr": "DAL",
    "form": "LWLWL",
    "injuries": [
-    "Malik Davis (RB) – Injured Reserve, Hip",
-    "KaVontae Turpin (WR) – Out, Toe"
+    "LT Overton (DT) – Out, Shoulder",
+    "Malachi Lawrence (LB) – Injured Reserve, Ankle",
+    "Jonathan Mingo (WR) – Out, Ankle",
+    "Jake Ferguson (TE) – Out, Knee"
    ],
    "name": "Dallas Cowboys",
    "record": "5-7",
@@ -3331,6 +2925,9 @@
    "abbr": "SEA",
    "form": "LWWLW",
    "injuries": [
+    "Anthony Bradford (G) – Out, Knee",
+    "Jarran Reed (DT) – Out, Toe",
+    "Abraham Lucas (OT) – Out, Ankle",
     "Jadarian Price (RB) – Out, Knee - ACL",
     "Drew Lock (QB) – Injured Reserve, Elbow"
    ],
@@ -3343,21 +2940,56 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Hip",
-     "player": "Malik Davis",
-     "pos": "RB",
+     "detail": "Shoulder",
+     "player": "LT Overton",
+     "pos": "DT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Malachi Lawrence",
+     "pos": "LB",
      "stale": false,
      "status": "Injured Reserve"
     },
     {
-     "detail": "Toe",
-     "player": "KaVontae Turpin",
+     "detail": "Ankle",
+     "player": "Jonathan Mingo",
      "pos": "WR",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Jake Ferguson",
+     "pos": "TE",
      "stale": false,
      "status": "Out"
     }
    ],
    "home": [
+    {
+     "detail": "Knee",
+     "player": "Anthony Bradford",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Toe",
+     "player": "Jarran Reed",
+     "pos": "DT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Abraham Lucas",
+     "pos": "OT",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Knee - ACL",
      "player": "Jadarian Price",
@@ -3378,14 +3010,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873108",
   "market": "Moneyline",
   "news": [
-   "Fantasy football buzz: How much does Price injury impact Charbonnet?",
-   "Seahawks rookie RB Jadarian Price tore ACL in practice, source confirms",
-   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933"
+   "NFL Week 13 uniforms: Bears rock 1936 throwbacks, Steelers flash back to 1933",
+   "49ers' Brock Purdy arrives in New Jersey, to play Sunday vs. Giants",
+   "Fantasy football buzz: How much does Price injury impact Charbonnet?"
   ],
   "odds": {
-   "mlAway": "+263",
+   "mlAway": "+265",
    "mlAwayOpen": "+185",
-   "mlHome": "-326",
+   "mlHome": "-328",
    "mlHomeOpen": "-225",
    "provider": "DraftKings",
    "spread": "SEA -7",
@@ -3393,8 +3025,8 @@
    "total": "51.5",
    "totalOpen": "48.5"
   },
-  "pick": "SEA ML (-326)",
-  "reason": "SEA are about 74% no-vig at -326; ESPN's model has 58%. For: line moved toward SEA (-225 → -326).",
+  "pick": "SEA ML (-328)",
+  "reason": "SEA are about 74% no-vig at -328; ESPN's model has 58%. For: line moved toward SEA (-225 → -328).",
   "risks": [
    "ESPN model only 58% vs market 74%"
   ],
@@ -3404,7 +3036,7 @@
   "stars": 2,
   "start": "2026-12-08T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Lumen Field, Seattle"
  },
  "soccer-401874788": {
@@ -3544,9 +3176,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401874995",
   "market": "Moneyline",
   "news": [
+   "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
    "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
-   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
-   "January transfer window preview: What do Europe's big clubs need?"
+   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard"
   ],
   "odds": {
    "mlAway": "+1000",
@@ -3569,7 +3201,7 @@
   "stars": 3,
   "start": "2026-12-06T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "San Siro, Milano"
  },
  "soccer-401875006": {
@@ -3599,9 +3231,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401875006",
   "market": "Moneyline",
   "news": [
+   "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
    "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
-   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
-   "January transfer window preview: What do Europe's big clubs need?"
+   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard"
   ],
   "odds": {
    "mlAway": "+600",
@@ -3626,7 +3258,7 @@
   "stars": 2,
   "start": "2026-12-06T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Allianz Stadium, Torino"
  },
  "soccer-401875011": {
@@ -3654,9 +3286,9 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401875011",
   "news": [
+   "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
    "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
-   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
-   "January transfer window preview: What do Europe's big clubs need?"
+   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard"
   ],
   "odds": {
    "mlAway": "+215",
@@ -3678,7 +3310,7 @@
   "stars": 1,
   "start": "2026-12-07T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Stadio Pier Luigi Penzo, Venezia"
  },
  "soccer-401875017": {
@@ -3690,7 +3322,7 @@
    "short": "Torino",
    "teamId": "239"
   },
-  "confidence": 39,
+  "confidence": 38,
   "espnId": "401875017",
   "espnLeague": "ita.1",
   "espnSport": "soccer",
@@ -3706,31 +3338,31 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401875017",
   "news": [
+   "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
    "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
-   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
-   "January transfer window preview: What do Europe's big clubs need?"
+   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard"
   ],
   "odds": {
-   "mlAway": "+230",
+   "mlAway": "+235",
    "mlAwayOpen": "+210",
-   "mlDraw": "+205",
-   "mlHome": "+120",
+   "mlDraw": "+200",
+   "mlHome": "+125",
    "mlHomeOpen": "+120",
    "provider": "DraftKings",
-   "spread": "GEN +120",
+   "spread": "GEN +125",
    "spreadOpen": "GEN -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Genoa about 42% no-vig at +120; no edge worth a pick.",
+  "reason": "Genoa about 41% no-vig at +125; no edge worth a pick.",
   "risks": [],
   "slug": "ita.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-06T11:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Stadio Luigi Ferraris, Genova"
  },
  "soccer-401875023": {
@@ -3815,9 +3447,9 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401875029",
   "news": [
+   "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
    "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
-   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
-   "January transfer window preview: What do Europe's big clubs need?"
+   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard"
   ],
   "odds": {
    "mlAway": "+215",
@@ -3839,7 +3471,7 @@
   "stars": 1,
   "start": "2026-12-06T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Olimpico, Roma"
  },
  "soccer-401875107": {
@@ -3867,9 +3499,9 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401875107",
   "news": [
+   "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
    "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?",
-   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard",
-   "January transfer window preview: What do Europe's big clubs need?"
+   "Transfer rumors, news: Man United eye move for Lazio's Oliver Provstgaard"
   ],
   "odds": {
    "mlAway": "+360",
@@ -3891,7 +3523,7 @@
   "stars": 1,
   "start": "2026-12-07T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Stadio Artemio Franchi, Firenze"
  },
  "soccer-401876377": {
@@ -3943,7 +3575,7 @@
   "stars": 1,
   "start": "2026-12-06T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Stade de l'Aube, Paris"
  },
  "soccer-401876379": {
@@ -4050,7 +3682,7 @@
   "stars": 1,
   "start": "2026-12-06T16:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Roazhon Park, Rennes"
  },
  "soccer-401876381": {
@@ -4172,7 +3804,7 @@
    "short": "Nice",
    "teamId": "2502"
   },
-  "confidence": 45,
+  "confidence": 44,
   "espnId": "401876383",
   "espnLeague": "fra.1",
   "espnSport": "soccer",
@@ -4195,7 +3827,7 @@
   "odds": {
    "mlAway": "+245",
    "mlAwayOpen": "+245",
-   "mlDraw": "+290",
+   "mlDraw": "+280",
    "mlHome": "+100",
    "mlHomeOpen": "-110",
    "provider": "DraftKings",
@@ -4205,14 +3837,14 @@
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Marseille about 48% no-vig at +100; no edge worth a pick.",
+  "reason": "Marseille about 47% no-vig at +100; no edge worth a pick.",
   "risks": [],
   "slug": "fra.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-06T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Stade Vélodrome, Marseille"
  },
  "soccer-401876384": {
@@ -4386,7 +4018,7 @@
    "short": "Sunderland",
    "teamId": "366"
   },
-  "confidence": 49,
+  "confidence": 51,
   "espnId": "401878748",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4402,31 +4034,31 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878748",
   "news": [
-   "Man United stormed past Coventry, but one win won't stop fan protests",
-   "1 arrest, 2 police officers injured after Man United fans block team bus",
-   "Burley has sympathy for protesting Manchester United fans"
+   "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
+   "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
+   "Man United claim much-needed win after fan protests"
   ],
   "odds": {
-   "mlAway": "+340",
+   "mlAway": "+370",
    "mlAwayOpen": "+280",
-   "mlDraw": "+265",
-   "mlHome": "-120",
+   "mlDraw": "+270",
+   "mlHome": "-130",
    "mlHomeOpen": "-110",
    "provider": "DraftKings",
-   "spread": "NEW -120",
+   "spread": "NEW -130",
    "spreadOpen": "NEW -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Newcastle about 52% no-vig at -120; no edge worth a pick.",
+  "reason": "Newcastle about 54% no-vig at -130; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-06T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "St. James' Park, Newcastle-upon-Tyne"
  },
  "soccer-401879209": {
@@ -4454,9 +4086,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879209",
   "news": [
-   "Man United stormed past Coventry, but one win won't stop fan protests",
-   "1 arrest, 2 police officers injured after Man United fans block team bus",
-   "Burley has sympathy for protesting Manchester United fans"
+   "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
+   "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
+   "Man United claim much-needed win after fan protests"
   ],
   "odds": {
    "mlAway": "-105",
@@ -4480,7 +4112,7 @@
   "stars": 1,
   "start": "2026-12-06T16:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Tottenham Hotspur Stadium, London"
  },
  "soccer-401879210": {
@@ -4622,9 +4254,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879212",
   "news": [
-   "Man United stormed past Coventry, but one win won't stop fan protests",
-   "1 arrest, 2 police officers injured after Man United fans block team bus",
-   "Burley has sympathy for protesting Manchester United fans"
+   "Wayne Rooney finds out about Manchester United on I'm A Celebrity",
+   "Guéhi's 'unlucky moment' costs Man City to give Arsenal chance to extend lead",
+   "Man United claim much-needed win after fan protests"
   ],
   "odds": {
    "mlAway": "+205",
@@ -4648,7 +4280,7 @@
   "stars": 1,
   "start": "2026-12-06T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Hill Dickinson Stadium, Liverpool"
  },
  "soccer-401879213": {
@@ -4945,9 +4577,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401882778",
   "market": "Moneyline",
   "news": [
-   "Villarreal vs. Real Sociedad - Game Highlights",
-   "Rayo Vallecano vs. Levante - Game Highlights",
-   "Racing Santander vs. Deportivo La Coruña - Game Highlights"
+   "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
+   "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
+   "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?"
   ],
   "odds": {
    "mlAway": "+600",
@@ -4970,7 +4602,7 @@
   "stars": 2,
   "start": "2026-12-07T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Ramón Sánchez Pizjuán Stadium, Sevilla"
  },
  "soccer-401882779": {
@@ -5102,14 +4734,14 @@
   "league": "LaLiga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401882781",
   "news": [
-   "Villarreal vs. Real Sociedad - Game Highlights",
-   "Rayo Vallecano vs. Levante - Game Highlights",
-   "Racing Santander vs. Deportivo La Coruña - Game Highlights"
+   "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
+   "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
+   "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?"
   ],
   "odds": {
-   "mlAway": "+275",
+   "mlAway": "+285",
    "mlAwayOpen": "+235",
-   "mlDraw": "+250",
+   "mlDraw": "+245",
    "mlHome": "+100",
    "mlHomeOpen": "+105",
    "provider": "DraftKings",
@@ -5126,7 +4758,7 @@
   "stars": 1,
   "start": "2026-12-06T13:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "El Sadar, Pamplona"
  },
  "soccer-401882782": {
@@ -5154,9 +4786,9 @@
   "league": "LaLiga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401882782",
   "news": [
-   "Villarreal vs. Real Sociedad - Game Highlights",
-   "Rayo Vallecano vs. Levante - Game Highlights",
-   "Racing Santander vs. Deportivo La Coruña - Game Highlights"
+   "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
+   "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
+   "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?"
   ],
   "odds": {
    "mlAway": "+205",
@@ -5181,7 +4813,7 @@
   "stars": 1,
   "start": "2026-12-06T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Estadio Coliseum, Getafe"
  },
  "soccer-401882783": {
@@ -5242,6 +4874,7 @@
   "venue": "Spotify Camp Nou, Barcelona"
  },
  "soccer-401882784": {
+  "_lastPick": "Atlético ML (-170)",
   "away": {
    "abbr": "BET",
    "form": "WLWDW",
@@ -5250,7 +4883,7 @@
    "short": "Betis",
    "teamId": "244"
   },
-  "confidence": 57,
+  "confidence": 58,
   "espnId": "401882784",
   "espnLeague": "esp.1",
   "espnSport": "soccer",
@@ -5265,32 +4898,34 @@
   "id": "soccer-401882784",
   "league": "LaLiga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401882784",
+  "market": "Moneyline",
   "news": [
-   "Villarreal vs. Real Sociedad - Game Highlights",
-   "Rayo Vallecano vs. Levante - Game Highlights",
-   "Racing Santander vs. Deportivo La Coruña - Game Highlights"
+   "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
+   "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
+   "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?"
   ],
   "odds": {
-   "mlAway": "+390",
+   "mlAway": "+400",
    "mlAwayOpen": "+360",
    "mlDraw": "+350",
-   "mlHome": "-165",
+   "mlHome": "-170",
    "mlHomeOpen": "-160",
    "provider": "DraftKings",
-   "spread": "ATM -165",
+   "spread": "ATM -170",
    "spreadOpen": "ATM -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Pass",
-  "reason": "Atlético about 59% no-vig at -165; no edge worth a pick.",
+  "pick": "Atlético ML (-170)",
+  "reason": "Atlético are about 60% no-vig at -170. For: last-5 shots-on-target margin: ATM +3.5, BET +0.7.",
   "risks": [],
+  "side": "home",
   "slug": "esp.1",
   "sport": "soccer",
-  "stars": 1,
+  "stars": 2,
   "start": "2026-12-06T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Riyadh Air Metropolitano, Madrid"
  },
  "soccer-401882785": {
@@ -5320,9 +4955,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401882785",
   "market": "Moneyline",
   "news": [
-   "Villarreal vs. Real Sociedad - Game Highlights",
-   "Rayo Vallecano vs. Levante - Game Highlights",
-   "Racing Santander vs. Deportivo La Coruña - Game Highlights"
+   "Raphinha reaches 100 Barcelona goals in win over Celta Vigo",
+   "Hansi Flick salutes 'amazing' Raphinha as he joins Barcelona's 100-goal club",
+   "Was Barcelona's victory vs. Celta Vigo 'perfect' for Flick?"
   ],
   "odds": {
    "mlAway": "-190",
@@ -5345,7 +4980,7 @@
   "stars": 2,
   "start": "2026-12-06T15:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "San Mamés, Bilbao"
  },
  "soccer-401884710": {
@@ -5397,7 +5032,7 @@
   "stars": 1,
   "start": "2026-12-06T16:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg"
  },
  "soccer-401884711": {
@@ -5430,26 +5065,26 @@
    "Do Bayern need to enter the transfer market despite victory vs. Paderborn?"
   ],
   "odds": {
-   "mlAway": "-165",
+   "mlAway": "-170",
    "mlAwayOpen": "-145",
    "mlDraw": "+310",
-   "mlHome": "+370",
+   "mlHome": "+380",
    "mlHomeOpen": "+310",
    "provider": "DraftKings",
-   "spread": "DOR -165",
+   "spread": "DOR -170",
    "spreadOpen": "DOR -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Dortmund about 58% no-vig at -165; no edge worth a pick.",
+  "reason": "Dortmund about 58% no-vig at -170; no edge worth a pick.",
   "risks": [],
   "slug": "ger.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-06T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Veltins Arena, Gelsenkirchen"
  },
  "soccer-401884712": {
@@ -5801,6 +5436,7 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401915284",
   "market": "Moneyline",
   "news": [
+   "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
    "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
    "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals"
   ],
@@ -5825,13 +5461,13 @@
   "stars": 2,
   "start": "2026-12-08T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Allianz Arena, München"
  },
  "soccer-401915285": {
   "away": {
    "abbr": "MNC",
-   "form": "WDDDL",
+   "form": "DWDDD",
    "name": "Manchester City",
    "record": "3-1-1",
    "short": "Man City",
@@ -5853,6 +5489,7 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915285",
   "news": [
+   "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
    "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
    "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals"
   ],
@@ -5878,7 +5515,7 @@
   "stars": 1,
   "start": "2026-12-08T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Spotify Camp Nou, Barcelona"
  },
  "soccer-401915286": {
@@ -5896,7 +5533,7 @@
   "espnSport": "soccer",
   "home": {
    "abbr": "AVL",
-   "form": "WDLDD",
+   "form": "DWDLD",
    "name": "Aston Villa",
    "record": "3-0-2",
    "short": "Aston Villa",
@@ -5906,6 +5543,7 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915286",
   "news": [
+   "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
    "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
    "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals"
   ],
@@ -5929,7 +5567,7 @@
   "stars": 1,
   "start": "2026-12-08T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Villa Park, Birmingham"
  },
  "soccer-401915287": {
@@ -5947,7 +5585,7 @@
   "espnSport": "soccer",
   "home": {
    "abbr": "NAP",
-   "form": "DDWDL",
+   "form": "LDDWD",
    "name": "Napoli",
    "record": "1-1-3",
    "short": "Napoli",
@@ -5957,6 +5595,7 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915287",
   "news": [
+   "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
    "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
    "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals"
   ],
@@ -5980,7 +5619,7 @@
   "stars": 1,
   "start": "2026-12-08T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Stadio Diego Armando Maradona, Napoli"
  },
  "soccer-401915288": {
@@ -6010,6 +5649,7 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401915288",
   "market": "Moneyline",
   "news": [
+   "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
    "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
    "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals"
   ],
@@ -6034,7 +5674,7 @@
   "stars": 2,
   "start": "2026-12-08T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Olimpico, Roma"
  },
  "soccer-401915289": {
@@ -6062,6 +5702,7 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915289",
   "news": [
+   "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
    "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
    "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals"
   ],
@@ -6085,13 +5726,13 @@
   "stars": 1,
   "start": "2026-12-08T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "OPAP Arena, Athens"
  },
  "soccer-401915290": {
   "away": {
    "abbr": "FEY",
-   "form": "DLLLL",
+   "form": "LDLLL",
    "name": "Feyenoord Rotterdam",
    "record": "1-0-4",
    "short": "Feyenoord",
@@ -6113,6 +5754,7 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915290",
   "news": [
+   "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
    "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
    "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals"
   ],
@@ -6138,13 +5780,13 @@
   "stars": 1,
   "start": "2026-12-08T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Viking Stadion, Stavanger"
  },
  "soccer-401915371": {
   "away": {
    "abbr": "RBL",
-   "form": "WDWWL",
+   "form": "LWDWW",
    "name": "RB Leipzig",
    "record": "2-0-3",
    "short": "RB Leipzig",
@@ -6156,7 +5798,7 @@
   "espnSport": "soccer",
   "home": {
    "abbr": "MAN",
-   "form": "LLDLD",
+   "form": "WLLDL",
    "name": "Manchester United",
    "record": "2-1-2",
    "short": "Man Utd",
@@ -6166,6 +5808,7 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915371",
   "news": [
+   "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
    "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
    "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals"
   ],
@@ -6185,7 +5828,7 @@
   "reason": "Man Utd about 48% no-vig at +100; no edge worth a pick.",
   "risks": [
    "line drifted away (-140 → +100)",
-   "opponent in better form (WDWWL)",
+   "opponent in better form (LWDWW)",
    "history stats favor the opponent"
   ],
   "slug": "uefa.champions",
@@ -6193,7 +5836,7 @@
   "stars": 1,
   "start": "2026-12-08T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Old Trafford, Manchester"
  },
  "soccer-401915372": {
@@ -6212,7 +5855,7 @@
   "espnSport": "soccer",
   "home": {
    "abbr": "VIL",
-   "form": "WWWLW",
+   "form": "WWWWL",
    "name": "Villarreal",
    "record": "2-0-3",
    "short": "Villarreal",
@@ -6223,6 +5866,7 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401915372",
   "market": "Moneyline",
   "news": [
+   "Raphinha has scored his 100th Barcelona goal. Which is Brazil star's best so far?",
    "José Mourinho said I tackled like a 'softie' at Real Madrid - Mesut Özil",
    "Tottenham's Maddison joins U.S.'s Rapinoe, Pulisic in pantheon of Olimpico goals"
   ],
@@ -6239,7 +5883,7 @@
    "totalOpen": "3.5"
   },
   "pick": "Villarreal ML (-550)",
-  "reason": "Villarreal are about 80% no-vig at -550. For: form WWWLW vs LLLWL.",
+  "reason": "Villarreal are about 80% no-vig at -550. For: form WWWWL vs LLLWL.",
   "risks": [],
   "side": "home",
   "slug": "uefa.champions",
@@ -6247,7 +5891,7 @@
   "stars": 3,
   "start": "2026-12-08T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Estadio de la Cerámica, Villarreal"
  },
  "soccer-401931985": {
@@ -6259,7 +5903,7 @@
    "short": "Toluca",
    "teamId": "223"
   },
-  "confidence": 57,
+  "confidence": 52,
   "espnId": "401931985",
   "espnLeague": "mex.1",
   "espnSport": "soccer",
@@ -6278,19 +5922,19 @@
    "Sources: Mexico's Reyes under review for possible doping after failed 'A' test"
   ],
   "odds": {
-   "mlAway": "+400",
+   "mlAway": "+330",
    "mlAwayOpen": "+220",
-   "mlDraw": "+340",
-   "mlHome": "-175",
+   "mlDraw": "+300",
+   "mlHome": "-140",
    "mlHomeOpen": "+105",
    "provider": "DraftKings",
-   "spread": "CAZ -175",
+   "spread": "CAZ -140",
    "spreadOpen": "CAZ -0.5",
-   "total": "3.5",
+   "total": "2.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Cruz Azul about 60% no-vig at -175; no edge worth a pick.",
+  "reason": "Cruz Azul about 55% no-vig at -140; no edge worth a pick.",
   "risks": [],
   "side": null,
   "slug": "mex.1",
@@ -6298,7 +5942,7 @@
   "stars": 1,
   "start": "2026-12-06T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Estadio Banorte, Mexico City"
  },
  "soccer-401931987": {
@@ -6327,9 +5971,9 @@
    "Sources: Mexico's Reyes under review for possible doping after failed 'A' test"
   ],
   "odds": {
-   "mlAway": "+280",
+   "mlAway": "+285",
    "mlAwayOpen": "+130",
-   "mlDraw": "+245",
+   "mlDraw": "+250",
    "mlHome": "-105",
    "mlHomeOpen": "+200",
    "provider": "DraftKings",
@@ -6346,41 +5990,8 @@
   "stars": 1,
   "start": "2026-12-07T02:07Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Estadio Akron, Guadalajara"
- },
- "soccer-401933716": {
-  "away": {
-   "abbr": "POR",
-   "name": "Portland Timbers",
-   "short": "Portland",
-   "teamId": "9723"
-  },
-  "espnId": "401933716",
-  "espnLeague": "usa.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "DAL",
-   "name": "FC Dallas",
-   "short": "Dallas",
-   "teamId": "185"
-  },
-  "id": "soccer-401933716",
-  "league": "MLS",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401933716",
-  "odds": {
-   "provider": "DraftKings"
-  },
-  "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
-  "risks": [],
-  "slug": "usa.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-12-03T01:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-02T09:23:30Z",
-  "venue": "Toyota Stadium, Toyota Stadium"
  },
  "soccer-401937447": {
   "_lastPick": "Vancouver ML (-265)",
@@ -6432,7 +6043,7 @@
   "stars": 2,
   "start": "2026-12-06T23:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "BC Place, Vancouver"
  },
  "soccer-401937455": {
@@ -6484,7 +6095,7 @@
   "stars": 1,
   "start": "2026-12-06T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Bank of America Stadium, Charlotte, North Carolina"
  },
  "soccer-401937600": {
@@ -6534,7 +6145,7 @@
   "stars": 1,
   "start": "2026-12-06T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-05T21:33:11Z",
+  "updatedAt": "2026-12-06T02:42:41Z",
   "venue": "Toyota Stadium, Toyota Stadium"
  },
  "soccer-401937601": {
@@ -6565,13 +6176,13 @@
    "How much does MLS miss its star foreign players in the playoffs?"
   ],
   "odds": {
-   "mlAway": "+175",
+   "mlAway": "+170",
    "mlAwayOpen": "+165",
-   "mlDraw": "+220",
-   "mlHome": "+145",
+   "mlDraw": "+215",
+   "mlHome": "+150",
    "mlHomeOpen": "+145",
    "provider": "DraftKings",
-   "spread": "NE +145",
+   "spread": "NE +150",
    "spreadOpen": "NE -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
@@ -6585,7 +6196,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-06T00:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-05T21:33:11Z",
   "venue": "Gillette Stadium, Foxborough, Massachusetts"
  }
