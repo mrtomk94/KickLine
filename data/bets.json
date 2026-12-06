@@ -10690,5 +10690,58 @@
   "status": "open",
   "toReturn": 76.96,
   "week": "2026-11-30"
+ },
+ "b-20261206-1903-p3": {
+  "decimal": 1.432,
+  "kind": "parlay",
+  "label": "3-leg parlay -232",
+  "legs": [
+   {
+    "confidence": 90,
+    "gameId": "nfl-401873103",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "MIA @ DEN",
+    "pick": "DEN ML (-2000)",
+    "price": "-2000",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-06T21:05Z"
+   },
+   {
+    "confidence": 79,
+    "gameId": "soccer-401915284",
+    "league": "Champions League",
+    "market": "Moneyline",
+    "matchup": "SLP @ MUN",
+    "pick": "Bayern ML (-650)",
+    "price": "-650",
+    "sport": "soccer",
+    "stars": 2,
+    "start": "2026-12-08T20:00Z"
+   },
+   {
+    "confidence": 78,
+    "gameId": "soccer-401915372",
+    "league": "Champions League",
+    "market": "Moneyline",
+    "matchup": "SAB @ VIL",
+    "pick": "Villarreal ML (-550)",
+    "price": "-550",
+    "sport": "soccer",
+    "stars": 3,
+    "start": "2026-12-08T17:45Z"
+   }
+  ],
+  "odds": "-232",
+  "placedAt": "2026-12-06T19:03:39Z",
+  "reason": "Legs: DEN ML (-2000), Bayern ML (-650), Villarreal ML (-550)",
+  "ref": "20261206-1903-3",
+  "size": 3,
+  "stake": 60,
+  "start": "2026-12-06T21:05Z",
+  "status": "open",
+  "toReturn": 85.92,
+  "week": "2026-11-30"
  }
 }
