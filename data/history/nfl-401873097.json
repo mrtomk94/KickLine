@@ -1,0 +1,138 @@
+{
+ "id": "nfl-401873097",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-06T18:00Z",
+ "home": {
+  "name": "Cleveland Browns",
+  "abbr": "CLE",
+  "teamId": "5",
+  "score": 27.0
+ },
+ "away": {
+  "name": "Cincinnati Bengals",
+  "abbr": "CIN",
+  "teamId": "4",
+  "score": 10.0
+ },
+ "odds": {
+  "mlAway": "-362",
+  "mlAwayOpen": "-218",
+  "mlHome": "+289",
+  "mlHomeOpen": "+180",
+  "provider": "Draft Kings",
+  "spread": "CIN -7",
+  "spreadOpen": "CIN -4.5",
+  "total": "39.5",
+  "totalOpen": "45.5"
+ },
+ "espnWinProb": {
+  "away": 87.2,
+  "home": 12.7
+ },
+ "teams": {
+  "away": {
+   "abbr": "CIN",
+   "stats": {
+    "firstDowns": "21",
+    "firstDownsPassing": "15",
+    "firstDownsRushing": "4",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "3-13",
+    "fourthDownEff": "1-1",
+    "totalOffensivePlays": "69",
+    "totalYards": "358",
+    "yardsPerPlay": "5.2",
+    "totalDrives": "12",
+    "netPassingYards": "297",
+    "completionAttempts": "25/47",
+    "yardsPerPass": "5.7",
+    "interceptions": "1",
+    "sacksYardsLost": "5-32",
+    "rushingYards": "61",
+    "rushingAttempts": "17",
+    "yardsPerRushAttempt": "3.6",
+    "redZoneAttempts": "1-2",
+    "totalPenaltiesYards": "9-83",
+    "turnovers": "2",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "31:20"
+   }
+  },
+  "home": {
+   "abbr": "CLE",
+   "stats": {
+    "firstDowns": "16",
+    "firstDownsPassing": "7",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "1",
+    "thirdDownEff": "5-12",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "54",
+    "totalYards": "367",
+    "yardsPerPlay": "6.8",
+    "totalDrives": "12",
+    "netPassingYards": "197",
+    "completionAttempts": "14/21",
+    "yardsPerPass": "8.6",
+    "interceptions": "0",
+    "sacksYardsLost": "2-12",
+    "rushingYards": "170",
+    "rushingAttempts": "31",
+    "yardsPerRushAttempt": "5.5",
+    "redZoneAttempts": "2-5",
+    "totalPenaltiesYards": "6-35",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "28:40"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "13:10",
+   "team": "CLE",
+   "text": "Dylan Sampson 17 Yd Rush (Andre Szmyt Kick)"
+  },
+  {
+   "period": 1,
+   "clock": "9:33",
+   "team": "CIN",
+   "text": "Samaje Perine 4 Yd Rush (Evan McPherson Kick)"
+  },
+  {
+   "period": 1,
+   "clock": "7:56",
+   "team": "CLE",
+   "text": "KC Concepcion 66 Yd pass from Shedeur Sanders (Andre Szmyt Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:05",
+   "team": "CIN",
+   "text": "Evan McPherson 19 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "10:48",
+   "team": "CLE",
+   "text": "Jerry Jeudy 3 Yd pass from Shedeur Sanders (Andre Szmyt Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "1:21",
+   "team": "CLE",
+   "text": "Andre Szmyt 28 Yd Field Goal "
+  },
+  {
+   "period": 4,
+   "clock": "4:05",
+   "team": "CLE",
+   "text": "Andre Szmyt 31 Yd Field Goal "
+  }
+ ]
+}

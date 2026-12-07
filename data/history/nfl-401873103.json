@@ -1,0 +1,150 @@
+{
+ "id": "nfl-401873103",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-06T21:05Z",
+ "home": {
+  "name": "Denver Broncos",
+  "abbr": "DEN",
+  "teamId": "7",
+  "score": 41.0
+ },
+ "away": {
+  "name": "Miami Dolphins",
+  "abbr": "MIA",
+  "teamId": "15",
+  "score": 10.0
+ },
+ "odds": {
+  "mlAway": "+1040",
+  "mlAwayOpen": "+380",
+  "mlHome": "-2000",
+  "mlHomeOpen": "-500",
+  "provider": "DraftKings",
+  "spread": "DEN -16.5",
+  "spreadOpen": "DEN -9.5",
+  "total": "36.5",
+  "totalOpen": "42.5"
+ },
+ "espnWinProb": {
+  "away": 7.1,
+  "home": 92.8
+ },
+ "teams": {
+  "away": {
+   "abbr": "MIA",
+   "stats": {
+    "firstDowns": "13",
+    "firstDownsPassing": "8",
+    "firstDownsRushing": "3",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "1-10",
+    "fourthDownEff": "1-2",
+    "totalOffensivePlays": "47",
+    "totalYards": "177",
+    "yardsPerPlay": "3.8",
+    "totalDrives": "9",
+    "netPassingYards": "125",
+    "completionAttempts": "15/25",
+    "yardsPerPass": "4.3",
+    "interceptions": "0",
+    "sacksYardsLost": "4-37",
+    "rushingYards": "52",
+    "rushingAttempts": "18",
+    "yardsPerRushAttempt": "2.9",
+    "redZoneAttempts": "0-0",
+    "totalPenaltiesYards": "7-85",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "22:37"
+   }
+  },
+  "home": {
+   "abbr": "DEN",
+   "stats": {
+    "firstDowns": "28",
+    "firstDownsPassing": "14",
+    "firstDownsRushing": "11",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "9-13",
+    "fourthDownEff": "1-2",
+    "totalOffensivePlays": "70",
+    "totalYards": "397",
+    "yardsPerPlay": "5.7",
+    "totalDrives": "10",
+    "netPassingYards": "264",
+    "completionAttempts": "24/29",
+    "yardsPerPass": "8.8",
+    "interceptions": "0",
+    "sacksYardsLost": "1-8",
+    "rushingYards": "133",
+    "rushingAttempts": "40",
+    "yardsPerRushAttempt": "3.3",
+    "redZoneAttempts": "5-5",
+    "totalPenaltiesYards": "6-41",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "37:23"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "9:44",
+   "team": "DEN",
+   "text": "Wil Lutz 47 Yd Field Goal"
+  },
+  {
+   "period": 1,
+   "clock": "4:12",
+   "team": "MIA",
+   "text": "Daniel Carlson 41 Yd Field Goal "
+  },
+  {
+   "period": 1,
+   "clock": "0:15",
+   "team": "DEN",
+   "text": "Wil Lutz 52 Yd Field Goal "
+  },
+  {
+   "period": 2,
+   "clock": "11:14",
+   "team": "DEN",
+   "text": "Evan Engram 1 Yd Rush (Wil Lutz Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:47",
+   "team": "DEN",
+   "text": "Pat Bryant 3 Yd pass from Bo Nix (Wil Lutz Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "12:17",
+   "team": "DEN",
+   "text": "Pat Bryant 1 Yd pass from Bo Nix (Wil Lutz Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "5:32",
+   "team": "DEN",
+   "text": "RJ Harvey 27 Yd pass from Bo Nix (Wil Lutz Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "12:02",
+   "team": "DEN",
+   "text": "Jonah Coleman 3 Yd Rush (Wil Lutz Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "7:50",
+   "team": "MIA",
+   "text": "Chris Bell 33 Yd pass from Kyle McCord (Daniel Carlson Kick)"
+  }
+ ]
+}

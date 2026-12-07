@@ -1,0 +1,138 @@
+{
+ "id": "nfl-401873098",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-06T18:00Z",
+ "home": {
+  "name": "Atlanta Falcons",
+  "abbr": "ATL",
+  "teamId": "1",
+  "score": 12.0
+ },
+ "away": {
+  "name": "Detroit Lions",
+  "abbr": "DET",
+  "teamId": "8",
+  "score": 20.0
+ },
+ "odds": {
+  "mlAway": "-314",
+  "mlAwayOpen": "-185",
+  "mlHome": "+255",
+  "mlHomeOpen": "+154",
+  "provider": "Draft Kings",
+  "spread": "DET -6.5",
+  "spreadOpen": "DET -3.5",
+  "total": "53.5",
+  "totalOpen": "47.5"
+ },
+ "espnWinProb": {
+  "away": 80.3,
+  "home": 19.5
+ },
+ "teams": {
+  "away": {
+   "abbr": "DET",
+   "stats": {
+    "firstDowns": "19",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "0",
+    "thirdDownEff": "1-10",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "64",
+    "totalYards": "336",
+    "yardsPerPlay": "5.2",
+    "totalDrives": "14",
+    "netPassingYards": "246",
+    "completionAttempts": "19/29",
+    "yardsPerPass": "7.9",
+    "interceptions": "0",
+    "sacksYardsLost": "2-12",
+    "rushingYards": "90",
+    "rushingAttempts": "33",
+    "yardsPerRushAttempt": "2.7",
+    "redZoneAttempts": "1-3",
+    "totalPenaltiesYards": "6-38",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "32:42"
+   }
+  },
+  "home": {
+   "abbr": "ATL",
+   "stats": {
+    "firstDowns": "17",
+    "firstDownsPassing": "12",
+    "firstDownsRushing": "3",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "1-12",
+    "fourthDownEff": "1-2",
+    "totalOffensivePlays": "62",
+    "totalYards": "282",
+    "yardsPerPlay": "4.5",
+    "totalDrives": "13",
+    "netPassingYards": "253",
+    "completionAttempts": "23/41",
+    "yardsPerPass": "6.0",
+    "interceptions": "2",
+    "sacksYardsLost": "1-0",
+    "rushingYards": "29",
+    "rushingAttempts": "20",
+    "yardsPerRushAttempt": "1.5",
+    "redZoneAttempts": "1-2",
+    "totalPenaltiesYards": "4-29",
+    "turnovers": "2",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "27:18"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "9:13",
+   "team": "DET",
+   "text": "Isaac TeSlaa 38 Yd pass from Jared Goff (Jake Bates Kick)"
+  },
+  {
+   "period": 1,
+   "clock": "7:04",
+   "team": "ATL",
+   "text": "Jared Goff Sacked by Za'Darius Smith in the endzone for Safety"
+  },
+  {
+   "period": 3,
+   "clock": "1:32",
+   "team": "DET",
+   "text": "Jahmyr Gibbs 3 Yd Rush (Jake Bates Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "11:16",
+   "team": "DET",
+   "text": "Jake Bates 29 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "6:52",
+   "team": "ATL",
+   "text": "Drake London 4 Yd pass from Andy Dalton (Jake Moody Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "3:40",
+   "team": "DET",
+   "text": "Jake Bates 32 Yd Field Goal "
+  },
+  {
+   "period": 4,
+   "clock": "2:26",
+   "team": "ATL",
+   "text": "Jake Moody 42 Yd Field Goal"
+  }
+ ]
+}

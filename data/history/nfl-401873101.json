@@ -1,0 +1,144 @@
+{
+ "id": "nfl-401873101",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-06T18:00Z",
+ "home": {
+  "name": "Tampa Bay Buccaneers",
+  "abbr": "TB",
+  "teamId": "27",
+  "score": 20.0
+ },
+ "away": {
+  "name": "Los Angeles Chargers",
+  "abbr": "LAC",
+  "teamId": "24",
+  "score": 12.0
+ },
+ "odds": {
+  "mlAway": "+234",
+  "mlAwayOpen": "-125",
+  "mlHome": "-286",
+  "mlHomeOpen": "+105",
+  "provider": "Draft Kings",
+  "spread": "TB -6",
+  "spreadOpen": "LAC -1.5",
+  "total": "41.5",
+  "totalOpen": "46.5"
+ },
+ "espnWinProb": {
+  "away": 28.2,
+  "home": 71.6
+ },
+ "teams": {
+  "away": {
+   "abbr": "LAC",
+   "stats": {
+    "firstDowns": "17",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "4",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "6-13",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "52",
+    "totalYards": "245",
+    "yardsPerPlay": "4.7",
+    "totalDrives": "7",
+    "netPassingYards": "179",
+    "completionAttempts": "17/28",
+    "yardsPerPass": "6.0",
+    "interceptions": "2",
+    "sacksYardsLost": "2-10",
+    "rushingYards": "66",
+    "rushingAttempts": "22",
+    "yardsPerRushAttempt": "3.0",
+    "redZoneAttempts": "0-2",
+    "totalPenaltiesYards": "1-5",
+    "turnovers": "2",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "25:47"
+   }
+  },
+  "home": {
+   "abbr": "TB",
+   "stats": {
+    "firstDowns": "22",
+    "firstDownsPassing": "15",
+    "firstDownsRushing": "6",
+    "firstDownsPenalty": "1",
+    "thirdDownEff": "9-16",
+    "fourthDownEff": "2-2",
+    "totalOffensivePlays": "67",
+    "totalYards": "330",
+    "yardsPerPlay": "4.9",
+    "totalDrives": "8",
+    "netPassingYards": "234",
+    "completionAttempts": "19/28",
+    "yardsPerPass": "8.4",
+    "interceptions": "1",
+    "sacksYardsLost": "0-0",
+    "rushingYards": "96",
+    "rushingAttempts": "39",
+    "yardsPerRushAttempt": "2.5",
+    "redZoneAttempts": "2-3",
+    "totalPenaltiesYards": "5-30",
+    "turnovers": "2",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "34:13"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "8:15",
+   "team": "TB",
+   "text": "Chase McLaughlin 49 Yd Field Goal"
+  },
+  {
+   "period": 1,
+   "clock": "3:55",
+   "team": "LAC",
+   "text": "Cameron Dicker 41 Yd Field Goal "
+  },
+  {
+   "period": 2,
+   "clock": "8:34",
+   "team": "TB",
+   "text": "Chase McLaughlin 48 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "0:35",
+   "team": "TB",
+   "text": "Bucky Irving 16 Yd pass from Baker Mayfield (Chase McLaughlin Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "7:16",
+   "team": "LAC",
+   "text": "Cameron Dicker 25 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "14:49",
+   "team": "LAC",
+   "text": "Cameron Dicker 34 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "6:50",
+   "team": "TB",
+   "text": "Baker Mayfield 1 Yd Rush (Chase McLaughlin Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "3:32",
+   "team": "LAC",
+   "text": "Cameron Dicker 55 Yd Field Goal "
+  }
+ ]
+}
