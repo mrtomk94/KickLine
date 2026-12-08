@@ -1,6 +1,6 @@
 {
  "nba-401937079": {
-  "_lastPick": "BOS ML (-205)",
+  "_lastPick": "BOS ML (-197)",
   "away": {
    "abbr": "BOS",
    "form": "WWWLL",
@@ -10,13 +10,13 @@
    "short": "Celtics",
    "teamId": "2"
   },
-  "confidence": 59,
+  "confidence": 58,
   "espnId": "401937079",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 58.4,
-   "home": 41.6
+   "away": 58.1,
+   "home": 41.9
   },
   "home": {
    "abbr": "ATL",
@@ -74,14 +74,14 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401937079",
   "market": "Moneyline",
   "news": [
-   "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
-   "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
-   "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win"
+   "Haliburton to McAfee: Hopefully by end of the month, I can play normal minutes",
+   "Continuance in Jeanie Buss lawsuit against siblings in Lakers sale",
+   "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs"
   ],
   "odds": {
-   "mlAway": "-205",
+   "mlAway": "-197",
    "mlAwayOpen": "-180",
-   "mlHome": "+171",
+   "mlHome": "+165",
    "mlHomeOpen": "+151",
    "provider": "Draft Kings",
    "spread": "BOS -5.5",
@@ -89,10 +89,10 @@
    "total": "216.5",
    "totalOpen": "207.5"
   },
-  "pick": "BOS ML (-205)",
-  "reason": "BOS are about 65% no-vig at -205; ESPN's model has 58%.",
+  "pick": "BOS ML (-197)",
+  "reason": "BOS are about 64% no-vig at -197; ESPN's model has 58%.",
   "risks": [
-   "ESPN model only 58% vs market 65%"
+   "ESPN model only 58% vs market 64%"
   ],
   "side": "away",
   "slug": "nba",
@@ -100,15 +100,16 @@
   "stars": 2,
   "start": "2026-12-09T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401937080": {
-  "_lastPick": "SA ML (-354)",
+  "_lastPick": "SA ML (-395)",
   "away": {
    "abbr": "SA",
    "form": "WWLWW",
    "injuries": [
+    "Luke Kornet (C) – Out, Personal",
     "Tobias Harris (F) – Out, Calf",
     "Jayden Quaintance (F) – Out, Knee"
    ],
@@ -117,18 +118,19 @@
    "short": "Spurs",
    "teamId": "24"
   },
-  "confidence": 73,
+  "confidence": 74,
   "espnId": "401937080",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 73.9,
-   "home": 26.1
+   "away": 74.2,
+   "home": 25.8
   },
   "home": {
    "abbr": "MEM",
    "form": "WLLLW",
    "injuries": [
+    "Ty Jerome (G) – Out, Hamstring",
     "Jerami Grant (F) – Out, Calf",
     "Scotty Pippen Jr. (G) – Out, Back",
     "Cameron Boozer (F) – Out, Ankle"
@@ -141,6 +143,13 @@
   "id": "nba-401937080",
   "injuriesRaw": {
    "away": [
+    {
+     "detail": "Personal",
+     "player": "Luke Kornet",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Calf",
      "player": "Tobias Harris",
@@ -157,6 +166,13 @@
     }
    ],
    "home": [
+    {
+     "detail": "Hamstring",
+     "player": "Ty Jerome",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Calf",
      "player": "Jerami Grant",
@@ -184,23 +200,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401937080",
   "market": "Moneyline",
   "news": [
-   "Draymond Green praises Jordan Poole's 'maturity' as he reflects on 2022 punch",
-   "Draymond Green, reflecting on incident with Jordan Poole, says 'He was wronged'",
-   "Curry, 'national treasure,' returns from 9-game absence, nets 47 in Warriors' win"
+   "Haliburton to McAfee: Hopefully by end of the month, I can play normal minutes",
+   "Continuance in Jeanie Buss lawsuit against siblings in Lakers sale",
+   "Grizzlies' leading scorer Ty Jerome (hamstring) to miss NBA Cup semi vs. Spurs"
   ],
   "odds": {
-   "mlAway": "-354",
+   "mlAway": "-395",
    "mlAwayOpen": "-287",
-   "mlHome": "+283",
+   "mlHome": "+312",
    "mlHomeOpen": "+234",
    "provider": "Draft Kings",
-   "spread": "SA -8.5",
+   "spread": "SA -9.5",
    "spreadOpen": "SA -7.5",
-   "total": "219.5",
+   "total": "217.5",
    "totalOpen": "215.5"
   },
-  "pick": "SA ML (-354)",
-  "reason": "SA are about 75% no-vig at -354; ESPN's model has 74%. For: last-5 scoring margin: MEM -0.6, SA +7.0. Capped at 2★: NBA capped by lessons.",
+  "pick": "SA ML (-395)",
+  "reason": "SA are about 77% no-vig at -395; ESPN's model has 74%. For: line moved toward SA (-287 → -395); last-5 scoring margin: MEM -0.6, SA +7.0.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -208,7 +224,7 @@
   "stars": 2,
   "start": "2026-12-09T02:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "FedExForum, Memphis"
  },
  "nba-401937103": {
@@ -657,7 +673,7 @@
   "stars": 1,
   "start": "2026-12-11T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Spectrum Center, Charlotte"
  },
  "nba-401937108": {
@@ -692,7 +708,7 @@
   "stars": 1,
   "start": "2026-12-11T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Kia Center, Orlando"
  },
  "nba-401937109": {
@@ -727,7 +743,7 @@
   "stars": 1,
   "start": "2026-12-11T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Capital One Arena, Washington"
  },
  "nba-401937110": {
@@ -762,7 +778,7 @@
   "stars": 1,
   "start": "2026-12-11T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Barclays Center, Brooklyn"
  },
  "nba-401937111": {
@@ -797,7 +813,7 @@
   "stars": 1,
   "start": "2026-12-11T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Kaseya Center, Miami"
  },
  "nba-401937112": {
@@ -832,7 +848,7 @@
   "stars": 1,
   "start": "2026-12-11T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Fiserv Forum, Milwaukee"
  },
  "nba-401937113": {
@@ -867,7 +883,7 @@
   "stars": 1,
   "start": "2026-12-11T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Mortgage Matchup Center, Phoenix"
  },
  "nba-401937114": {
@@ -902,7 +918,7 @@
   "stars": 1,
   "start": "2026-12-11T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Chase Center, San Francisco"
  },
  "nba-401937115": {
@@ -937,7 +953,7 @@
   "stars": 1,
   "start": "2026-12-11T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "crypto.com Arena, Los Angeles"
  },
  "nba-401937116": {
@@ -972,7 +988,7 @@
   "stars": 1,
   "start": "2026-12-11T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401937117": {
@@ -1007,7 +1023,7 @@
   "stars": 1,
   "start": "2026-12-11T03:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Intuit Dome, Inglewood"
  },
  "nba-401938680": {
@@ -1042,7 +1058,7 @@
   "stars": 1,
   "start": "2026-12-11T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Xfinity Mobile Arena, Philadelphia"
  },
  "nba-401938765": {
@@ -1077,7 +1093,7 @@
   "stars": 1,
   "start": "2026-12-11T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "American Airlines Center, Dallas"
  },
  "nfl-401873103": {
@@ -1330,20 +1346,19 @@
   "venue": "Lumen Field, Seattle"
  },
  "nfl-401873109": {
-  "_lastPick": "MIN ML (-246)",
+  "_lastPick": "MIN ML (-225)",
   "away": {
    "abbr": "MIN",
    "form": "WWLWL",
    "injuries": [
-    "Blake Cashman (LB) – Out, Back",
-    "Myles Price (WR) – Out, Groin"
+    "Andrew Van Ginkel (LB) – Out, Shoulder"
    ],
    "name": "Minnesota Vikings",
    "record": "9-3",
    "short": "Vikings",
    "teamId": "16"
   },
-  "confidence": 66,
+  "confidence": 65,
   "espnId": "401873109",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -1364,16 +1379,9 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Back",
-     "player": "Blake Cashman",
+     "detail": "Shoulder",
+     "player": "Andrew Van Ginkel",
      "pos": "LB",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Groin",
-     "player": "Myles Price",
-     "pos": "WR",
      "stale": false,
      "status": "Out"
     }
@@ -1384,23 +1392,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873109",
   "market": "Moneyline",
   "news": [
-   "After 36-10 loss, Jerry Jones adamant Cowboys won't make coaching change in season",
-   "SVP, McCourty rip 'embarrassing' Cowboys after blowout loss on MNF",
-   "Jaxon Smith-Njigba's pace to break NFL receiving record: First WR to 2,000 yards?"
+   "Does Cam Heyward think Mike Tomlin would take the Cowboys job?",
+   "Fantasy football flex and superflex rankings for Week 14",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
-   "mlAway": "-246",
+   "mlAway": "-225",
    "mlAwayOpen": "+185",
-   "mlHome": "+203",
+   "mlHome": "+187",
    "mlHomeOpen": "-225",
    "provider": "Draft Kings",
-   "spread": "MIN -5.5",
+   "spread": "MIN -4.5",
    "spreadOpen": "NE -4.5",
    "total": "39.5",
    "totalOpen": "43.5"
   },
-  "pick": "MIN ML (-246)",
-  "reason": "MIN are about 68% no-vig at -246; ESPN's model has 69%. For: line moved toward MIN (+185 → -246).",
+  "pick": "MIN ML (-225)",
+  "reason": "MIN are about 67% no-vig at -225; ESPN's model has 69%. For: line moved toward MIN (+185 → -225).",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -1408,167 +1416,164 @@
   "stars": 3,
   "start": "2026-12-11T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Gillette Stadium, Foxborough"
  },
- "soccer-401875011": {
+ "soccer-401874775": {
   "away": {
-   "abbr": "SAS",
-   "form": "LDLLL",
-   "name": "Sassuolo",
+   "abbr": "FRO",
+   "form": "DWLLW",
+   "name": "Frosinone",
+   "record": "7-3-4",
+   "short": "Frosinone",
+   "teamId": "4057"
+  },
+  "confidence": 42,
+  "espnId": "401874775",
+  "espnLeague": "ita.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "UDI",
+   "form": "LWDLL",
+   "name": "Udinese",
    "record": "2-3-9",
-   "short": "Sassuolo",
-   "teamId": "3997"
+   "short": "Udinese",
+   "teamId": "118"
   },
-  "confidence": 39,
-  "espnId": "401875011",
-  "espnLeague": "ita.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "VEN",
-   "form": "DLWLL",
-   "name": "Venezia",
-   "record": "3-1-10",
-   "short": "Venezia",
-   "teamId": "17530"
-  },
-  "id": "soccer-401875011",
+  "id": "soccer-401874775",
   "league": "Serie A",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401875011",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401874775",
   "news": [
    "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
    "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
    "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?"
   ],
   "odds": {
-   "mlAway": "+205",
-   "mlAwayOpen": "+185",
-   "mlDraw": "+230",
-   "mlHome": "+120",
-   "mlHomeOpen": "+120",
-   "provider": "DraftKings",
-   "spread": "VEN +120",
-   "spreadOpen": "VEN -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Pass",
-  "reason": "Venezia about 42% no-vig at +120; no edge worth a pick.",
-  "risks": [],
-  "slug": "ita.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-12-07T17:30Z",
-  "state": "post",
-  "updatedAt": "2026-12-07T09:46:13Z",
-  "venue": "Stadio Pier Luigi Penzo, Venezia"
- },
- "soccer-401875107": {
-  "away": {
-   "abbr": "CAG",
-   "form": "LLWLL",
-   "name": "Cagliari",
-   "record": "5-1-8",
-   "short": "Cagliari",
-   "teamId": "2925"
-  },
-  "confidence": 52,
-  "espnId": "401875107",
-  "espnLeague": "ita.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "FIO",
-   "form": "LLDWD",
-   "name": "Fiorentina",
-   "record": "3-3-8",
-   "short": "Fiorentina",
-   "teamId": "109"
-  },
-  "id": "soccer-401875107",
-  "league": "Serie A",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401875107",
-  "news": [
-   "Jashari's overhead strike seals 5th straight Serie A win for AC Milan",
-   "Scott McTominay misses penalty as Napoli beaten at home by Lecce",
-   "Transfer rumors, news: Virgil van Dijk to stay at Liverpool?"
-  ],
-  "odds": {
-   "mlAway": "+340",
-   "mlAwayOpen": "+370",
+   "mlAway": "+105",
+   "mlAwayOpen": "+125",
    "mlDraw": "+275",
-   "mlHome": "-145",
-   "mlHomeOpen": "-170",
+   "mlHome": "+200",
+   "mlHomeOpen": "+165",
    "provider": "DraftKings",
-   "spread": "FIO -145",
-   "spreadOpen": "FIO -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
+   "spread": "FRO +105",
+   "spreadOpen": "FRO -0.5",
+   "total": "3.5",
+   "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Fiorentina about 55% no-vig at -145; no edge worth a pick.",
+  "reason": "Frosinone about 45% no-vig at +105; no edge worth a pick.",
   "risks": [],
   "slug": "ita.1",
   "sport": "soccer",
   "stars": 1,
-  "start": "2026-12-07T19:45Z",
-  "state": "post",
-  "updatedAt": "2026-12-07T09:46:13Z",
-  "venue": "Stadio Artemio Franchi, Firenze"
+  "start": "2026-12-11T19:45Z",
+  "state": "pre",
+  "updatedAt": "2026-12-08T20:42:19Z",
+  "venue": "Stadio Friuli, Udine"
  },
- "soccer-401882778": {
-  "_lastPick": "Sevilla ML (-220)",
+ "soccer-401876375": {
   "away": {
-   "abbr": "MCF",
-   "form": "WLLLL",
-   "name": "Málaga",
-   "record": "0-5-10",
-   "short": "Málaga",
-   "teamId": "99"
+   "abbr": "TOU",
+   "form": "LWDWL",
+   "name": "Toulouse",
+   "record": "4-5-4",
+   "short": "Toulouse",
+   "teamId": "179"
   },
-  "confidence": 63,
-  "espnId": "401882778",
-  "espnLeague": "esp.1",
+  "confidence": 48,
+  "espnId": "401876375",
+  "espnLeague": "fra.1",
   "espnSport": "soccer",
   "home": {
+   "abbr": "AUX",
+   "form": "DLDLL",
+   "name": "AJ Auxerre",
+   "record": "3-3-7",
+   "short": "Auxerre",
+   "teamId": "172"
+  },
+  "id": "soccer-401876375",
+  "league": "Ligue 1",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401876375",
+  "news": [
+   "Paris Saint-Germain beat Toulouse for 10th straight Ligue 1 win",
+   "Luis Enrique reveals he has 'already finished' GTA VI",
+   "January transfer window preview: What do Europe's big clubs need?"
+  ],
+  "odds": {
+   "mlAway": "-115",
+   "mlAwayOpen": "+105",
+   "mlDraw": "+275",
+   "mlHome": "+310",
+   "mlHomeOpen": "+235",
+   "provider": "DraftKings",
+   "spread": "TOU -115",
+   "spreadOpen": "TOU -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Toulouse about 51% no-vig at -115; no edge worth a pick.",
+  "risks": [],
+  "slug": "fra.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2026-12-11T19:45Z",
+  "state": "pre",
+  "updatedAt": "2026-12-08T20:42:19Z",
+  "venue": "Stade de l'Abbé-Deschamps, Auxerre"
+ },
+ "soccer-401882773": {
+  "away": {
    "abbr": "SEV",
-   "form": "WWDDL",
+   "form": "WWWDD",
    "name": "Sevilla",
    "record": "7-4-4",
    "short": "Sevilla",
    "teamId": "243"
   },
-  "id": "soccer-401882778",
+  "confidence": 45,
+  "espnId": "401882773",
+  "espnLeague": "esp.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "ELC",
+   "form": "LLLDL",
+   "name": "Elche",
+   "record": "2-5-8",
+   "short": "Elche",
+   "teamId": "3751"
+  },
+  "id": "soccer-401882773",
   "league": "LaLiga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401882778",
-  "market": "Moneyline",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401882773",
   "news": [
-   "Real Betis wins 6-5 thriller over Atlético Madrid",
-   "Real Betis snatch last-gasp winner at Atlético in 11-goal epic\n\n\n",
-   "Mourinho after 1-1 draw in LaLiga: There are a lot of people who prefer to live in this rotten peace"
+   "Transfer rumors, news: Vinícius Júnior to leave Real Madrid for Arsenal?",
+   "Real Madrid president Florentino Pérez ruptures Achilles, undergoes surgery",
+   "Sevilla vs. Málaga - Game Highlights"
   ],
   "odds": {
-   "mlAway": "+650",
-   "mlAwayOpen": "+550",
-   "mlDraw": "+350",
-   "mlHome": "-220",
-   "mlHomeOpen": "-215",
+   "mlAway": "+110",
+   "mlAwayOpen": "+120",
+   "mlDraw": "+245",
+   "mlHome": "+260",
+   "mlHomeOpen": "+225",
    "provider": "DraftKings",
-   "spread": "SEV -220",
-   "spreadOpen": "SEV -1.5",
+   "spread": "SEV +110",
+   "spreadOpen": "SEV -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
-  "pick": "Sevilla ML (-220)",
-  "reason": "Sevilla are about 66% no-vig at -220.",
+  "pick": "Pass",
+  "reason": "Sevilla about 46% no-vig at +110; no edge worth a pick.",
   "risks": [],
-  "side": "home",
   "slug": "esp.1",
   "sport": "soccer",
-  "stars": 2,
-  "start": "2026-12-07T20:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-07T09:46:13Z",
-  "venue": "Ramón Sánchez Pizjuán Stadium, Sevilla"
+  "stars": 1,
+  "start": "2026-12-11T20:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-08T20:42:19Z",
+  "venue": "Estadio Martínez Valero, Elche"
  },
  "soccer-401882849": {
   "away": {
@@ -1595,9 +1600,9 @@
   "league": "LaLiga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401882849",
   "news": [
-   "Sevilla vs. Málaga - Game Highlights",
-   "Real Betis wins 6-5 thriller over Atlético Madrid",
-   "Real Betis snatch last-gasp winner at Atlético in 11-goal epic\n\n\n"
+   "Transfer rumors, news: Vinícius Júnior to leave Real Madrid for Arsenal?",
+   "Real Madrid president Florentino Pérez ruptures Achilles, undergoes surgery",
+   "Sevilla vs. Málaga - Game Highlights"
   ],
   "odds": {
    "mlAway": "+140",
@@ -1619,8 +1624,60 @@
   "stars": 1,
   "start": "2026-12-09T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Estadio de Vallecas, Madrid"
+ },
+ "soccer-401884704": {
+  "away": {
+   "abbr": "S04",
+   "form": "LLDLL",
+   "name": "Schalke 04",
+   "record": "1-4-7",
+   "short": "Schalke",
+   "teamId": "133"
+  },
+  "confidence": 38,
+  "espnId": "401884704",
+  "espnLeague": "ger.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "HSV",
+   "form": "WDLDW",
+   "name": "Hamburg SV",
+   "record": "5-1-6",
+   "short": "Hamburg",
+   "teamId": "127"
+  },
+  "id": "soccer-401884704",
+  "league": "Bundesliga",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401884704",
+  "news": [
+   "Transfer rumors, news: Liverpool, Bayern eye Cruzeiro midfielder Eduardo Pape",
+   "Schalke 04 and Borussia Dortmund fans clash in the stands before Dortmund win derby",
+   "Transfer rumors, news: Liverpool want to extend Rio Ngumoha amid Bayern interest"
+  ],
+  "odds": {
+   "mlAway": "+185",
+   "mlAwayOpen": "+185",
+   "mlDraw": "+240",
+   "mlHome": "+125",
+   "mlHomeOpen": "+115",
+   "provider": "DraftKings",
+   "spread": "HSV +125",
+   "spreadOpen": "HSV -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Hamburg about 41% no-vig at +125; no edge worth a pick.",
+  "risks": [],
+  "slug": "ger.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2026-12-11T19:30Z",
+  "state": "pre",
+  "updatedAt": "2026-12-08T20:42:19Z",
+  "venue": "Volksparkstadion, Hamburg Norderstedt"
  },
  "soccer-401915281": {
   "away": {
@@ -1647,9 +1704,9 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915281",
   "news": [
-   "Burley: Arteta has made Arsenal too robotic",
-   "How must Pochettino manage Man United's fans and players during this difficult period?",
-   "Onuoha: Someone will end up looking silly over Man City case"
+   "Champions League live updates: Barcelona score first vs. Man City",
+   "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+   "Man United arrive early for RB Leipzig match in response to fan protests"
   ],
   "odds": {
    "mlAway": "+135",
@@ -1671,7 +1728,7 @@
   "stars": 1,
   "start": "2026-12-09T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Raiffeisen Arena (Linz), Linz"
  },
  "soccer-401915282": {
@@ -1699,9 +1756,9 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915282",
   "news": [
-   "Burley: Arteta has made Arsenal too robotic",
-   "How must Pochettino manage Man United's fans and players during this difficult period?",
-   "Onuoha: Someone will end up looking silly over Man City case"
+   "Champions League live updates: Barcelona score first vs. Man City",
+   "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+   "Man United arrive early for RB Leipzig match in response to fan protests"
   ],
   "odds": {
    "mlAway": "-155",
@@ -1723,7 +1780,7 @@
   "stars": 1,
   "start": "2026-12-09T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Národny Futbalovy Stadión, Bratislava"
  },
  "soccer-401915283": {
@@ -1751,9 +1808,9 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915283",
   "news": [
-   "Burley: Arteta has made Arsenal too robotic",
-   "How must Pochettino manage Man United's fans and players during this difficult period?",
-   "Onuoha: Someone will end up looking silly over Man City case"
+   "Champions League live updates: Barcelona score first vs. Man City",
+   "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+   "Man United arrive early for RB Leipzig match in response to fan protests"
   ],
   "odds": {
    "mlAway": "+155",
@@ -1777,7 +1834,7 @@
   "stars": 1,
   "start": "2026-12-09T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Estadio La Cartuja, Sevilla"
  },
  "soccer-401915284": {
@@ -1812,15 +1869,15 @@
    "Onuoha: Someone will end up looking silly over Man City case"
   ],
   "odds": {
-   "mlAway": "+1100",
+   "mlAway": "+1500",
    "mlAwayOpen": "+1100",
-   "mlDraw": "+700",
-   "mlHome": "-525",
+   "mlDraw": "+800",
+   "mlHome": "-700",
    "mlHomeOpen": "-650",
    "provider": "DraftKings",
-   "spread": "MUN -525",
+   "spread": "MUN -700",
    "spreadOpen": "MUN -2.5",
-   "total": "3.5",
+   "total": "4.5",
    "totalOpen": "4.5"
   },
   "pick": "Bayern ML (-525)",
@@ -1831,7 +1888,7 @@
   "sport": "soccer",
   "stars": 2,
   "start": "2026-12-08T20:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-08T08:25:33Z",
   "venue": "Allianz Arena, München"
  },
@@ -1865,13 +1922,13 @@
    "Onuoha: Someone will end up looking silly over Man City case"
   ],
   "odds": {
-   "mlAway": "+235",
+   "mlAway": "+210",
    "mlAwayOpen": "+250",
-   "mlDraw": "+330",
-   "mlHome": "-105",
+   "mlDraw": "+300",
+   "mlHome": "+110",
    "mlHomeOpen": "-130",
    "provider": "DraftKings",
-   "spread": "BAR -105",
+   "spread": "BAR +110",
    "spreadOpen": "BAR -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
@@ -1885,7 +1942,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-08T20:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-08T08:25:33Z",
   "venue": "Spotify Camp Nou, Barcelona"
  },
@@ -1919,13 +1976,13 @@
    "Onuoha: Someone will end up looking silly over Man City case"
   ],
   "odds": {
-   "mlAway": "+100",
+   "mlAway": "-105",
    "mlAwayOpen": "-120",
-   "mlDraw": "+285",
-   "mlHome": "+240",
+   "mlDraw": "+280",
+   "mlHome": "+265",
    "mlHomeOpen": "+270",
    "provider": "DraftKings",
-   "spread": "PSG +100",
+   "spread": "PSG -105",
    "spreadOpen": "PSG -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
@@ -1939,7 +1996,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-08T20:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-08T08:25:33Z",
   "venue": "Villa Park, Birmingham"
  },
@@ -1973,13 +2030,13 @@
    "Onuoha: Someone will end up looking silly over Man City case"
   ],
   "odds": {
-   "mlAway": "+280",
+   "mlAway": "+330",
    "mlAwayOpen": "+280",
-   "mlDraw": "+330",
-   "mlHome": "-125",
+   "mlDraw": "+340",
+   "mlHome": "-140",
    "mlHomeOpen": "-130",
    "provider": "DraftKings",
-   "spread": "NAP -125",
+   "spread": "NAP -140",
    "spreadOpen": "NAP -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
@@ -1991,7 +2048,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-08T20:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-08T08:25:33Z",
   "venue": "Stadio Diego Armando Maradona, Napoli"
  },
@@ -2027,13 +2084,13 @@
    "Onuoha: Someone will end up looking silly over Man City case"
   ],
   "odds": {
-   "mlAway": "+475",
+   "mlAway": "+550",
    "mlAwayOpen": "+390",
-   "mlDraw": "+370",
-   "mlHome": "-190",
+   "mlDraw": "+400",
+   "mlHome": "-230",
    "mlHomeOpen": "-175",
    "provider": "DraftKings",
-   "spread": "ROMA -190",
+   "spread": "ROMA -230",
    "spreadOpen": "ROMA -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
@@ -2046,7 +2103,7 @@
   "sport": "soccer",
   "stars": 2,
   "start": "2026-12-08T20:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-08T08:25:33Z",
   "venue": "Olimpico, Roma"
  },
@@ -2082,11 +2139,11 @@
   "odds": {
    "mlAway": "+175",
    "mlAwayOpen": "+160",
-   "mlDraw": "+250",
-   "mlHome": "+150",
+   "mlDraw": "+245",
+   "mlHome": "+155",
    "mlHomeOpen": "+150",
    "provider": "DraftKings",
-   "spread": "AEK +150",
+   "spread": "AEK +155",
    "spreadOpen": "AEK -0.5",
    "total": "2.5",
    "totalOpen": "3.5"
@@ -2098,7 +2155,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-08T20:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-08T08:25:33Z",
   "venue": "OPAP Arena, Athens"
  },
@@ -2107,7 +2164,7 @@
    "abbr": "FEY",
    "form": "LDLLL",
    "name": "Feyenoord Rotterdam",
-   "record": "1-0-4",
+   "record": "1-0-5",
    "short": "Feyenoord",
    "teamId": "142"
   },
@@ -2119,7 +2176,7 @@
    "abbr": "VFK",
    "form": "WWLLW",
    "name": "Viking FK",
-   "record": "1-1-3",
+   "record": "2-1-3",
    "short": "Viking FK",
    "teamId": "510"
   },
@@ -2150,7 +2207,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-08T17:45Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-12-08T08:25:33Z",
   "venue": "Viking Stadion, Stavanger"
  },
@@ -2163,7 +2220,7 @@
    "short": "Lille",
    "teamId": "166"
   },
-  "confidence": 49,
+  "confidence": 44,
   "espnId": "401915365",
   "espnLeague": "uefa.champions",
   "espnSport": "soccer",
@@ -2179,25 +2236,26 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915365",
   "news": [
-   "Burley: Arteta has made Arsenal too robotic",
-   "How must Pochettino manage Man United's fans and players during this difficult period?",
-   "Onuoha: Someone will end up looking silly over Man City case"
+   "Champions League live updates: Barcelona score first vs. Man City",
+   "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+   "Man United arrive early for RB Leipzig match in response to fan protests"
   ],
   "odds": {
-   "mlAway": "+295",
+   "mlAway": "+265",
    "mlAwayOpen": "+310",
-   "mlDraw": "+310",
-   "mlHome": "-125",
+   "mlDraw": "+295",
+   "mlHome": "-110",
    "mlHomeOpen": "-145",
    "provider": "DraftKings",
-   "spread": "VFB -125",
+   "spread": "VFB -110",
    "spreadOpen": "VFB -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Stuttgart about 53% no-vig at -125; no edge worth a pick.",
+  "reason": "Stuttgart about 50% no-vig at -110; no edge worth a pick.",
   "risks": [
+   "line drifted away (-145 → -110)",
    "history stats favor the opponent"
   ],
   "slug": "uefa.champions",
@@ -2205,7 +2263,7 @@
   "stars": 1,
   "start": "2026-12-09T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "MHPArena, Stuttgart"
  },
  "soccer-401915366": {
@@ -2233,9 +2291,9 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915366",
   "news": [
-   "Burley: Arteta has made Arsenal too robotic",
-   "How must Pochettino manage Man United's fans and players during this difficult period?",
-   "Onuoha: Someone will end up looking silly over Man City case"
+   "Champions League live updates: Barcelona score first vs. Man City",
+   "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+   "Man United arrive early for RB Leipzig match in response to fan protests"
   ],
   "odds": {
    "mlAway": "-105",
@@ -2257,7 +2315,7 @@
   "stars": 1,
   "start": "2026-12-09T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Philips Stadion, Eindhoven"
  },
  "soccer-401915367": {
@@ -2285,14 +2343,14 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915367",
   "news": [
-   "Burley: Arteta has made Arsenal too robotic",
-   "How must Pochettino manage Man United's fans and players during this difficult period?",
-   "Onuoha: Someone will end up looking silly over Man City case"
+   "Champions League live updates: Barcelona score first vs. Man City",
+   "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+   "Man United arrive early for RB Leipzig match in response to fan protests"
   ],
   "odds": {
-   "mlAway": "+205",
+   "mlAway": "+210",
    "mlAwayOpen": "+240",
-   "mlDraw": "+300",
+   "mlDraw": "+295",
    "mlHome": "+115",
    "mlHomeOpen": "-105",
    "provider": "DraftKings",
@@ -2313,7 +2371,7 @@
   "stars": 1,
   "start": "2026-12-09T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Emirates Stadium, London"
  },
  "soccer-401915368": {
@@ -2325,7 +2383,7 @@
    "short": "Inter Milan",
    "teamId": "110"
   },
-  "confidence": 36,
+  "confidence": 35,
   "espnId": "401915368",
   "espnLeague": "uefa.champions",
   "espnSport": "soccer",
@@ -2341,31 +2399,31 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915368",
   "news": [
-   "Burley: Arteta has made Arsenal too robotic",
-   "How must Pochettino manage Man United's fans and players during this difficult period?",
-   "Onuoha: Someone will end up looking silly over Man City case"
+   "Champions League live updates: Barcelona score first vs. Man City",
+   "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+   "Man United arrive early for RB Leipzig match in response to fan protests"
   ],
   "odds": {
-   "mlAway": "+165",
+   "mlAway": "+160",
    "mlAwayOpen": "+150",
    "mlDraw": "+285",
-   "mlHome": "+145",
+   "mlHome": "+150",
    "mlHomeOpen": "+150",
    "provider": "DraftKings",
-   "spread": "DOR +145",
+   "spread": "DOR +150",
    "spreadOpen": "DOR -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Dortmund about 39% no-vig at +145; no edge worth a pick.",
+  "reason": "Dortmund about 38% no-vig at +150; no edge worth a pick.",
   "risks": [],
   "slug": "uefa.champions",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-09T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Signal Iduna Park, Aue"
  },
  "soccer-401915369": {
@@ -2395,9 +2453,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401915369",
   "market": "Moneyline",
   "news": [
-   "Burley: Arteta has made Arsenal too robotic",
-   "How must Pochettino manage Man United's fans and players during this difficult period?",
-   "Onuoha: Someone will end up looking silly over Man City case"
+   "Champions League live updates: Barcelona score first vs. Man City",
+   "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+   "Man United arrive early for RB Leipzig match in response to fan protests"
   ],
   "odds": {
    "mlAway": "+500",
@@ -2420,7 +2478,7 @@
   "stars": 2,
   "start": "2026-12-09T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Anfield, Liverpool"
  },
  "soccer-401915370": {
@@ -2432,7 +2490,7 @@
    "short": "Bodo/Glimt",
    "teamId": "2980"
   },
-  "confidence": 37,
+  "confidence": 36,
   "espnId": "401915370",
   "espnLeague": "uefa.champions",
   "espnSport": "soccer",
@@ -2448,24 +2506,24 @@
   "league": "Champions League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401915370",
   "news": [
-   "Burley: Arteta has made Arsenal too robotic",
-   "How must Pochettino manage Man United's fans and players during this difficult period?",
-   "Onuoha: Someone will end up looking silly over Man City case"
+   "Champions League live updates: Barcelona score first vs. Man City",
+   "Mourinho says 'feelings are positive' Mbappé ready to face Arsenal",
+   "Man United arrive early for RB Leipzig match in response to fan protests"
   ],
   "odds": {
-   "mlAway": "+175",
+   "mlAway": "+165",
    "mlAwayOpen": "+175",
-   "mlDraw": "+295",
-   "mlHome": "+130",
+   "mlDraw": "+290",
+   "mlHome": "+140",
    "mlHomeOpen": "+125",
    "provider": "DraftKings",
-   "spread": "RCL +130",
+   "spread": "RCL +140",
    "spreadOpen": "RCL -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Lens about 41% no-vig at +130; no edge worth a pick.",
+  "reason": "Lens about 40% no-vig at +140; no edge worth a pick.",
   "risks": [
    "opponent in better form (WWWWW)"
   ],
@@ -2474,7 +2532,7 @@
   "stars": 1,
   "start": "2026-12-09T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Stade Bollaert-Delelis, Lens"
  },
  "soccer-401915371": {
@@ -2507,13 +2565,13 @@
    "Onuoha: Someone will end up looking silly over Man City case"
   ],
   "odds": {
-   "mlAway": "+230",
+   "mlAway": "+220",
    "mlAwayOpen": "+285",
-   "mlDraw": "+320",
-   "mlHome": "-105",
+   "mlDraw": "+310",
+   "mlHome": "+105",
    "mlHomeOpen": "-140",
    "provider": "DraftKings",
-   "spread": "MAN -105",
+   "spread": "MAN +105",
    "spreadOpen": "MAN -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
@@ -2529,7 +2587,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-08T20:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-08T08:25:33Z",
   "venue": "Old Trafford, Manchester"
  },
@@ -2539,7 +2597,7 @@
    "abbr": "SAB",
    "form": "LLLWL",
    "name": "Sabah FK",
-   "record": "1-0-4",
+   "record": "1-0-5",
    "short": "Sabah",
    "teamId": "21922"
   },
@@ -2551,7 +2609,7 @@
    "abbr": "VIL",
    "form": "WWWWL",
    "name": "Villarreal",
-   "record": "2-0-3",
+   "record": "3-0-3",
    "short": "Villarreal",
    "teamId": "102"
   },
@@ -2584,7 +2642,7 @@
   "sport": "soccer",
   "stars": 3,
   "start": "2026-12-08T17:45Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-12-08T08:25:33Z",
   "venue": "Estadio de la Cerámica, Villarreal"
  },
@@ -2597,7 +2655,7 @@
    "short": "Union SG",
    "teamId": "5807"
   },
-  "confidence": 40,
+  "confidence": 39,
   "espnId": "401915485",
   "espnLeague": "uefa.europa",
   "espnSport": "soccer",
@@ -2617,7 +2675,7 @@
    "Marseille, Levski Sofia violence prompts attempted murder investigation"
   ],
   "odds": {
-   "mlAway": "+225",
+   "mlAway": "+220",
    "mlAwayOpen": "+220",
    "mlDraw": "+255",
    "mlHome": "+120",
@@ -2629,7 +2687,7 @@
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Lyon about 44% no-vig at +120; no edge worth a pick.",
+  "reason": "Lyon about 43% no-vig at +120; no edge worth a pick.",
   "risks": [
    "opponent in better form (WDWWW)"
   ],
@@ -2638,7 +2696,7 @@
   "stars": 1,
   "start": "2026-12-10T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Groupama Stadium, Lyon"
  },
  "soccer-401915486": {
@@ -2650,7 +2708,7 @@
    "short": "Ferencvaros",
    "teamId": "622"
   },
-  "confidence": 36,
+  "confidence": 37,
   "espnId": "401915486",
   "espnLeague": "uefa.europa",
   "espnSport": "soccer",
@@ -2670,26 +2728,26 @@
    "Marseille, Levski Sofia violence prompts attempted murder investigation"
   ],
   "odds": {
-   "mlAway": "+150",
+   "mlAway": "+145",
    "mlAwayOpen": "+160",
    "mlDraw": "+260",
-   "mlHome": "+175",
+   "mlHome": "+180",
    "mlHomeOpen": "+155",
    "provider": "DraftKings",
-   "spread": "FER +150",
+   "spread": "FER +145",
    "spreadOpen": "LECH -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Ferencvaros about 38% no-vig at +150; no edge worth a pick.",
+  "reason": "Ferencvaros about 39% no-vig at +145; no edge worth a pick.",
   "risks": [],
   "slug": "uefa.europa",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-10T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Municipal Stadium-Poznan, Poznan"
  },
  "soccer-401915487": {
@@ -2743,7 +2801,7 @@
   "stars": 2,
   "start": "2026-12-10T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Stadion Z'dezele, Celje"
  },
  "soccer-401915488": {
@@ -2797,7 +2855,7 @@
   "stars": 2,
   "start": "2026-12-10T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Vitality Stadium, Bournemouth"
  },
  "soccer-401915489": {
@@ -2848,11 +2906,11 @@
   "stars": 1,
   "start": "2026-12-10T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Red Bull Arena Salzburg, Salzburg"
  },
  "soccer-401915490": {
-  "_lastPick": "Real Sociedad ML (-500)",
+  "_lastPick": "Real Sociedad ML (-600)",
   "away": {
    "abbr": "TOR",
    "form": "LLWLL",
@@ -2861,7 +2919,7 @@
    "short": "Torreense",
    "teamId": "21615"
   },
-  "confidence": 76,
+  "confidence": 79,
   "espnId": "401915490",
   "espnLeague": "uefa.europa",
   "espnSport": "soccer",
@@ -2884,17 +2942,17 @@
   "odds": {
    "mlAway": "+1400",
    "mlAwayOpen": "+1200",
-   "mlDraw": "+550",
-   "mlHome": "-500",
+   "mlDraw": "+700",
+   "mlHome": "-600",
    "mlHomeOpen": "-650",
    "provider": "DraftKings",
-   "spread": "RSO -500",
+   "spread": "RSO -600",
    "spreadOpen": "RSO -2.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Real Sociedad ML (-500)",
-  "reason": "Real Sociedad are about 79% no-vig at -500.",
+  "pick": "Real Sociedad ML (-600)",
+  "reason": "Real Sociedad are about 82% no-vig at -600.",
   "risks": [],
   "side": "home",
   "slug": "uefa.europa",
@@ -2902,7 +2960,7 @@
   "stars": 2,
   "start": "2026-12-10T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Reale Arena, San Sebastian"
  },
  "soccer-401915491": {
@@ -2956,11 +3014,11 @@
   "stars": 2,
   "start": "2026-12-10T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Estádio da Luz, Lisbon"
  },
  "soccer-401915492": {
-  "_lastPick": "Leverkusen ML (-180)",
+  "_lastPick": "Leverkusen ML (-185)",
   "away": {
    "abbr": "BES",
    "form": "WDWWW",
@@ -2969,7 +3027,7 @@
    "short": "Besiktas",
    "teamId": "1895"
   },
-  "confidence": 58,
+  "confidence": 59,
   "espnId": "401915492",
   "espnLeague": "uefa.europa",
   "espnSport": "soccer",
@@ -2990,19 +3048,19 @@
    "Marseille, Levski Sofia violence prompts attempted murder investigation"
   ],
   "odds": {
-   "mlAway": "+400",
+   "mlAway": "+425",
    "mlAwayOpen": "+400",
    "mlDraw": "+380",
-   "mlHome": "-180",
+   "mlHome": "-185",
    "mlHomeOpen": "-180",
    "provider": "DraftKings",
-   "spread": "B04 -180",
+   "spread": "B04 -185",
    "spreadOpen": "B04 -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Leverkusen ML (-180)",
-  "reason": "Leverkusen are about 61% no-vig at -180.",
+  "pick": "Leverkusen ML (-185)",
+  "reason": "Leverkusen are about 62% no-vig at -185.",
   "risks": [],
   "side": "home",
   "slug": "uefa.europa",
@@ -3010,7 +3068,7 @@
   "stars": 2,
   "start": "2026-12-10T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "BayArena, Leverkusen"
  },
  "soccer-401915493": {
@@ -3042,7 +3100,7 @@
    "Marseille, Levski Sofia violence prompts attempted murder investigation"
   ],
   "odds": {
-   "mlAway": "+340",
+   "mlAway": "+350",
    "mlAwayOpen": "+265",
    "mlDraw": "+290",
    "mlHome": "-130",
@@ -3061,11 +3119,11 @@
   "stars": 1,
   "start": "2026-12-10T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "San Siro, Milano"
  },
  "soccer-401915494": {
-  "_lastPick": "AZ Alkmaar ML (-245)",
+  "_lastPick": "AZ Alkmaar ML (-250)",
   "away": {
    "abbr": "STG",
    "form": "WLLLL",
@@ -3098,16 +3156,16 @@
    "mlAway": "+600",
    "mlAwayOpen": "+500",
    "mlDraw": "+425",
-   "mlHome": "-245",
+   "mlHome": "-250",
    "mlHomeOpen": "-220",
    "provider": "DraftKings",
-   "spread": "AZ -245",
+   "spread": "AZ -250",
    "spreadOpen": "AZ -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "AZ Alkmaar ML (-245)",
-  "reason": "AZ Alkmaar are about 68% no-vig at -245.",
+  "pick": "AZ Alkmaar ML (-250)",
+  "reason": "AZ Alkmaar are about 68% no-vig at -250.",
   "risks": [],
   "side": "home",
   "slug": "uefa.europa",
@@ -3115,7 +3173,7 @@
   "stars": 2,
   "start": "2026-12-10T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "AFAS Stadion, Alkmaar"
  },
  "soccer-401915495": {
@@ -3127,7 +3185,7 @@
    "short": "Celta Vigo",
    "teamId": "85"
   },
-  "confidence": 39,
+  "confidence": 41,
   "espnId": "401915495",
   "espnLeague": "uefa.europa",
   "espnSport": "soccer",
@@ -3147,26 +3205,26 @@
    "Marseille, Levski Sofia violence prompts attempted murder investigation"
   ],
   "odds": {
-   "mlAway": "+200",
+   "mlAway": "+210",
    "mlAwayOpen": "+220",
-   "mlDraw": "+245",
-   "mlHome": "+135",
+   "mlDraw": "+260",
+   "mlHome": "+125",
    "mlHomeOpen": "+120",
    "provider": "DraftKings",
-   "spread": "OLM +135",
+   "spread": "OLM +125",
    "spreadOpen": "OLM -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Marseille about 41% no-vig at +135; no edge worth a pick.",
+  "reason": "Marseille about 43% no-vig at +125; no edge worth a pick.",
   "risks": [],
   "slug": "uefa.europa",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-10T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Stade Vélodrome, Marseille"
  },
  "soccer-401915496": {
@@ -3219,7 +3277,7 @@
   "stars": 1,
   "start": "2026-12-10T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Stadion Miejski Bialystok, Bialystok"
  },
  "soccer-401915497": {
@@ -3270,7 +3328,7 @@
   "stars": 1,
   "start": "2026-12-10T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Roazhon Park, Rennes"
  },
  "soccer-401915498": {
@@ -3321,11 +3379,11 @@
   "stars": 1,
   "start": "2026-12-10T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "GSP Stadium, Nicosia"
  },
  "soccer-401915499": {
-  "_lastPick": "Juventus ML (-330)",
+  "_lastPick": "Juventus ML (-350)",
   "away": {
    "abbr": "JUV",
    "form": "WWLWW",
@@ -3334,7 +3392,7 @@
    "short": "Juventus",
    "teamId": "111"
   },
-  "confidence": 71,
+  "confidence": 72,
   "espnId": "401915499",
   "espnLeague": "uefa.europa",
   "espnSport": "soccer",
@@ -3355,19 +3413,19 @@
    "Marseille, Levski Sofia violence prompts attempted murder investigation"
   ],
   "odds": {
-   "mlAway": "-330",
+   "mlAway": "-350",
    "mlAwayOpen": "-310",
    "mlDraw": "+500",
-   "mlHome": "+750",
+   "mlHome": "+800",
    "mlHomeOpen": "+650",
    "provider": "DraftKings",
-   "spread": "JUV -330",
+   "spread": "JUV -350",
    "spreadOpen": "JUV -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Juventus ML (-330)",
-  "reason": "Juventus are about 73% no-vig at -330. For: form WWLWW vs LLLLD. Capped at 2★: Europa League capped by lessons.",
+  "pick": "Juventus ML (-350)",
+  "reason": "Juventus are about 74% no-vig at -350. For: form WWLWW vs LLLLD. Capped at 2★: Europa League capped by lessons.",
   "risks": [],
   "side": "away",
   "slug": "uefa.europa",
@@ -3375,11 +3433,11 @@
   "stars": 2,
   "start": "2026-12-10T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Giulesti Stadium, Bucuresti"
  },
  "soccer-401915500": {
-  "_lastPick": "NEC ML (-245)",
+  "_lastPick": "NEC ML (-240)",
   "away": {
    "abbr": "NEC",
    "form": "WLWLW",
@@ -3388,7 +3446,7 @@
    "short": "NEC",
    "teamId": "147"
   },
-  "confidence": 65,
+  "confidence": 64,
   "espnId": "401915500",
   "espnLeague": "uefa.europa",
   "espnSport": "soccer",
@@ -3409,19 +3467,19 @@
    "Marseille, Levski Sofia violence prompts attempted murder investigation"
   ],
   "odds": {
-   "mlAway": "-245",
+   "mlAway": "-240",
    "mlAwayOpen": "-260",
-   "mlDraw": "+450",
+   "mlDraw": "+425",
    "mlHome": "+550",
    "mlHomeOpen": "+500",
    "provider": "DraftKings",
-   "spread": "NEC -245",
+   "spread": "NEC -240",
    "spreadOpen": "NEC -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "NEC ML (-245)",
-  "reason": "NEC are about 68% no-vig at -245.",
+  "pick": "NEC ML (-240)",
+  "reason": "NEC are about 67% no-vig at -240.",
   "risks": [],
   "side": "away",
   "slug": "uefa.europa",
@@ -3429,7 +3487,7 @@
   "stars": 2,
   "start": "2026-12-10T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Vazgen Sargsyan Republican Stadium, Yerevan"
  },
  "soccer-401915510": {
@@ -3480,7 +3538,7 @@
   "stars": 1,
   "start": "2026-12-10T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Vasil Levski National Stadium, Sofia"
  },
  "soccer-401915511": {
@@ -3533,7 +3591,7 @@
   "stars": 1,
   "start": "2026-12-10T17:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Lotto Park, Brussels"
  },
  "soccer-401936213": {
@@ -3566,7 +3624,7 @@
   "stars": 1,
   "start": "2026-12-09T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Estadio Inca Garcilaso de la Vega, Cusco"
  },
  "soccer-401938871": {
@@ -3614,7 +3672,7 @@
   "stars": 1,
   "start": "2026-12-11T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-08T08:25:33Z",
+  "updatedAt": "2026-12-08T20:42:19Z",
   "venue": "Estadio Banorte, Mexico City"
  }
 }
