@@ -1,0 +1,258 @@
+{
+ "id": "soccer-401915367",
+ "sport": "soccer",
+ "league": "Champions League",
+ "start": "2026-12-09T20:00Z",
+ "home": {
+  "name": "Arsenal",
+  "abbr": "ARS",
+  "teamId": "359",
+  "score": 2.0
+ },
+ "away": {
+  "name": "Real Madrid",
+  "abbr": "RMA",
+  "teamId": "86",
+  "score": 4.0
+ },
+ "odds": {
+  "mlAway": "+190",
+  "mlAwayOpen": "+240",
+  "mlDraw": "+285",
+  "mlHome": "+125",
+  "mlHomeOpen": "-105",
+  "provider": "DraftKings",
+  "spread": "ARS +125",
+  "spreadOpen": "ARS -0.5",
+  "total": "2.5",
+  "totalOpen": "3.5"
+ },
+ "espnWinProb": null,
+ "teams": {
+  "home": {
+   "abbr": "ARS",
+   "stats": {
+    "foulsCommitted": "14",
+    "yellowCards": "3",
+    "redCards": "0",
+    "offsides": "1",
+    "wonCorners": "9",
+    "saves": "1",
+    "possessionPct": "50.1",
+    "totalShots": "17",
+    "shotsOnTarget": "3",
+    "shotPct": "0.2",
+    "penaltyKickGoals": "0",
+    "penaltyKickShots": "0",
+    "accuratePasses": "435",
+    "totalPasses": "479",
+    "passPct": "0.9",
+    "accurateCrosses": "6",
+    "totalCrosses": "30",
+    "crossPct": "0.2",
+    "totalLongBalls": "18",
+    "accurateLongBalls": "12",
+    "longballPct": "0.7",
+    "blockedShots": "5",
+    "effectiveTackles": "9",
+    "totalTackles": "12",
+    "tacklePct": "0.8",
+    "interceptions": "9",
+    "effectiveClearance": "7",
+    "totalClearance": "7"
+   }
+  },
+  "away": {
+   "abbr": "RMA",
+   "stats": {
+    "foulsCommitted": "4",
+    "yellowCards": "2",
+    "redCards": "0",
+    "offsides": "2",
+    "wonCorners": "4",
+    "saves": "1",
+    "possessionPct": "49.9",
+    "totalShots": "11",
+    "shotsOnTarget": "6",
+    "shotPct": "0.5",
+    "penaltyKickGoals": "0",
+    "penaltyKickShots": "0",
+    "accuratePasses": "441",
+    "totalPasses": "502",
+    "passPct": "0.9",
+    "accurateCrosses": "3",
+    "totalCrosses": "7",
+    "crossPct": "0.4",
+    "totalLongBalls": "44",
+    "accurateLongBalls": "16",
+    "longballPct": "0.4",
+    "blockedShots": "1",
+    "effectiveTackles": "10",
+    "totalTackles": "14",
+    "tacklePct": "0.7",
+    "interceptions": "11",
+    "effectiveClearance": "22",
+    "totalClearance": "22"
+   }
+  }
+ },
+ "keyEvents": [
+  {
+   "type": "Kickoff",
+   "clock": "",
+   "team": null,
+   "text": ""
+  },
+  {
+   "type": "Goal",
+   "clock": "2'",
+   "team": null,
+   "text": "Goal! Arsenal 0, Real Madrid 1. Kylian Mbappé (Real Madrid) right footed shot from the left side of the box to the top right corner. Assisted by Yan Diomande."
+  },
+  {
+   "type": "Goal",
+   "clock": "4'",
+   "team": null,
+   "text": "Goal! Arsenal 0, Real Madrid 2. Yan Diomande (Real Madrid) right footed shot from the centre of the box to the bottom right corner. Assisted by Eduardo Camavinga."
+  },
+  {
+   "type": "Goal",
+   "clock": "13'",
+   "team": null,
+   "text": "Goal! Arsenal 1, Real Madrid 2. Martin Ødegaard (Arsenal) left footed shot from the centre of the box to the centre of the goal. Assisted by Myles Lewis-Skelly."
+  },
+  {
+   "type": "Goal",
+   "clock": "19'",
+   "team": null,
+   "text": "Goal! Arsenal 1, Real Madrid 3. Kylian Mbappé (Real Madrid) left footed shot from the centre of the box to the bottom left corner. Assisted by Federico Valverde following a fast break."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "25'",
+   "team": null,
+   "text": "Myles Lewis-Skelly (Arsenal) is shown the yellow card for a bad foul."
+  },
+  {
+   "type": "Goal - Header",
+   "clock": "38'",
+   "team": null,
+   "text": "Goal! Arsenal 2, Real Madrid 3. Viktor Gyökeres (Arsenal) header from the right side of the six yard box to the high centre of the goal. Assisted by Declan Rice with a cross following a corner."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "41'",
+   "team": null,
+   "text": "Aurélien Tchouaméni (Real Madrid) is shown the yellow card for a bad foul."
+  },
+  {
+   "type": "Goal - Volley",
+   "clock": "45'+3'",
+   "team": null,
+   "text": "Goal! Arsenal 2, Real Madrid 4. Jude Bellingham (Real Madrid) left footed shot from very close range to the high centre of the goal. Assisted by Dean Huijsen following a corner."
+  },
+  {
+   "type": "Halftime",
+   "clock": "45'+4'",
+   "team": null,
+   "text": "First Half ends, Arsenal 2, Real Madrid 4."
+  },
+  {
+   "type": "Substitution",
+   "clock": "45'",
+   "team": null,
+   "text": "Substitution, Arsenal. Bruno Guimarães replaces Myles Lewis-Skelly."
+  },
+  {
+   "type": "Substitution",
+   "clock": "45'",
+   "team": null,
+   "text": "Substitution, Arsenal. William Saliba replaces Ezri Konsa."
+  },
+  {
+   "type": "Start 2nd Half",
+   "clock": "45'",
+   "team": null,
+   "text": "Second Half begins Arsenal 2, Real Madrid 4."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "60'",
+   "team": null,
+   "text": "Bruno Guimarães (Arsenal) is shown the yellow card for a bad foul."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "64'",
+   "team": null,
+   "text": "Martin Ødegaard (Arsenal) is shown the yellow card for a bad foul."
+  },
+  {
+   "type": "Substitution",
+   "clock": "66'",
+   "team": null,
+   "text": "Substitution, Arsenal. Riccardo Calafiori replaces Piero Hincapié."
+  },
+  {
+   "type": "Substitution",
+   "clock": "66'",
+   "team": null,
+   "text": "Substitution, Arsenal. Mikel Merino replaces Martin Ødegaard."
+  },
+  {
+   "type": "Substitution",
+   "clock": "75'",
+   "team": null,
+   "text": "Substitution, Arsenal. Max Dowman replaces Noni Madueke."
+  },
+  {
+   "type": "Start Delay",
+   "clock": "77'",
+   "team": null,
+   "text": "Delay in match because of an injury Marc Cucurella (Real Madrid)."
+  },
+  {
+   "type": "Start Delay",
+   "clock": "77'",
+   "team": null,
+   "text": ""
+  },
+  {
+   "type": "End Delay",
+   "clock": "79'",
+   "team": null,
+   "text": "Delay over. They are ready to continue."
+  },
+  {
+   "type": "End Delay",
+   "clock": "79'",
+   "team": null,
+   "text": ""
+  },
+  {
+   "type": "Substitution",
+   "clock": "86'",
+   "team": null,
+   "text": "Substitution, Real Madrid. Denzel Dumfries replaces Federico Valverde."
+  },
+  {
+   "type": "Substitution",
+   "clock": "90'",
+   "team": null,
+   "text": "Substitution, Real Madrid. Trent Alexander-Arnold replaces Arda Güler."
+  },
+  {
+   "type": "Yellow Card",
+   "clock": "90'+1'",
+   "team": null,
+   "text": "Denzel Dumfries (Real Madrid) is shown the yellow card."
+  },
+  {
+   "type": "End Regular Time",
+   "clock": "90'+4'",
+   "team": null,
+   "text": "Second Half ends, Arsenal 2, Real Madrid 4."
+  }
+ ],
+ "scoringPlays": []
+}
