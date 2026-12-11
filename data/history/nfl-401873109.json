@@ -1,0 +1,126 @@
+{
+ "id": "nfl-401873109",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-11T01:15Z",
+ "home": {
+  "name": "New England Patriots",
+  "abbr": "NE",
+  "teamId": "17",
+  "score": 9.0
+ },
+ "away": {
+  "name": "Minnesota Vikings",
+  "abbr": "MIN",
+  "teamId": "16",
+  "score": 10.0
+ },
+ "odds": {
+  "mlAway": "-228",
+  "mlAwayOpen": "+185",
+  "mlHome": "+190",
+  "mlHomeOpen": "-225",
+  "provider": "DraftKings",
+  "spread": "MIN -4.5",
+  "spreadOpen": "NE -4.5",
+  "total": "39.5",
+  "totalOpen": "43.5"
+ },
+ "espnWinProb": {
+  "away": 69.4,
+  "home": 30.3
+ },
+ "teams": {
+  "away": {
+   "abbr": "MIN",
+   "stats": {
+    "firstDowns": "17",
+    "firstDownsPassing": "14",
+    "firstDownsRushing": "2",
+    "firstDownsPenalty": "1",
+    "thirdDownEff": "3-13",
+    "fourthDownEff": "0-1",
+    "totalOffensivePlays": "65",
+    "totalYards": "323",
+    "yardsPerPlay": "5.0",
+    "totalDrives": "13",
+    "netPassingYards": "252",
+    "completionAttempts": "24/38",
+    "yardsPerPass": "6.3",
+    "interceptions": "2",
+    "sacksYardsLost": "2-14",
+    "rushingYards": "71",
+    "rushingAttempts": "25",
+    "yardsPerRushAttempt": "2.8",
+    "redZoneAttempts": "1-2",
+    "totalPenaltiesYards": "8-60",
+    "turnovers": "3",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "32:52"
+   }
+  },
+  "home": {
+   "abbr": "NE",
+   "stats": {
+    "firstDowns": "14",
+    "firstDownsPassing": "10",
+    "firstDownsRushing": "1",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "5-15",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "59",
+    "totalYards": "193",
+    "yardsPerPlay": "3.3",
+    "totalDrives": "13",
+    "netPassingYards": "139",
+    "completionAttempts": "16/33",
+    "yardsPerPass": "3.9",
+    "interceptions": "2",
+    "sacksYardsLost": "3-24",
+    "rushingYards": "54",
+    "rushingAttempts": "23",
+    "yardsPerRushAttempt": "2.3",
+    "redZoneAttempts": "0-1",
+    "totalPenaltiesYards": "3-34",
+    "turnovers": "2",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "27:08"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 2,
+   "clock": "2:41",
+   "team": "NE",
+   "text": "Andy Borregales 47 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "6:09",
+   "team": "MIN",
+   "text": "Jordan Mason 3 Yd Rush (Will Reichard Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "14:56",
+   "team": "NE",
+   "text": "Andy Borregales 60 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "11:03",
+   "team": "MIN",
+   "text": "Will Reichard 57 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "5:49",
+   "team": "NE",
+   "text": "Andy Borregales 29 Yd Field Goal"
+  }
+ ]
+}
