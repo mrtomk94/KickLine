@@ -1,0 +1,162 @@
+{
+ "id": "nfl-401873112",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-13T18:00Z",
+ "home": {
+  "name": "New York Jets",
+  "abbr": "NYJ",
+  "teamId": "20",
+  "score": 22.0
+ },
+ "away": {
+  "name": "Denver Broncos",
+  "abbr": "DEN",
+  "teamId": "7",
+  "score": 24.0
+ },
+ "odds": {
+  "mlAway": "-161",
+  "mlAwayOpen": "-245",
+  "mlHome": "+136",
+  "mlHomeOpen": "+200",
+  "provider": "Draft Kings",
+  "spread": "DEN -3",
+  "spreadOpen": "DEN -5.5",
+  "total": "43.5",
+  "totalOpen": "40.5"
+ },
+ "espnWinProb": {
+  "away": 70.9,
+  "home": 28.9
+ },
+ "teams": {
+  "away": {
+   "abbr": "DEN",
+   "stats": {
+    "firstDowns": "22",
+    "firstDownsPassing": "16",
+    "firstDownsRushing": "4",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "2-11",
+    "fourthDownEff": "0-1",
+    "totalOffensivePlays": "61",
+    "totalYards": "355",
+    "yardsPerPlay": "5.8",
+    "totalDrives": "13",
+    "netPassingYards": "295",
+    "completionAttempts": "24/37",
+    "yardsPerPass": "7.4",
+    "interceptions": "1",
+    "sacksYardsLost": "3-19",
+    "rushingYards": "60",
+    "rushingAttempts": "21",
+    "yardsPerRushAttempt": "2.9",
+    "redZoneAttempts": "1-2",
+    "totalPenaltiesYards": "5-91",
+    "turnovers": "1",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "28:29"
+   }
+  },
+  "home": {
+   "abbr": "NYJ",
+   "stats": {
+    "firstDowns": "18",
+    "firstDownsPassing": "7",
+    "firstDownsRushing": "9",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "3-15",
+    "fourthDownEff": "1-1",
+    "totalOffensivePlays": "70",
+    "totalYards": "299",
+    "yardsPerPlay": "4.3",
+    "totalDrives": "13",
+    "netPassingYards": "170",
+    "completionAttempts": "20/39",
+    "yardsPerPass": "4.3",
+    "interceptions": "0",
+    "sacksYardsLost": "1-1",
+    "rushingYards": "129",
+    "rushingAttempts": "30",
+    "yardsPerRushAttempt": "4.3",
+    "redZoneAttempts": "1-4",
+    "totalPenaltiesYards": "5-56",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "31:31"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "5:23",
+   "team": "NYJ",
+   "text": "Jason Sanders 46 Yd Field Goal"
+  },
+  {
+   "period": 1,
+   "clock": "2:13",
+   "team": "DEN",
+   "text": "Pat Bryant 20 Yd pass from Bo Nix (Wil Lutz Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "14:50",
+   "team": "NYJ",
+   "text": "Jason Sanders 36 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "8:30",
+   "team": "NYJ",
+   "text": "Jason Sanders 55 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "4:32",
+   "team": "DEN",
+   "text": "Wil Lutz 36 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "8:48",
+   "team": "NYJ",
+   "text": "Jason Sanders 34 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "2:48",
+   "team": "NYJ",
+   "text": "Jason Sanders 25 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "14:14",
+   "team": "DEN",
+   "text": "Wil Lutz 38 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "1:55",
+   "team": "DEN",
+   "text": "Jonah Coleman 4 Yd Rush (Bo Nix Pass to Courtland Sutton for Two-Point Conversion)"
+  },
+  {
+   "period": 4,
+   "clock": "0:37",
+   "team": "NYJ",
+   "text": "Adonai Mitchell 1 Yd pass from Geno Smith (Jason Sanders Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "0:00",
+   "team": "DEN",
+   "text": "Wil Lutz 39 Yd Field Goal"
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "nfl-401873119",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-13T18:00Z",
+ "home": {
+  "name": "Cincinnati Bengals",
+  "abbr": "CIN",
+  "teamId": "4",
+  "score": 30.0
+ },
+ "away": {
+  "name": "Kansas City Chiefs",
+  "abbr": "KC",
+  "teamId": "12",
+  "score": 20.0
+ },
+ "odds": {
+  "mlAway": "-143",
+  "mlAwayOpen": "-105",
+  "mlHome": "+121",
+  "mlHomeOpen": "-115",
+  "provider": "Draft Kings",
+  "spread": "KC -2.5",
+  "spreadOpen": "CIN -1.5",
+  "total": "48.5",
+  "totalOpen": "48.5"
+ },
+ "espnWinProb": {
+  "away": 57.2,
+  "home": 42.5
+ },
+ "teams": {
+  "away": {
+   "abbr": "KC",
+   "stats": {
+    "firstDowns": "19",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "6",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "8-13",
+    "fourthDownEff": "1-1",
+    "totalOffensivePlays": "60",
+    "totalYards": "319",
+    "yardsPerPlay": "5.3",
+    "totalDrives": "10",
+    "netPassingYards": "234",
+    "completionAttempts": "19/34",
+    "yardsPerPass": "6.5",
+    "interceptions": "2",
+    "sacksYardsLost": "2-9",
+    "rushingYards": "85",
+    "rushingAttempts": "24",
+    "yardsPerRushAttempt": "3.5",
+    "redZoneAttempts": "0-2",
+    "totalPenaltiesYards": "14-129",
+    "turnovers": "3",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "25:28"
+   }
+  },
+  "home": {
+   "abbr": "CIN",
+   "stats": {
+    "firstDowns": "27",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "8",
+    "thirdDownEff": "5-10",
+    "fourthDownEff": "0-1",
+    "totalOffensivePlays": "64",
+    "totalYards": "330",
+    "yardsPerPlay": "5.2",
+    "totalDrives": "9",
+    "netPassingYards": "200",
+    "completionAttempts": "20/31",
+    "yardsPerPass": "6.1",
+    "interceptions": "0",
+    "sacksYardsLost": "2-17",
+    "rushingYards": "130",
+    "rushingAttempts": "31",
+    "yardsPerRushAttempt": "4.2",
+    "redZoneAttempts": "2-3",
+    "totalPenaltiesYards": "8-75",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "1",
+    "possessionTime": "34:32"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "10:21",
+   "team": "CIN",
+   "text": "Evan McPherson 56 Yd Field Goal"
+  },
+  {
+   "period": 1,
+   "clock": "6:19",
+   "team": "KC",
+   "text": "Justin Tucker 41 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "10:06",
+   "team": "CIN",
+   "text": "Joe Burrow 1 Yd Rush (Evan McPherson Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "1:53",
+   "team": "CIN",
+   "text": "Evan McPherson 46 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "0:03",
+   "team": "KC",
+   "text": "Justin Tucker 32 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "10:33",
+   "team": "KC",
+   "text": "Travis Kelce 21 Yd pass from Patrick Mahomes (Justin Tucker Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "2:22",
+   "team": "CIN",
+   "text": "Chase Brown 1 Yd Rush (Evan McPherson Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "0:14",
+   "team": "KC",
+   "text": "Cyrus Allen 38 Yd pass from Patrick Mahomes (Justin Tucker Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "10:43",
+   "team": "CIN",
+   "text": "Evan McPherson 48 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "0:02",
+   "team": "CIN",
+   "text": "Dexter Lawrence II Fumble Recovery in End Zone (Evan McPherson Kick)"
+  }
+ ]
+}

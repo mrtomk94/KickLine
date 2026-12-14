@@ -1,0 +1,126 @@
+{
+ "id": "nfl-401873114",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-13T18:00Z",
+ "home": {
+  "name": "Philadelphia Eagles",
+  "abbr": "PHI",
+  "teamId": "21",
+  "score": 0.0
+ },
+ "away": {
+  "name": "Indianapolis Colts",
+  "abbr": "IND",
+  "teamId": "11",
+  "score": 27.0
+ },
+ "odds": {
+  "mlAway": "+127",
+  "mlAwayOpen": "+200",
+  "mlHome": "-150",
+  "mlHomeOpen": "-245",
+  "provider": "Draft Kings",
+  "spread": "PHI -3",
+  "spreadOpen": "PHI -5.5",
+  "total": "42.5",
+  "totalOpen": "46.5"
+ },
+ "espnWinProb": {
+  "away": 52.2,
+  "home": 47.4
+ },
+ "teams": {
+  "away": {
+   "abbr": "IND",
+   "stats": {
+    "firstDowns": "25",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "13",
+    "firstDownsPenalty": "1",
+    "thirdDownEff": "8-16",
+    "fourthDownEff": "3-3",
+    "totalOffensivePlays": "77",
+    "totalYards": "387",
+    "yardsPerPlay": "5.0",
+    "totalDrives": "10",
+    "netPassingYards": "197",
+    "completionAttempts": "19/31",
+    "yardsPerPass": "6.0",
+    "interceptions": "0",
+    "sacksYardsLost": "2-13",
+    "rushingYards": "190",
+    "rushingAttempts": "44",
+    "yardsPerRushAttempt": "4.3",
+    "redZoneAttempts": "2-4",
+    "totalPenaltiesYards": "5-40",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "40:47"
+   }
+  },
+  "home": {
+   "abbr": "PHI",
+   "stats": {
+    "firstDowns": "9",
+    "firstDownsPassing": "7",
+    "firstDownsRushing": "1",
+    "firstDownsPenalty": "1",
+    "thirdDownEff": "0-8",
+    "fourthDownEff": "0-3",
+    "totalOffensivePlays": "45",
+    "totalYards": "168",
+    "yardsPerPlay": "3.7",
+    "totalDrives": "10",
+    "netPassingYards": "92",
+    "completionAttempts": "17/26",
+    "yardsPerPass": "3.1",
+    "interceptions": "1",
+    "sacksYardsLost": "4-24",
+    "rushingYards": "76",
+    "rushingAttempts": "15",
+    "yardsPerRushAttempt": "5.1",
+    "redZoneAttempts": "0-1",
+    "totalPenaltiesYards": "3-30",
+    "turnovers": "2",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "19:13"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "2:04",
+   "team": "IND",
+   "text": "Spencer Shrader 36 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "5:27",
+   "team": "IND",
+   "text": "Quez Watkins 41 Yd pass from Anthony Richardson Sr. (Spencer Shrader Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:47",
+   "team": "IND",
+   "text": "Anthony Gould 5 Yd pass from Anthony Richardson Sr. (Spencer Shrader Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "9:13",
+   "team": "IND",
+   "text": "Jonathan Taylor 2 Yd pass from Anthony Richardson Sr. (Spencer Shrader Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "9:17",
+   "team": "IND",
+   "text": "Spencer Shrader 23 Yd Field Goal"
+  }
+ ]
+}

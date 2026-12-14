@@ -1,0 +1,150 @@
+{
+ "id": "nfl-401873117",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-13T18:00Z",
+ "home": {
+  "name": "Detroit Lions",
+  "abbr": "DET",
+  "teamId": "8",
+  "score": 31.0
+ },
+ "away": {
+  "name": "Tennessee Titans",
+  "abbr": "TEN",
+  "teamId": "10",
+  "score": 24.0
+ },
+ "odds": {
+  "mlAway": "+420",
+  "mlAwayOpen": "+280",
+  "mlHome": "-558",
+  "mlHomeOpen": "-355",
+  "provider": "Draft Kings",
+  "spread": "DET -9.5",
+  "spreadOpen": "DET -7.5",
+  "total": "53.5",
+  "totalOpen": "47.5"
+ },
+ "espnWinProb": {
+  "away": 13.9,
+  "home": 86.0
+ },
+ "teams": {
+  "away": {
+   "abbr": "TEN",
+   "stats": {
+    "firstDowns": "22",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "9",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "9-16",
+    "fourthDownEff": "1-2",
+    "totalOffensivePlays": "68",
+    "totalYards": "323",
+    "yardsPerPlay": "4.8",
+    "totalDrives": "9",
+    "netPassingYards": "227",
+    "completionAttempts": "29/40",
+    "yardsPerPass": "5.2",
+    "interceptions": "0",
+    "sacksYardsLost": "4-29",
+    "rushingYards": "96",
+    "rushingAttempts": "24",
+    "yardsPerRushAttempt": "4.0",
+    "redZoneAttempts": "3-4",
+    "totalPenaltiesYards": "4-39",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "28:54"
+   }
+  },
+  "home": {
+   "abbr": "DET",
+   "stats": {
+    "firstDowns": "26",
+    "firstDownsPassing": "15",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "6-12",
+    "fourthDownEff": "1-2",
+    "totalOffensivePlays": "65",
+    "totalYards": "388",
+    "yardsPerPlay": "6.0",
+    "totalDrives": "9",
+    "netPassingYards": "287",
+    "completionAttempts": "25/34",
+    "yardsPerPass": "8.2",
+    "interceptions": "0",
+    "sacksYardsLost": "1-9",
+    "rushingYards": "101",
+    "rushingAttempts": "30",
+    "yardsPerRushAttempt": "3.4",
+    "redZoneAttempts": "4-5",
+    "totalPenaltiesYards": "4-33",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "31:06"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "3:29",
+   "team": "DET",
+   "text": "Jared Goff 1 Yd Rush (Jake Bates Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "13:35",
+   "team": "DET",
+   "text": "Amon-Ra St. Brown 3 Yd pass from Jared Goff (Jake Bates Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "5:48",
+   "team": "TEN",
+   "text": "Carnell Tate 3 Yd pass from Cam Ward (Joey Slye Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:57",
+   "team": "DET",
+   "text": "Jake Bates 58 Yd Field Goal "
+  },
+  {
+   "period": 2,
+   "clock": "0:00",
+   "team": "TEN",
+   "text": "Joey Slye 31 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "9:37",
+   "team": "DET",
+   "text": "Jameson Williams 8 Yd pass from Jared Goff (Jake Bates Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "4:17",
+   "team": "DET",
+   "text": "Jameson Williams 3 Yd Rush (Jake Bates Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "9:33",
+   "team": "TEN",
+   "text": "Tony Pollard 4 Yd Rush (Joey Slye Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "1:56",
+   "team": "TEN",
+   "text": "Tony Pollard 4 Yd pass from Cam Ward (Joey Slye Kick)"
+  }
+ ]
+}

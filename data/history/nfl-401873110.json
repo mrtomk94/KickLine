@@ -1,0 +1,138 @@
+{
+ "id": "nfl-401873110",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-13T18:00Z",
+ "home": {
+  "name": "Cleveland Browns",
+  "abbr": "CLE",
+  "teamId": "5",
+  "score": 27.0
+ },
+ "away": {
+  "name": "Atlanta Falcons",
+  "abbr": "ATL",
+  "teamId": "1",
+  "score": 13.0
+ },
+ "odds": {
+  "mlAway": "+144",
+  "mlAwayOpen": "-102",
+  "mlHome": "-170",
+  "mlHomeOpen": "-118",
+  "provider": "Draft Kings",
+  "spread": "CLE -3",
+  "spreadOpen": "CLE -1.5",
+  "total": "37.5",
+  "totalOpen": "40.5"
+ },
+ "espnWinProb": {
+  "away": 39.6,
+  "home": 60.1
+ },
+ "teams": {
+  "away": {
+   "abbr": "ATL",
+   "stats": {
+    "firstDowns": "17",
+    "firstDownsPassing": "13",
+    "firstDownsRushing": "1",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "2-10",
+    "fourthDownEff": "2-3",
+    "totalOffensivePlays": "50",
+    "totalYards": "271",
+    "yardsPerPlay": "5.4",
+    "totalDrives": "9",
+    "netPassingYards": "240",
+    "completionAttempts": "23/41",
+    "yardsPerPass": "5.7",
+    "interceptions": "0",
+    "sacksYardsLost": "1-10",
+    "rushingYards": "31",
+    "rushingAttempts": "8",
+    "yardsPerRushAttempt": "3.9",
+    "redZoneAttempts": "2-3",
+    "totalPenaltiesYards": "9-41",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "18:02"
+   }
+  },
+  "home": {
+   "abbr": "CLE",
+   "stats": {
+    "firstDowns": "27",
+    "firstDownsPassing": "15",
+    "firstDownsRushing": "10",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "10-16",
+    "fourthDownEff": "1-1",
+    "totalOffensivePlays": "72",
+    "totalYards": "401",
+    "yardsPerPlay": "5.6",
+    "totalDrives": "8",
+    "netPassingYards": "226",
+    "completionAttempts": "30/33",
+    "yardsPerPass": "6.6",
+    "interceptions": "0",
+    "sacksYardsLost": "1-9",
+    "rushingYards": "175",
+    "rushingAttempts": "38",
+    "yardsPerRushAttempt": "4.6",
+    "redZoneAttempts": "2-3",
+    "totalPenaltiesYards": "7-55",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "41:58"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "8:41",
+   "team": "CLE",
+   "text": "Raheim Sanders 33 Yd Rush (Andre Szmyt Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "13:34",
+   "team": "CLE",
+   "text": "Andre Szmyt 32 Yd Field Goal "
+  },
+  {
+   "period": 2,
+   "clock": "2:45",
+   "team": "CLE",
+   "text": "Raheim Sanders 3 Yd Rush (Andre Szmyt Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:19",
+   "team": "ATL",
+   "text": "Drake London 16 Yd pass from Andy Dalton (Jake Moody PAT blocked)"
+  },
+  {
+   "period": 3,
+   "clock": "9:31",
+   "team": "CLE",
+   "text": "Harold Fannin Jr. 4 Yd pass from Shedeur Sanders (Andre Szmyt Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "4:25",
+   "team": "CLE",
+   "text": "Andre Szmyt 50 Yd Field Goal "
+  },
+  {
+   "period": 4,
+   "clock": "1:57",
+   "team": "ATL",
+   "text": "Bijan Robinson 1 Yd pass from Andy Dalton (Jake Moody Kick)"
+  }
+ ]
+}

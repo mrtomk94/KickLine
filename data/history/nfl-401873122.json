@@ -1,0 +1,168 @@
+{
+ "id": "nfl-401873122",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-14T01:20Z",
+ "home": {
+  "name": "Green Bay Packers",
+  "abbr": "GB",
+  "teamId": "9",
+  "score": 37.0
+ },
+ "away": {
+  "name": "Buffalo Bills",
+  "abbr": "BUF",
+  "teamId": "2",
+  "score": 40.0
+ },
+ "odds": {
+  "mlAway": "-150",
+  "mlAwayOpen": "+100",
+  "mlHome": "+127",
+  "mlHomeOpen": "-120",
+  "provider": "Draft Kings",
+  "spread": "BUF -2.5",
+  "spreadOpen": "GB -1.5",
+  "total": "51.5",
+  "totalOpen": "49.5"
+ },
+ "espnWinProb": {
+  "away": 59.8,
+  "home": 39.8
+ },
+ "teams": {
+  "away": {
+   "abbr": "BUF",
+   "stats": {
+    "firstDowns": "27",
+    "firstDownsPassing": "16",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "6-9",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "62",
+    "totalYards": "395",
+    "yardsPerPlay": "6.4",
+    "totalDrives": "10",
+    "netPassingYards": "256",
+    "completionAttempts": "28/34",
+    "yardsPerPass": "7.5",
+    "interceptions": "1",
+    "sacksYardsLost": "0-0",
+    "rushingYards": "139",
+    "rushingAttempts": "28",
+    "yardsPerRushAttempt": "5.0",
+    "redZoneAttempts": "5-5",
+    "totalPenaltiesYards": "7-50",
+    "turnovers": "2",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "27:58"
+   }
+  },
+  "home": {
+   "abbr": "GB",
+   "stats": {
+    "firstDowns": "26",
+    "firstDownsPassing": "14",
+    "firstDownsRushing": "10",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "6-11",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "61",
+    "totalYards": "420",
+    "yardsPerPlay": "6.9",
+    "totalDrives": "11",
+    "netPassingYards": "282",
+    "completionAttempts": "25/35",
+    "yardsPerPass": "8.1",
+    "interceptions": "0",
+    "sacksYardsLost": "0-0",
+    "rushingYards": "138",
+    "rushingAttempts": "26",
+    "yardsPerRushAttempt": "5.3",
+    "redZoneAttempts": "3-4",
+    "totalPenaltiesYards": "8-59",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "32:02"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "12:51",
+   "team": "GB",
+   "text": "Trey Smack 33 Yd Field Goal "
+  },
+  {
+   "period": 1,
+   "clock": "10:17",
+   "team": "BUF",
+   "text": "James Cook III 13 Yd pass from Josh Allen (Tyler Bass Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "14:57",
+   "team": "GB",
+   "text": "Josh Jacobs 3 Yd Rush (Trey Smack Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "7:12",
+   "team": "GB",
+   "text": "Jordan Love 1 Yd Rush (Trey Smack Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "2:49",
+   "team": "GB",
+   "text": "Matthew Golden 38 Yd pass from Jordan Love (Trey Smack PAT Failed)"
+  },
+  {
+   "period": 2,
+   "clock": "0:08",
+   "team": "BUF",
+   "text": "Khalil Shakir 5 Yd pass from Josh Allen (Tyler Bass PAT Failed)"
+  },
+  {
+   "period": 3,
+   "clock": "10:23",
+   "team": "GB",
+   "text": "Christian Watson 9 Yd pass from Jordan Love (Trey Smack Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "6:13",
+   "team": "BUF",
+   "text": "DJ Moore 9 Yd pass from Josh Allen (Tyler Bass Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "1:25",
+   "team": "BUF",
+   "text": "James Cook III 34 Yd Rush (Tyler Bass Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "9:59",
+   "team": "GB",
+   "text": "Matthew Golden 30 Yd pass from Jordan Love (Trey Smack Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "6:54",
+   "team": "BUF",
+   "text": "Tyrell Shavers 10 Yd pass from Josh Allen (Tyler Bass Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "0:21",
+   "team": "BUF",
+   "text": "Josh Allen 1 Yd Rush (Tyler Bass PAT Failed)"
+  }
+ ]
+}

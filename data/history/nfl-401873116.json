@@ -1,0 +1,156 @@
+{
+ "id": "nfl-401873116",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-13T18:00Z",
+ "home": {
+  "name": "Baltimore Ravens",
+  "abbr": "BAL",
+  "teamId": "33",
+  "score": 32.0
+ },
+ "away": {
+  "name": "Tampa Bay Buccaneers",
+  "abbr": "TB",
+  "teamId": "27",
+  "score": 33.0
+ },
+ "odds": {
+  "mlAway": "+113",
+  "mlAwayOpen": "+215",
+  "mlHome": "-133",
+  "mlHomeOpen": "-265",
+  "provider": "Draft Kings",
+  "spread": "BAL -2.5",
+  "spreadOpen": "BAL -6",
+  "total": "43.5",
+  "totalOpen": "48.5"
+ },
+ "espnWinProb": {
+  "away": 68.2,
+  "home": 31.5
+ },
+ "teams": {
+  "away": {
+   "abbr": "TB",
+   "stats": {
+    "firstDowns": "23",
+    "firstDownsPassing": "15",
+    "firstDownsRushing": "7",
+    "firstDownsPenalty": "1",
+    "thirdDownEff": "5-14",
+    "fourthDownEff": "3-4",
+    "totalOffensivePlays": "74",
+    "totalYards": "340",
+    "yardsPerPlay": "4.6",
+    "totalDrives": "10",
+    "netPassingYards": "268",
+    "completionAttempts": "35/47",
+    "yardsPerPass": "5.1",
+    "interceptions": "0",
+    "sacksYardsLost": "6-38",
+    "rushingYards": "72",
+    "rushingAttempts": "21",
+    "yardsPerRushAttempt": "3.4",
+    "redZoneAttempts": "4-4",
+    "totalPenaltiesYards": "7-50",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "1",
+    "possessionTime": "35:07"
+   }
+  },
+  "home": {
+   "abbr": "BAL",
+   "stats": {
+    "firstDowns": "19",
+    "firstDownsPassing": "13",
+    "firstDownsRushing": "3",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "3-8",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "53",
+    "totalYards": "407",
+    "yardsPerPlay": "7.7",
+    "totalDrives": "12",
+    "netPassingYards": "298",
+    "completionAttempts": "19/29",
+    "yardsPerPass": "9.9",
+    "interceptions": "1",
+    "sacksYardsLost": "1-5",
+    "rushingYards": "109",
+    "rushingAttempts": "23",
+    "yardsPerRushAttempt": "4.7",
+    "redZoneAttempts": "3-4",
+    "totalPenaltiesYards": "5-46",
+    "turnovers": "3",
+    "fumblesLost": "2",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "24:53"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "8:38",
+   "team": "BAL",
+   "text": "Josh Cuevas 4 Yd pass from Jacoby Brissett (Riley Patterson PAT Failed)"
+  },
+  {
+   "period": 1,
+   "clock": "4:00",
+   "team": "BAL",
+   "text": "Riley Patterson 23 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "12:05",
+   "team": "TB",
+   "text": "Ted Hurst III 7 Yd pass from Baker Mayfield (Chase McLaughlin Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "1:55",
+   "team": "BAL",
+   "text": "Derrick Henry 4 Yd Rush (Riley Patterson Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:13",
+   "team": "TB",
+   "text": "Jalen McMillan 13 Yd pass from Baker Mayfield (Chase McLaughlin Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "1:46",
+   "team": "TB",
+   "text": "Zyon McCollum 67 Yd Fumble Return (Chase McLaughlin Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "14:07",
+   "team": "BAL",
+   "text": "Zay Flowers 47 Yd pass from Jacoby Brissett (Riley Patterson Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "10:00",
+   "team": "BAL",
+   "text": "Josh Cuevas 6 Yd pass from Jacoby Brissett (Riley Patterson Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "4:31",
+   "team": "TB",
+   "text": "Ted Hurst III 5 Yd pass from Baker Mayfield PAT Attempt Blocked. Recovered by C. Awuzie. Lateral to E.Burke for Defensive Two Point conversion."
+  },
+  {
+   "period": 4,
+   "clock": "0:00",
+   "team": "TB",
+   "text": "Cade Otton 10 Yd pass from Baker Mayfield"
+  }
+ ]
+}

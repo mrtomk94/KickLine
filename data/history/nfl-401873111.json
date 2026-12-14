@@ -1,0 +1,162 @@
+{
+ "id": "nfl-401873111",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-13T18:00Z",
+ "home": {
+  "name": "Miami Dolphins",
+  "abbr": "MIA",
+  "teamId": "15",
+  "score": 23.0
+ },
+ "away": {
+  "name": "Chicago Bears",
+  "abbr": "CHI",
+  "teamId": "3",
+  "score": 29.0
+ },
+ "odds": {
+  "mlAway": "-1760",
+  "mlAwayOpen": "-245",
+  "mlHome": "+960",
+  "mlHomeOpen": "+200",
+  "provider": "Draft Kings",
+  "spread": "CHI -16.5",
+  "spreadOpen": "CHI -5.5",
+  "total": "39.5",
+  "totalOpen": "46.5"
+ },
+ "espnWinProb": {
+  "away": 93.9,
+  "home": 6.0
+ },
+ "teams": {
+  "away": {
+   "abbr": "CHI",
+   "stats": {
+    "firstDowns": "18",
+    "firstDownsPassing": "8",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "4-10",
+    "fourthDownEff": "0-1",
+    "totalOffensivePlays": "57",
+    "totalYards": "327",
+    "yardsPerPlay": "5.7",
+    "totalDrives": "11",
+    "netPassingYards": "210",
+    "completionAttempts": "13/25",
+    "yardsPerPass": "8.1",
+    "interceptions": "1",
+    "sacksYardsLost": "1-12",
+    "rushingYards": "117",
+    "rushingAttempts": "31",
+    "yardsPerRushAttempt": "3.8",
+    "redZoneAttempts": "1-1",
+    "totalPenaltiesYards": "5-35",
+    "turnovers": "1",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "26:26"
+   }
+  },
+  "home": {
+   "abbr": "MIA",
+   "stats": {
+    "firstDowns": "24",
+    "firstDownsPassing": "14",
+    "firstDownsRushing": "7",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "5-17",
+    "fourthDownEff": "2-5",
+    "totalOffensivePlays": "76",
+    "totalYards": "405",
+    "yardsPerPlay": "5.3",
+    "totalDrives": "11",
+    "netPassingYards": "308",
+    "completionAttempts": "24/44",
+    "yardsPerPass": "6.7",
+    "interceptions": "0",
+    "sacksYardsLost": "2-7",
+    "rushingYards": "97",
+    "rushingAttempts": "30",
+    "yardsPerRushAttempt": "3.2",
+    "redZoneAttempts": "2-4",
+    "totalPenaltiesYards": "8-66",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "33:34"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "12:07",
+   "team": "CHI",
+   "text": "Cairo Santos 41 Yd Field Goal"
+  },
+  {
+   "period": 1,
+   "clock": "7:17",
+   "team": "MIA",
+   "text": "Daniel Carlson 26 Yd Field Goal"
+  },
+  {
+   "period": 1,
+   "clock": "4:36",
+   "team": "CHI",
+   "text": "Kalif Raymond 30 Yd pass from Caleb Williams (Cairo Santos Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "12:30",
+   "team": "CHI",
+   "text": "Kyle Monangai 1 Yd Rush (Cairo Santos PAT Failed)"
+  },
+  {
+   "period": 2,
+   "clock": "3:43",
+   "team": "MIA",
+   "text": "Jaylen Wright 6 Yd Rush (Daniel Carlson Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "1:14",
+   "team": "CHI",
+   "text": "Cairo Santos 43 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "0:00",
+   "team": "MIA",
+   "text": "Daniel Carlson 52 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "12:37",
+   "team": "CHI",
+   "text": "Luther Burden III 58 Yd pass from Caleb Williams (Cairo Santos Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "8:46",
+   "team": "MIA",
+   "text": "Caleb Douglas 17 Yd pass from Kyle McCord (Daniel Carlson Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "3:20",
+   "team": "CHI",
+   "text": "Cairo Santos 40 Yd Field Goal "
+  },
+  {
+   "period": 4,
+   "clock": "1:13",
+   "team": "MIA",
+   "text": "Daniel Carlson 26 Yd Field Goal"
+  }
+ ]
+}
