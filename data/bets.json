@@ -11929,5 +11929,123 @@
   "status": "win",
   "toReturn": 55.56,
   "week": "2026-12-07"
+ },
+ "b-20261214-2144-p3": {
+  "decimal": 2.418,
+  "kind": "parlay",
+  "label": "3-leg parlay +142",
+  "legs": [
+   {
+    "confidence": 73,
+    "gameId": "ncaaf-401874404",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "BUFF @ UNT",
+    "pick": "UNT ML (-440)",
+    "price": "-440",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-16T02:00Z"
+   },
+   {
+    "confidence": 66,
+    "gameId": "nfl-401873123",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "PIT @ JAX",
+    "pick": "JAX ML (-268)",
+    "price": "-268",
+    "sport": "nfl",
+    "stars": 2,
+    "start": "2026-12-15T01:15Z"
+   },
+   {
+    "confidence": 65,
+    "gameId": "ncaaf-401874403",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "KENN @ TLSA",
+    "pick": "TLSA ML (-230)",
+    "price": "-230",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-15T22:30Z"
+   }
+  ],
+  "odds": "+142",
+  "placedAt": "2026-12-14T21:44:31Z",
+  "reason": "Legs: UNT ML (-440), JAX ML (-268), TLSA ML (-230)",
+  "ref": "20261214-2144-3",
+  "size": 3,
+  "stake": 30,
+  "start": "2026-12-15T01:15Z",
+  "status": "open",
+  "toReturn": 72.54,
+  "week": "2026-12-14"
+ },
+ "b-20261214-2144-p4": {
+  "decimal": 3.677,
+  "kind": "parlay",
+  "label": "4-leg parlay +268",
+  "legs": [
+   {
+    "confidence": 73,
+    "gameId": "ncaaf-401874404",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "BUFF @ UNT",
+    "pick": "UNT ML (-440)",
+    "price": "-440",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-16T02:00Z"
+   },
+   {
+    "confidence": 66,
+    "gameId": "nfl-401873123",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "PIT @ JAX",
+    "pick": "JAX ML (-268)",
+    "price": "-268",
+    "sport": "nfl",
+    "stars": 2,
+    "start": "2026-12-15T01:15Z"
+   },
+   {
+    "confidence": 65,
+    "gameId": "ncaaf-401874403",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "KENN @ TLSA",
+    "pick": "TLSA ML (-230)",
+    "price": "-230",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-15T22:30Z"
+   },
+   {
+    "confidence": 63,
+    "gameId": "ncaaf-401932016",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "USA @ FRES",
+    "pick": "FRES ML (-192)",
+    "price": "-192",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-17T00:30Z"
+   }
+  ],
+  "odds": "+268",
+  "placedAt": "2026-12-14T21:44:31Z",
+  "reason": "Legs: UNT ML (-440), JAX ML (-268), TLSA ML (-230), FRES ML (-192)",
+  "ref": "20261214-2144-4",
+  "size": 4,
+  "stake": 20,
+  "start": "2026-12-15T01:15Z",
+  "status": "open",
+  "toReturn": 73.54,
+  "week": "2026-12-14"
  }
 }
