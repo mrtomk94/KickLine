@@ -12047,5 +12047,123 @@
   "status": "open",
   "toReturn": 73.54,
   "week": "2026-12-14"
+ },
+ "b-20261215-1547-p3": {
+  "decimal": 2.154,
+  "kind": "parlay",
+  "label": "3-leg parlay +115",
+  "legs": [
+   {
+    "confidence": 83,
+    "gameId": "nfl-401873124",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "SF @ LAC",
+    "pick": "SF ML (-650)",
+    "price": "-650",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-18T01:15Z"
+   },
+   {
+    "confidence": 73,
+    "gameId": "ncaaf-401874404",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "BUFF @ UNT",
+    "pick": "UNT ML (-440)",
+    "price": "-440",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-16T02:00Z"
+   },
+   {
+    "confidence": 63,
+    "gameId": "ncaaf-401932016",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "USA @ FRES",
+    "pick": "FRES ML (-192)",
+    "price": "-192",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-17T00:30Z"
+   }
+  ],
+  "odds": "+115",
+  "placedAt": "2026-12-15T15:47:00Z",
+  "reason": "Legs: SF ML (-650), UNT ML (-440), FRES ML (-192)",
+  "ref": "20261215-1547-3",
+  "size": 3,
+  "stake": 30,
+  "start": "2026-12-16T02:00Z",
+  "status": "open",
+  "toReturn": 64.62,
+  "week": "2026-12-14"
+ },
+ "b-20261215-1547-p4": {
+  "decimal": 3.275,
+  "kind": "parlay",
+  "label": "4-leg parlay +228",
+  "legs": [
+   {
+    "confidence": 83,
+    "gameId": "nfl-401873124",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "SF @ LAC",
+    "pick": "SF ML (-650)",
+    "price": "-650",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-18T01:15Z"
+   },
+   {
+    "confidence": 73,
+    "gameId": "ncaaf-401874404",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "BUFF @ UNT",
+    "pick": "UNT ML (-440)",
+    "price": "-440",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-16T02:00Z"
+   },
+   {
+    "confidence": 63,
+    "gameId": "ncaaf-401932016",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "USA @ FRES",
+    "pick": "FRES ML (-192)",
+    "price": "-192",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-17T00:30Z"
+   },
+   {
+    "confidence": 60,
+    "gameId": "ncaaf-401874403",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "KENN @ TLSA",
+    "pick": "TLSA ML (-192)",
+    "price": "-192",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-15T22:30Z"
+   }
+  ],
+  "odds": "+228",
+  "placedAt": "2026-12-15T15:47:00Z",
+  "reason": "Legs: SF ML (-650), UNT ML (-440), FRES ML (-192), TLSA ML (-192)",
+  "ref": "20261215-1547-4",
+  "size": 4,
+  "stake": 20,
+  "start": "2026-12-15T22:30Z",
+  "status": "open",
+  "toReturn": 65.5,
+  "week": "2026-12-14"
  }
 }

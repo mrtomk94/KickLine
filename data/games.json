@@ -1,410 +1,4 @@
 {
- "nba-401910100": {
-  "away": {
-   "abbr": "DET",
-   "form": "WLWWL",
-   "injuries": [
-    "Paul Reed (F) – Out, Ankle",
-    "Javonte Green (G) – Out, Groin",
-    "Jalen Duren (C) – Out, Ankle",
-    "Cade Cunningham (G) – Out, Knee",
-    "Taurean Prince (F) – Out, Knee"
-   ],
-   "name": "Detroit Pistons",
-   "record": "15-8",
-   "short": "Pistons",
-   "teamId": "8"
-  },
-  "confidence": 48,
-  "espnId": "401910100",
-  "espnLeague": "nba",
-  "espnSport": "basketball",
-  "espnWinProb": {
-   "away": 52.7,
-   "home": 47.3
-  },
-  "home": {
-   "abbr": "IND",
-   "form": "LWWWL",
-   "injuries": [
-    "Quenton Jackson (G) – Out, Foot"
-   ],
-   "name": "Indiana Pacers",
-   "record": "9-15",
-   "short": "Pacers",
-   "teamId": "11"
-  },
-  "id": "nba-401910100",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Ankle",
-     "player": "Paul Reed",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Groin",
-     "player": "Javonte Green",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Ankle",
-     "player": "Jalen Duren",
-     "pos": "C",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Cade Cunningham",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Taurean Prince",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    }
-   ],
-   "home": [
-    {
-     "detail": "Foot",
-     "player": "Quenton Jackson",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Ben Sheppard",
-     "pos": "G",
-     "stale": true,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NBA",
-  "link": "https://www.espn.com/nba/game/_/gameId/401910100",
-  "news": [
-   "McDaniels, Timberwolves take on the Jazz",
-   "Philadelphia takes on Orlando on 3-game losing streak",
-   "Phoenix takes on Atlanta, looks to halt 3-game slide"
-  ],
-  "odds": {
-   "mlAway": "-101",
-   "mlAwayOpen": "-109",
-   "mlHome": "-117",
-   "mlHomeOpen": "-109",
-   "provider": "Draft Kings",
-   "spread": "IND -1.5",
-   "spreadOpen": "DET -1.5",
-   "total": "218.5",
-   "totalOpen": "216.5"
-  },
-  "pick": "Pass",
-  "reason": "IND about 52% no-vig at -117; no edge worth a pick.",
-  "risks": [],
-  "slug": "nba",
-  "sport": "nba",
-  "stars": 1,
-  "start": "2026-12-13T22:00Z",
-  "state": "pre",
-  "updatedAt": "2026-12-13T13:50:23Z",
-  "venue": "Gainbridge Fieldhouse, Indianapolis"
- },
- "nba-401910101": {
-  "_lastPick": "HOU ML (-440)",
-  "away": {
-   "abbr": "HOU",
-   "form": "WWWWW",
-   "injuries": [],
-   "name": "Houston Rockets",
-   "record": "19-6",
-   "short": "Rockets",
-   "teamId": "10"
-  },
-  "confidence": 77,
-  "espnId": "401910101",
-  "espnLeague": "nba",
-  "espnSport": "basketball",
-  "espnWinProb": {
-   "away": 79.8,
-   "home": 20.2
-  },
-  "home": {
-   "abbr": "CHI",
-   "form": "WLLWW",
-   "injuries": [
-    "Norman Powell (G) – Out, Hamstring",
-    "Caleb Wilson (F) – Out, Hand"
-   ],
-   "name": "Chicago Bulls",
-   "record": "10-14",
-   "short": "Bulls",
-   "teamId": "4"
-  },
-  "id": "nba-401910101",
-  "injuriesRaw": {
-   "away": [],
-   "home": [
-    {
-     "detail": "Hamstring",
-     "player": "Norman Powell",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Hand",
-     "player": "Caleb Wilson",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NBA",
-  "link": "https://www.espn.com/nba/game/_/gameId/401910101",
-  "market": "Moneyline",
-  "news": [
-   "McDaniels, Timberwolves take on the Jazz",
-   "Philadelphia takes on Orlando on 3-game losing streak",
-   "Phoenix takes on Atlanta, looks to halt 3-game slide"
-  ],
-  "odds": {
-   "mlAway": "-440",
-   "mlAwayOpen": "-474",
-   "mlHome": "+343",
-   "mlHomeOpen": "+365",
-   "provider": "Draft Kings",
-   "spread": "HOU -10.5",
-   "spreadOpen": "HOU -11.5",
-   "total": "226.5",
-   "totalOpen": "224.5"
-  },
-  "pick": "HOU ML (-440)",
-  "reason": "HOU are about 78% no-vig at -440; ESPN's model has 80%. For: last-5 scoring margin: CHI -5.4, HOU +14.6. Capped at 2★: NBA capped by lessons.",
-  "risks": [],
-  "side": "away",
-  "slug": "nba",
-  "sport": "nba",
-  "stars": 2,
-  "start": "2026-12-13T23:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-13T13:50:23Z",
-  "venue": "United Center, Chicago"
- },
- "nba-401910102": {
-  "_lastPick": "SA ML (-249)",
-  "away": {
-   "abbr": "LAC",
-   "form": "LLLWL",
-   "injuries": [
-    "Yanic Konan Niederhauser (C) – Out, Toe"
-   ],
-   "name": "LA Clippers",
-   "record": "5-19",
-   "short": "Clippers",
-   "teamId": "12"
-  },
-  "confidence": 70,
-  "espnId": "401910102",
-  "espnLeague": "nba",
-  "espnSport": "basketball",
-  "espnWinProb": {
-   "away": 19.2,
-   "home": 80.8
-  },
-  "home": {
-   "abbr": "SA",
-   "form": "LWWWL",
-   "injuries": [
-    "De'Aaron Fox (G) – Out, Hamstring",
-    "Tobias Harris (F) – Out, Calf",
-    "Keldon Johnson (F) – Out, Hamstring"
-   ],
-   "name": "San Antonio Spurs",
-   "record": "21-5",
-   "short": "Spurs",
-   "teamId": "24"
-  },
-  "id": "nba-401910102",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Toe",
-     "player": "Yanic Konan Niederhauser",
-     "pos": "C",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Bradley Beal",
-     "pos": "G",
-     "stale": true,
-     "status": "Out"
-    },
-    {
-     "detail": "Shoulder",
-     "player": "Jordan Miller",
-     "pos": "G",
-     "stale": true,
-     "status": "Out"
-    }
-   ],
-   "home": [
-    {
-     "detail": "Hamstring",
-     "player": "De'Aaron Fox",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Calf",
-     "player": "Tobias Harris",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Hamstring",
-     "player": "Keldon Johnson",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NBA",
-  "link": "https://www.espn.com/nba/game/_/gameId/401910102",
-  "market": "Moneyline",
-  "news": [
-   "McDaniels, Timberwolves take on the Jazz",
-   "Philadelphia takes on Orlando on 3-game losing streak",
-   "Phoenix takes on Atlanta, looks to halt 3-game slide"
-  ],
-  "odds": {
-   "mlAway": "+205",
-   "mlAwayOpen": "+214",
-   "mlHome": "-249",
-   "mlHomeOpen": "-260",
-   "provider": "Draft Kings",
-   "spread": "SA -6.5",
-   "spreadOpen": "SA -7.5",
-   "total": "220.5",
-   "totalOpen": "221.5"
-  },
-  "pick": "SA ML (-249)",
-  "reason": "SA are about 69% no-vig at -249; ESPN's model has 81%. For: ESPN model 81% vs market 69%. Capped at 2★: NBA capped by lessons.",
-  "risks": [],
-  "side": "home",
-  "slug": "nba",
-  "sport": "nba",
-  "stars": 2,
-  "start": "2026-12-14T00:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-13T13:50:23Z",
-  "venue": "Frost Bank Center, San Antonio"
- },
- "nba-401910103": {
-  "_lastPick": "NO ML (-179)",
-  "away": {
-   "abbr": "NO",
-   "form": "LLLWL",
-   "injuries": [
-    "Karlo Matkovic (F) – Out, Achilles",
-    "Bennedict Mathurin (G) – Out, Foot"
-   ],
-   "name": "New Orleans Pelicans",
-   "record": "8-18",
-   "short": "Pelicans",
-   "teamId": "3"
-  },
-  "confidence": 59,
-  "espnId": "401910103",
-  "espnLeague": "nba",
-  "espnSport": "basketball",
-  "espnWinProb": {
-   "away": 59.0,
-   "home": 41.0
-  },
-  "home": {
-   "abbr": "SAC",
-   "form": "WLLLL",
-   "injuries": [],
-   "name": "Sacramento Kings",
-   "record": "3-21",
-   "short": "Kings",
-   "teamId": "23"
-  },
-  "id": "nba-401910103",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Achilles",
-     "player": "Karlo Matkovic",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Foot",
-     "player": "Bennedict Mathurin",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    }
-   ],
-   "home": [
-    {
-     "detail": "Achilles",
-     "player": "Ben Simmons",
-     "pos": "G",
-     "stale": true,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NBA",
-  "link": "https://www.espn.com/nba/game/_/gameId/401910103",
-  "market": "Moneyline",
-  "news": [
-   "McDaniels, Timberwolves take on the Jazz",
-   "Philadelphia takes on Orlando on 3-game losing streak",
-   "Phoenix takes on Atlanta, looks to halt 3-game slide"
-  ],
-  "odds": {
-   "mlAway": "-179",
-   "mlAwayOpen": "-176",
-   "mlHome": "+150",
-   "mlHomeOpen": "+147",
-   "provider": "Draft Kings",
-   "spread": "NO -4.5",
-   "spreadOpen": "NO -4.5",
-   "total": "231.5",
-   "totalOpen": "229.5"
-  },
-  "pick": "NO ML (-179)",
-  "reason": "NO are about 62% no-vig at -179; ESPN's model has 59%. For: last-5 scoring margin: SAC -10.2, NO -1.4.",
-  "risks": [],
-  "side": "away",
-  "slug": "nba",
-  "sport": "nba",
-  "stars": 2,
-  "start": "2026-12-14T02:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-13T13:50:23Z",
-  "venue": "Golden 1 Center, Sacramento"
- },
  "nba-401910104": {
   "away": {
    "abbr": "TOR",
@@ -1610,80 +1204,224 @@
   "venue": "crypto.com Arena, Los Angeles"
  },
  "nba-401910115": {
+  "_lastPick": "SA ML (-194)",
   "away": {
    "abbr": "SA",
+   "form": "WLWWW",
+   "injuries": [
+    "Luke Kornet (C) – Out, Personal",
+    "Jayden Quaintance (F) – Out, Knee",
+    "De'Aaron Fox (G) – Out, Hamstring",
+    "Keldon Johnson (F) – Out, Hamstring"
+   ],
    "name": "San Antonio Spurs",
    "record": "21-5",
    "short": "Spurs",
    "teamId": "24"
   },
+  "confidence": 64,
   "espnId": "401910115",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 66.7,
+   "home": 33.3
+  },
   "home": {
    "abbr": "CLE",
+   "form": "LLLWL",
+   "injuries": [
+    "Nae'Qwan Tomlin (F) – Out, Back"
+   ],
    "name": "Cleveland Cavaliers",
    "record": "10-15",
    "short": "Cavaliers",
    "teamId": "5"
   },
   "id": "nba-401910115",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Personal",
+     "player": "Luke Kornet",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Jayden Quaintance",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "De'Aaron Fox",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Keldon Johnson",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Back",
+     "player": "Nae'Qwan Tomlin",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910115",
+  "market": "Moneyline",
+  "news": [
+   "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
+   "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "-194",
+   "mlAwayOpen": "-194",
+   "mlHome": "+162",
+   "mlHomeOpen": "+162",
+   "provider": "DraftKings",
+   "spread": "SA -4.5",
+   "spreadOpen": "SA -4.5",
+   "total": "224.5",
+   "totalOpen": "227.5"
   },
-  "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "pick": "SA ML (-194)",
+  "reason": "SA are about 63% no-vig at -194; ESPN's model has 67%. For: form WLWWW vs LLLWL; last-5 scoring margin: CLE -15.6, SA +6.2.",
   "risks": [],
+  "side": "away",
   "slug": "nba",
   "sport": "nba",
-  "stars": 1,
+  "stars": 2,
   "start": "2026-12-16T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401910116": {
   "away": {
    "abbr": "DEN",
+   "form": "WLWLL",
+   "injuries": [
+    "Spencer Jones (F) – Out, Thumb"
+   ],
    "name": "Denver Nuggets",
    "record": "13-10",
    "short": "Nuggets",
    "teamId": "7"
   },
+  "confidence": 45,
   "espnId": "401910116",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 41.5,
+   "home": 58.5
+  },
   "home": {
    "abbr": "POR",
+   "form": "LLLWL",
+   "injuries": [
+    "Yang Hansen (C) – Out, Ankle",
+    "Jrue Holiday (G) – Out, Shoulder",
+    "Damian Lillard (G) – Out, Calf"
+   ],
    "name": "Portland Trail Blazers",
    "record": "15-10",
    "short": "Trail Blazers",
    "teamId": "22"
   },
   "id": "nba-401910116",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Thumb",
+     "player": "Spencer Jones",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Ankle",
+     "player": "Yang Hansen",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Shoulder",
+     "player": "Jrue Holiday",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Calf",
+     "player": "Damian Lillard",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Vit Krejci",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910116",
+  "news": [
+   "Run it back: U.S. vs. World format returning for 2027 NBA All-Star Game",
+   "Brunson wins AP Male Athlete of Year after leading Knicks to 1st title since '73",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "-124",
+   "mlAwayOpen": "-125",
+   "mlHome": "+105",
+   "mlHomeOpen": "+106",
+   "provider": "DraftKings",
+   "spread": "DEN -1.5",
+   "spreadOpen": "DEN -1.5",
+   "total": "233.5",
+   "totalOpen": "230.5"
   },
   "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
-  "risks": [],
+  "reason": "DEN about 53% no-vig at -124; no edge worth a pick.",
+  "risks": [
+   "ESPN model only 42% vs market 53%"
+  ],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-16T04:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Moda Center, Portland"
  },
  "nba-401910117": {
   "away": {
    "abbr": "WSH",
    "name": "Washington Wizards",
-   "record": "9-16",
+   "record": "9-17",
    "short": "Wizards",
    "teamId": "27"
   },
@@ -1693,7 +1431,7 @@
   "home": {
    "abbr": "BOS",
    "name": "Boston Celtics",
-   "record": "17-8",
+   "record": "18-8",
    "short": "Celtics",
    "teamId": "2"
   },
@@ -1711,7 +1449,7 @@
   "stars": 1,
   "start": "2026-12-17T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "TD Garden, Boston"
  },
  "nba-401910118": {
@@ -1728,7 +1466,7 @@
   "home": {
    "abbr": "CHA",
    "name": "Charlotte Hornets",
-   "record": "6-17",
+   "record": "7-17",
    "short": "Hornets",
    "teamId": "30"
   },
@@ -1746,14 +1484,14 @@
   "stars": 1,
   "start": "2026-12-17T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Spectrum Center, Charlotte"
  },
  "nba-401910119": {
   "away": {
    "abbr": "PHX",
    "name": "Phoenix Suns",
-   "record": "10-14",
+   "record": "11-14",
    "short": "Suns",
    "teamId": "21"
   },
@@ -1763,7 +1501,7 @@
   "home": {
    "abbr": "DET",
    "name": "Detroit Pistons",
-   "record": "15-9",
+   "record": "15-10",
    "short": "Pistons",
    "teamId": "8"
   },
@@ -1781,14 +1519,14 @@
   "stars": 1,
   "start": "2026-12-17T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401910120": {
   "away": {
    "abbr": "GS",
    "name": "Golden State Warriors",
-   "record": "14-10",
+   "record": "14-11",
    "short": "Warriors",
    "teamId": "9"
   },
@@ -1816,7 +1554,7 @@
   "stars": 1,
   "start": "2026-12-17T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Gainbridge Fieldhouse, Indianapolis"
  },
  "nba-401910121": {
@@ -1833,7 +1571,7 @@
   "home": {
    "abbr": "ORL",
    "name": "Orlando Magic",
-   "record": "12-11",
+   "record": "13-11",
    "short": "Magic",
    "teamId": "19"
   },
@@ -1851,14 +1589,14 @@
   "stars": 1,
   "start": "2026-12-17T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Kia Center, Orlando"
  },
  "nba-401910122": {
   "away": {
    "abbr": "DAL",
    "name": "Dallas Mavericks",
-   "record": "13-10",
+   "record": "14-10",
    "short": "Mavericks",
    "teamId": "6"
   },
@@ -1868,7 +1606,7 @@
   "home": {
    "abbr": "BKN",
    "name": "Brooklyn Nets",
-   "record": "8-16",
+   "record": "9-16",
    "short": "Nets",
    "teamId": "17"
   },
@@ -1886,7 +1624,7 @@
   "stars": 1,
   "start": "2026-12-17T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Barclays Center, Brooklyn"
  },
  "nba-401910123": {
@@ -1903,7 +1641,7 @@
   "home": {
    "abbr": "TOR",
    "name": "Toronto Raptors",
-   "record": "10-14",
+   "record": "10-15",
    "short": "Raptors",
    "teamId": "28"
   },
@@ -1921,14 +1659,14 @@
   "stars": 1,
   "start": "2026-12-17T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Scotiabank Arena, Toronto"
  },
  "nba-401910124": {
   "away": {
    "abbr": "UTAH",
    "name": "Utah Jazz",
-   "record": "7-19",
+   "record": "7-20",
    "short": "Jazz",
    "teamId": "26"
   },
@@ -1938,7 +1676,7 @@
   "home": {
    "abbr": "CHI",
    "name": "Chicago Bulls",
-   "record": "10-14",
+   "record": "10-15",
    "short": "Bulls",
    "teamId": "4"
   },
@@ -1956,14 +1694,14 @@
   "stars": 1,
   "start": "2026-12-17T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "United Center, Chicago"
  },
  "nba-401910125": {
   "away": {
    "abbr": "MIA",
    "name": "Miami Heat",
-   "record": "16-8",
+   "record": "17-8",
    "short": "Heat",
    "teamId": "14"
   },
@@ -1973,7 +1711,7 @@
   "home": {
    "abbr": "MEM",
    "name": "Memphis Grizzlies",
-   "record": "17-9",
+   "record": "18-9",
    "short": "Grizzlies",
    "teamId": "29"
   },
@@ -1991,14 +1729,14 @@
   "stars": 1,
   "start": "2026-12-17T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "FedExForum, Memphis"
  },
  "nba-401910126": {
   "away": {
    "abbr": "NY",
    "name": "New York Knicks",
-   "record": "13-12",
+   "record": "14-12",
    "short": "Knicks",
    "teamId": "18"
   },
@@ -2008,7 +1746,7 @@
   "home": {
    "abbr": "NO",
    "name": "New Orleans Pelicans",
-   "record": "8-18",
+   "record": "8-19",
    "short": "Pelicans",
    "teamId": "3"
   },
@@ -2026,7 +1764,7 @@
   "stars": 1,
   "start": "2026-12-17T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "nba-401910127": {
@@ -2061,14 +1799,14 @@
   "stars": 1,
   "start": "2026-12-17T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Paycom Center, Oklahoma City"
  },
  "nba-401910128": {
   "away": {
    "abbr": "MIL",
    "name": "Milwaukee Bucks",
-   "record": "5-21",
+   "record": "5-22",
    "short": "Bucks",
    "teamId": "15"
   },
@@ -2078,7 +1816,7 @@
   "home": {
    "abbr": "HOU",
    "name": "Houston Rockets",
-   "record": "19-6",
+   "record": "19-7",
    "short": "Rockets",
    "teamId": "10"
   },
@@ -2096,14 +1834,14 @@
   "stars": 1,
   "start": "2026-12-17T01:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Toyota Center (Houston), Houston"
  },
  "nba-401910129": {
   "away": {
    "abbr": "LAL",
    "name": "Los Angeles Lakers",
-   "record": "18-6",
+   "record": "19-6",
    "short": "Lakers",
    "teamId": "13"
   },
@@ -2113,7 +1851,7 @@
   "home": {
    "abbr": "MIN",
    "name": "Minnesota Timberwolves",
-   "record": "19-7",
+   "record": "20-7",
    "short": "Timberwolves",
    "teamId": "16"
   },
@@ -2131,11 +1869,116 @@
   "stars": 1,
   "start": "2026-12-17T02:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Target Center, Minneapolis"
  },
+ "nba-401910130": {
+  "away": {
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "record": "15-10",
+   "short": "Trail Blazers",
+   "teamId": "22"
+  },
+  "espnId": "401910130",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "home": {
+   "abbr": "IND",
+   "name": "Indiana Pacers",
+   "record": "10-15",
+   "short": "Pacers",
+   "teamId": "11"
+  },
+  "id": "nba-401910130",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401910130",
+  "odds": {
+   "provider": "DraftKings"
+  },
+  "pick": "Pass",
+  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "risks": [],
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 1,
+  "start": "2026-12-18T00:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-15T15:47:00Z",
+  "venue": "Gainbridge Fieldhouse, Indianapolis"
+ },
+ "nba-401910131": {
+  "away": {
+   "abbr": "DAL",
+   "name": "Dallas Mavericks",
+   "record": "14-10",
+   "short": "Mavericks",
+   "teamId": "6"
+  },
+  "espnId": "401910131",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "home": {
+   "abbr": "PHI",
+   "name": "Philadelphia 76ers",
+   "record": "18-9",
+   "short": "76ers",
+   "teamId": "20"
+  },
+  "id": "nba-401910131",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401910131",
+  "odds": {
+   "provider": "DraftKings"
+  },
+  "pick": "Pass",
+  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "risks": [],
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 1,
+  "start": "2026-12-18T00:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-15T15:47:00Z",
+  "venue": "Xfinity Mobile Arena, Philadelphia"
+ },
+ "nba-401910132": {
+  "away": {
+   "abbr": "ATL",
+   "name": "Atlanta Hawks",
+   "record": "15-10",
+   "short": "Hawks",
+   "teamId": "1"
+  },
+  "espnId": "401910132",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "home": {
+   "abbr": "DEN",
+   "name": "Denver Nuggets",
+   "record": "13-10",
+   "short": "Nuggets",
+   "teamId": "7"
+  },
+  "id": "nba-401910132",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401910132",
+  "odds": {
+   "provider": "DraftKings"
+  },
+  "pick": "Pass",
+  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "risks": [],
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 1,
+  "start": "2026-12-18T02:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-15T15:47:00Z",
+  "venue": "Ball Arena, Denver"
+ },
  "ncaaf-401874403": {
-  "_lastPick": "TLSA ML (-230)",
+  "_lastPick": "TLSA ML (-192)",
   "away": {
    "abbr": "KENN",
    "form": "WWWWW",
@@ -2144,7 +1987,7 @@
    "short": "Kennesaw St",
    "teamId": "338"
   },
-  "confidence": 65,
+  "confidence": 60,
   "espnId": "401874403",
   "espnLeague": "college-football",
   "espnSport": "football",
@@ -2165,24 +2008,25 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874403",
   "market": "Moneyline",
   "news": [
-   "Texas Tech QB Hammond to enter transfer portal, agent says",
-   "Longhorns' Steve Sarkisian emphasizes importance of player development",
-   "Ryan Coleman-Williams' best TDs at Alabama"
+   "Paul Finebaum: Curt Cignetti 'has become America's favorite gasbag'",
+   "Children's hospitals make bet over Iowa-Tennessee College Football Playoff game",
+   "'Inside the College Football Playoff': Schedule, where to watch"
   ],
   "odds": {
-   "mlAway": "+190",
+   "mlAway": "+160",
    "mlAwayOpen": "+205",
-   "mlHome": "-230",
+   "mlHome": "-192",
    "mlHomeOpen": "-250",
    "provider": "DraftKings",
-   "spread": "TLSA -5.5",
+   "spread": "TLSA -4",
    "spreadOpen": "TLSA -6.5",
-   "total": "53.5",
+   "total": "52.5",
    "totalOpen": "53.5"
   },
-  "pick": "TLSA ML (-230)",
-  "reason": "TLSA are about 67% no-vig at -230; ESPN's model has 71%.",
+  "pick": "TLSA ML (-192)",
+  "reason": "TLSA are about 63% no-vig at -192; ESPN's model has 71%. For: ESPN model 71% vs market 63%.",
   "risks": [
+   "line drifted away (-250 → -192)",
    "opponent in better form (WWWWW)"
   ],
   "side": "home",
@@ -2191,7 +2035,7 @@
   "stars": 2,
   "start": "2026-12-15T22:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Cramton Bowl, Montgomery"
  },
  "ncaaf-401874404": {
@@ -2225,9 +2069,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874404",
   "market": "Moneyline",
   "news": [
-   "Texas Tech QB Hammond to enter transfer portal, agent says",
-   "Longhorns' Steve Sarkisian emphasizes importance of player development",
-   "Ryan Coleman-Williams' best TDs at Alabama"
+   "Paul Finebaum: Curt Cignetti 'has become America's favorite gasbag'",
+   "Children's hospitals make bet over Iowa-Tennessee College Football Playoff game",
+   "'Inside the College Football Playoff': Schedule, where to watch"
   ],
   "odds": {
    "mlAway": "+340",
@@ -2237,7 +2081,7 @@
    "provider": "DraftKings",
    "spread": "UNT -12.5",
    "spreadOpen": "UNT -11.5",
-   "total": "56.5",
+   "total": "57.5",
    "totalOpen": "58.5"
   },
   "pick": "UNT ML (-440)",
@@ -2252,7 +2096,7 @@
   "stars": 2,
   "start": "2026-12-16T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Ford Center At The Star, Frisco"
  },
  "ncaaf-401932016": {
@@ -2286,9 +2130,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401932016",
   "market": "Moneyline",
   "news": [
-   "Texas Tech QB Hammond to enter transfer portal, agent says",
-   "Longhorns' Steve Sarkisian emphasizes importance of player development",
-   "Ryan Coleman-Williams' best TDs at Alabama"
+   "Paul Finebaum: Curt Cignetti 'has become America's favorite gasbag'",
+   "Children's hospitals make bet over Iowa-Tennessee College Football Playoff game",
+   "'Inside the College Football Playoff': Schedule, where to watch"
   ],
   "odds": {
    "mlAway": "+160",
@@ -2312,108 +2156,8 @@
   "stars": 2,
   "start": "2026-12-17T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-14T21:44:31Z",
+  "updatedAt": "2026-12-15T15:47:00Z",
   "venue": "Hiram Bithorn Stadium, San Juan"
- },
- "nfl-401873122": {
-  "away": {
-   "abbr": "BUF",
-   "form": "LWWWW",
-   "injuries": [
-    "Greg Rousseau (LB) – Out, Knee",
-    "Joshua Palmer (WR) – Injured Reserve, Hamstring"
-   ],
-   "name": "Buffalo Bills",
-   "record": "11-2",
-   "short": "Bills",
-   "teamId": "2"
-  },
-  "confidence": 57,
-  "espnId": "401873122",
-  "espnLeague": "nfl",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 59.8,
-   "home": 39.8
-  },
-  "home": {
-   "abbr": "GB",
-   "form": "WLLWW",
-   "injuries": [],
-   "name": "Green Bay Packers",
-   "record": "7-6",
-   "short": "Packers",
-   "teamId": "9"
-  },
-  "id": "nfl-401873122",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Knee",
-     "player": "Greg Rousseau",
-     "pos": "LB",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Hamstring",
-     "player": "Joshua Palmer",
-     "pos": "WR",
-     "stale": false,
-     "status": "Injured Reserve"
-    },
-    {
-     "detail": "Back",
-     "player": "Ar'maj Reed-Adams",
-     "pos": "G",
-     "stale": true,
-     "status": "Injured Reserve"
-    },
-    {
-     "detail": "Neck",
-     "player": "Dorian Strong",
-     "pos": "CB",
-     "stale": true,
-     "status": "Out"
-    },
-    {
-     "detail": "Neck",
-     "player": "Zane Durant",
-     "pos": "DT",
-     "stale": true,
-     "status": "Injured Reserve"
-    }
-   ],
-   "home": []
-  },
-  "league": "NFL",
-  "link": "https://www.espn.com/nfl/game/_/gameId/401873122",
-  "news": [
-   "Fantasy playbook: Week 14's lineup locks and projected scores for each game",
-   "Sources: Mike Tomlin's contract a deterrent as he, Belichick could draw interest",
-   "Sources: Rams QB Matthew Stafford dealing with UCL sprain"
-  ],
-  "odds": {
-   "mlAway": "-150",
-   "mlAwayOpen": "+100",
-   "mlHome": "+127",
-   "mlHomeOpen": "-120",
-   "provider": "Draft Kings",
-   "spread": "BUF -2.5",
-   "spreadOpen": "GB -1.5",
-   "total": "51.5",
-   "totalOpen": "49.5"
-  },
-  "pick": "Pass",
-  "reason": "BUF about 58% no-vig at -150; no edge worth a pick.",
-  "risks": [],
-  "slug": "nfl",
-  "sport": "nfl",
-  "stars": 1,
-  "start": "2026-12-14T01:20Z",
-  "state": "post",
-  "updatedAt": "2026-12-13T13:50:23Z",
-  "venue": "Lambeau Field, Green Bay"
  },
  "nfl-401873123": {
   "_lastPick": "JAX ML (-268)",
@@ -2546,6 +2290,96 @@
   "state": "pre",
   "updatedAt": "2026-12-14T21:44:31Z",
   "venue": "EverBank Stadium, Jacksonville"
+ },
+ "nfl-401873124": {
+  "_lastPick": "SF ML (-650)",
+  "away": {
+   "abbr": "SF",
+   "form": "WWWWW",
+   "injuries": [],
+   "name": "San Francisco 49ers",
+   "record": "12-1",
+   "short": "49ers",
+   "teamId": "25"
+  },
+  "confidence": 83,
+  "espnId": "401873124",
+  "espnLeague": "nfl",
+  "espnSport": "football",
+  "espnWinProb": {
+   "away": 86.0,
+   "home": 13.9
+  },
+  "home": {
+   "abbr": "LAC",
+   "form": "WLLLW",
+   "injuries": [
+    "Kimani Vidal (RB) – Doubtful, Knee - MCL",
+    "Denzel Perryman (LB) – Injured Reserve, Undisclosed",
+    "Derwin James Jr. (S) – Injured Reserve, Hamstring"
+   ],
+   "name": "Los Angeles Chargers",
+   "record": "2-11",
+   "short": "Chargers",
+   "teamId": "24"
+  },
+  "id": "nfl-401873124",
+  "injuriesRaw": {
+   "away": [],
+   "home": [
+    {
+     "detail": "Knee - MCL",
+     "player": "Kimani Vidal",
+     "pos": "RB",
+     "stale": false,
+     "status": "Doubtful"
+    },
+    {
+     "detail": "Undisclosed",
+     "player": "Denzel Perryman",
+     "pos": "LB",
+     "stale": false,
+     "status": "Injured Reserve"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Derwin James Jr.",
+     "pos": "S",
+     "stale": false,
+     "status": "Injured Reserve"
+    }
+   ]
+  },
+  "league": "NFL",
+  "link": "https://www.espn.com/nfl/game/_/gameId/401873124",
+  "market": "Moneyline",
+  "news": [
+   "Fantasy football rankings for Week 15: IDP",
+   "Fantasy football rankings for Week 15: Kicker",
+   "Fantasy football rankings for Week 15: D/ST"
+  ],
+  "odds": {
+   "mlAway": "-650",
+   "mlAwayOpen": "+120",
+   "mlHome": "+477",
+   "mlHomeOpen": "-142",
+   "provider": "DraftKings",
+   "spread": "SF -10.5",
+   "spreadOpen": "LAC -2.5",
+   "total": "50.5",
+   "totalOpen": "47.5"
+  },
+  "pick": "SF ML (-650)",
+  "reason": "SF are about 83% no-vig at -650; ESPN's model has 86%. For: line moved toward SF (+120 → -650); form WWWWW vs WLLLW; last-5 scoring margin: LAC -2.0, SF +11.8.",
+  "risks": [],
+  "side": "away",
+  "slug": "nfl",
+  "sport": "nfl",
+  "stars": 3,
+  "start": "2026-12-18T01:15Z",
+  "state": "pre",
+  "updatedAt": "2026-12-15T15:47:00Z",
+  "venue": "SoFi Stadium, Inglewood"
  },
  "soccer-401874783": {
   "_lastPick": "Juventus ML (-270)",
@@ -2759,56 +2593,5 @@
   "state": "in",
   "updatedAt": "2026-12-14T04:48:17Z",
   "venue": "RCDE Stadium, Barcelona"
- },
- "soccer-401938872": {
-  "away": {
-   "abbr": "CAZ",
-   "form": "WWLDW",
-   "name": "Cruz Azul",
-   "short": "Cruz Azul",
-   "teamId": "218"
-  },
-  "confidence": 37,
-  "espnId": "401938872",
-  "espnLeague": "mex.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "GDL",
-   "form": "LDDWL",
-   "name": "Guadalajara",
-   "short": "Guadalajara",
-   "teamId": "219"
-  },
-  "id": "soccer-401938872",
-  "league": "Liga MX",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401938872",
-  "news": [
-   "Palmeiras beat Toluca in 'Derby of the Americas,' move step closer to PSG final"
-  ],
-  "odds": {
-   "mlAway": "+240",
-   "mlAwayOpen": "+240",
-   "mlDraw": "+245",
-   "mlHome": "+110",
-   "mlHomeOpen": "+115",
-   "provider": "DraftKings",
-   "spread": "GDL +110",
-   "spreadOpen": "GDL -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Pass",
-  "reason": "Guadalajara about 42% no-vig at +125; no edge worth a pick.",
-  "risks": [
-   "opponent in better form (WWLDW)",
-   "history stats favor the opponent"
-  ],
-  "slug": "mex.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-12-14T02:07Z",
-  "state": "in",
-  "updatedAt": "2026-12-13T13:50:23Z",
-  "venue": "Estadio Akron, Guadalajara"
  }
 }
