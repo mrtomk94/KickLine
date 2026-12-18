@@ -409,7 +409,7 @@
   "venue": "Ball Arena, Denver"
  },
  "nba-401910133": {
-  "_lastPick": "OKC ML (-172)",
+  "_lastPick": "OKC ML (-166)",
   "away": {
    "abbr": "OKC",
    "form": "WWWLL",
@@ -421,7 +421,7 @@
    "short": "Thunder",
    "teamId": "25"
   },
-  "confidence": 62,
+  "confidence": 61,
   "espnId": "401910133",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -501,23 +501,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910133",
   "market": "Moneyline",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
-   "mlAway": "-172",
+   "mlAway": "-166",
    "mlAwayOpen": "-151",
-   "mlHome": "+145",
+   "mlHome": "+139",
    "mlHomeOpen": "+127",
-   "provider": "DraftKings",
-   "spread": "OKC -4.5",
+   "provider": "Draft Kings",
+   "spread": "OKC -3.5",
    "spreadOpen": "OKC -3.5",
-   "total": "211.5",
+   "total": "212.5",
    "totalOpen": "213.5"
   },
-  "pick": "OKC ML (-172)",
-  "reason": "OKC are about 61% no-vig at -172; ESPN's model has 71%. For: ESPN model 71% vs market 61%.",
+  "pick": "OKC ML (-166)",
+  "reason": "OKC are about 60% no-vig at -166; ESPN's model has 71%. For: ESPN model 71% vs market 60%.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -525,11 +525,11 @@
   "stars": 2,
   "start": "2026-12-19T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Spectrum Center, Charlotte"
  },
  "nba-401910134": {
-  "_lastPick": "MIA ML (-467)",
+  "_lastPick": "MIA ML (-420)",
   "away": {
    "abbr": "LAC",
    "form": "LLLLL",
@@ -542,7 +542,7 @@
    "short": "Clippers",
    "teamId": "12"
   },
-  "confidence": 78,
+  "confidence": 77,
   "espnId": "401910134",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -553,7 +553,9 @@
   "home": {
    "abbr": "MIA",
    "form": "LWWWL",
-   "injuries": [],
+   "injuries": [
+    "Andrew Wiggins (F) – Out, Personal"
+   ],
    "name": "Miami Heat",
    "record": "17-9",
    "short": "Heat",
@@ -591,29 +593,37 @@
      "status": "Out"
     }
    ],
-   "home": []
+   "home": [
+    {
+     "detail": "Personal",
+     "player": "Andrew Wiggins",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ]
   },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910134",
   "market": "Moneyline",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
-   "mlAway": "+360",
+   "mlAway": "+329",
    "mlAwayOpen": "+392",
-   "mlHome": "-467",
+   "mlHome": "-420",
    "mlHomeOpen": "-516",
-   "provider": "DraftKings",
-   "spread": "MIA -11.5",
+   "provider": "Draft Kings",
+   "spread": "MIA -10.5",
    "spreadOpen": "MIA -11.5",
-   "total": "230.5",
+   "total": "229.5",
    "totalOpen": "228.5"
   },
-  "pick": "MIA ML (-467)",
-  "reason": "MIA are about 79% no-vig at -467; ESPN's model has 79%. For: form LWWWL vs LLLLL; last-5 scoring margin: MIA +5.2, LAC -9.0. Capped at 2★: NBA capped by lessons.",
+  "pick": "MIA ML (-420)",
+  "reason": "MIA are about 78% no-vig at -420; ESPN's model has 79%. For: form LWWWL vs LLLLL; last-5 scoring margin: MIA +5.2, LAC -9.0. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -621,24 +631,25 @@
   "stars": 2,
   "start": "2026-12-19T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Kaseya Center, Miami"
  },
  "nba-401910135": {
-  "_lastPick": "NY ML (-263)",
+  "_lastPick": "NY ML (-257)",
   "away": {
    "abbr": "NY",
    "form": "WWLWL",
    "injuries": [
-    "Jordan Clarkson (G) – Out, Foot",
-    "Miles McBride (G) – Out, Groin"
+    "Mohamed Diawara (F) – Out, Calf",
+    "Miles McBride (G) – Out, Groin",
+    "Jordan Clarkson (G) – Out, Foot"
    ],
    "name": "New York Knicks",
    "record": "15-12",
    "short": "Knicks",
    "teamId": "18"
   },
-  "confidence": 69,
+  "confidence": 68,
   "espnId": "401910135",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -661,15 +672,22 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Foot",
-     "player": "Jordan Clarkson",
-     "pos": "G",
+     "detail": "Calf",
+     "player": "Mohamed Diawara",
+     "pos": "F",
      "stale": false,
      "status": "Out"
     },
     {
      "detail": "Groin",
      "player": "Miles McBride",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Foot",
+     "player": "Jordan Clarkson",
      "pos": "G",
      "stale": false,
      "status": "Out"
@@ -703,23 +721,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910135",
   "market": "Moneyline",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
-   "mlAway": "-263",
+   "mlAway": "-257",
    "mlAwayOpen": "-268",
-   "mlHome": "+216",
+   "mlHome": "+211",
    "mlHomeOpen": "+219",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "NY -7.5",
    "spreadOpen": "NY -7.5",
    "total": "219.5",
    "totalOpen": "219.5"
   },
-  "pick": "NY ML (-263)",
-  "reason": "NY are about 70% no-vig at -263; ESPN's model has 72%. For: last-5 scoring margin: WSH -7.6, NY +1.8. Capped at 2★: NBA capped by lessons.",
+  "pick": "NY ML (-257)",
+  "reason": "NY are about 69% no-vig at -257; ESPN's model has 72%. For: last-5 scoring margin: WSH -7.6, NY +1.8. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -727,7 +745,7 @@
   "stars": 2,
   "start": "2026-12-19T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Capital One Arena, Washington"
  },
  "nba-401910136": {
@@ -795,16 +813,16 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910136",
   "market": "Moneyline",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
    "mlAway": "+449",
    "mlAwayOpen": "+544",
    "mlHome": "-610",
    "mlHomeOpen": "-780",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "BOS -12.5",
    "spreadOpen": "BOS -13.5",
    "total": "222.5",
@@ -819,7 +837,7 @@
   "stars": 2,
   "start": "2026-12-19T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "TD Garden, Boston"
  },
  "nba-401910137": {
@@ -830,8 +848,7 @@
     "Noah Penda (F) – Out, Hamstring",
     "Jonathan Isaac (F) – Out, Knee",
     "Paolo Banchero (F) – Out, Ankle",
-    "Franz Wagner (F) – Out, Ankle",
-    "Izaiyah Nelson (F) – Out, Ankle"
+    "Franz Wagner (F) – Out, Ankle"
    ],
    "name": "Orlando Magic",
    "record": "13-12",
@@ -849,9 +866,7 @@
   "home": {
    "abbr": "BKN",
    "form": "LWLWW",
-   "injuries": [
-    "Moritz Wagner (C) – Out, Knee"
-   ],
+   "injuries": [],
    "name": "Brooklyn Nets",
    "record": "9-17",
    "short": "Nets",
@@ -887,23 +902,9 @@
      "pos": "F",
      "stale": false,
      "status": "Out"
-    },
-    {
-     "detail": "Ankle",
-     "player": "Izaiyah Nelson",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
     }
    ],
    "home": [
-    {
-     "detail": "Knee",
-     "player": "Moritz Wagner",
-     "pos": "C",
-     "stale": false,
-     "status": "Out"
-    },
     {
      "detail": "Hamstring",
      "player": "Nolan Traore",
@@ -916,32 +917,30 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910137",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
-   "mlAway": "-178",
+   "mlAway": "-177",
    "mlAwayOpen": "-143",
-   "mlHome": "+149",
+   "mlHome": "+148",
    "mlHomeOpen": "+121",
-   "provider": "DraftKings",
-   "spread": "ORL -4.5",
+   "provider": "Draft Kings",
+   "spread": "ORL -3.5",
    "spreadOpen": "ORL -2.5",
    "total": "214.5",
    "totalOpen": "215.5"
   },
   "pick": "Pass",
-  "reason": "ORL about 61% no-vig at -178; no edge worth a pick.",
-  "risks": [
-   "ESPN model only 56% vs market 61%"
-  ],
+  "reason": "ORL about 61% no-vig at -177; no edge worth a pick.",
+  "risks": [],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-19T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Barclays Center, Brooklyn"
  },
  "nba-401910138": {
@@ -968,8 +967,8 @@
    "abbr": "DET",
    "form": "LLLWL",
    "injuries": [
-    "Paul Reed (F) – Out, Ankle",
     "Javonte Green (G) – Out, Groin",
+    "Paul Reed (F) – Out, Ankle",
     "Cade Cunningham (G) – Out, Knee"
    ],
    "name": "Detroit Pistons",
@@ -990,16 +989,16 @@
    ],
    "home": [
     {
-     "detail": "Ankle",
-     "player": "Paul Reed",
-     "pos": "F",
+     "detail": "Groin",
+     "player": "Javonte Green",
+     "pos": "G",
      "stale": false,
      "status": "Out"
     },
     {
-     "detail": "Groin",
-     "player": "Javonte Green",
-     "pos": "G",
+     "detail": "Ankle",
+     "player": "Paul Reed",
+     "pos": "F",
      "stale": false,
      "status": "Out"
     },
@@ -1022,16 +1021,16 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910138",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
    "mlAway": "-107",
    "mlAwayOpen": "-103",
    "mlHome": "-110",
    "mlHomeOpen": "-115",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "DET -1.5",
    "spreadOpen": "DET -1.5",
    "total": "222.5",
@@ -1045,7 +1044,7 @@
   "stars": 1,
   "start": "2026-12-19T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401910139": {
@@ -1053,6 +1052,7 @@
    "abbr": "GS",
    "form": "LLWWW",
    "injuries": [
+    "Draymond Green (F) – Out, Abdomen",
     "Moses Moody (G) – Out, Knee",
     "Jimmy Butler III (F) – Out, Knee"
    ],
@@ -1061,7 +1061,7 @@
    "short": "Warriors",
    "teamId": "9"
   },
-  "confidence": 48,
+  "confidence": 50,
   "espnId": "401910139",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1085,6 +1085,13 @@
   "id": "nba-401910139",
   "injuriesRaw": {
    "away": [
+    {
+     "detail": "Abdomen",
+     "player": "Draymond Green",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Knee",
      "player": "Moses Moody",
@@ -1127,34 +1134,36 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910139",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
-   "mlAway": "-105",
+   "mlAway": "-140",
    "mlAwayOpen": "-102",
-   "mlHome": "-112",
+   "mlHome": "+118",
    "mlHomeOpen": "-116",
-   "provider": "DraftKings",
-   "spread": "TOR -1.5",
+   "provider": "Draft Kings",
+   "spread": "GS -2.5",
    "spreadOpen": "TOR -1.5",
-   "total": "223.5",
+   "total": "224.5",
    "totalOpen": "222.5"
   },
   "pick": "Pass",
-  "reason": "TOR about 51% no-vig at -112; no edge worth a pick.",
-  "risks": [],
+  "reason": "GS about 56% no-vig at -140; no edge worth a pick.",
+  "risks": [
+   "ESPN model only 48% vs market 56%"
+  ],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-19T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Scotiabank Arena, Toronto"
  },
  "nba-401910140": {
-  "_lastPick": "HOU ML (-195)",
+  "_lastPick": "HOU ML (-213)",
   "away": {
    "abbr": "HOU",
    "form": "WLLWW",
@@ -1164,7 +1173,7 @@
    "short": "Rockets",
    "teamId": "10"
   },
-  "confidence": 58,
+  "confidence": 59,
   "espnId": "401910140",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1215,25 +1224,25 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910140",
   "market": "Moneyline",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
-   "mlAway": "-195",
+   "mlAway": "-213",
    "mlAwayOpen": "-158",
-   "mlHome": "+163",
+   "mlHome": "+177",
    "mlHomeOpen": "+133",
-   "provider": "DraftKings",
-   "spread": "HOU -4.5",
+   "provider": "Draft Kings",
+   "spread": "HOU -5.5",
    "spreadOpen": "HOU -3.5",
    "total": "221.5",
    "totalOpen": "222.5"
   },
-  "pick": "HOU ML (-195)",
-  "reason": "HOU are about 63% no-vig at -195; ESPN's model has 58%. For: line moved toward HOU (-158 → -195).",
+  "pick": "HOU ML (-213)",
+  "reason": "HOU are about 65% no-vig at -213; ESPN's model has 58%. For: line moved toward HOU (-158 → -213).",
   "risks": [
-   "ESPN model only 58% vs market 63%"
+   "ESPN model only 58% vs market 65%"
   ],
   "side": "away",
   "slug": "nba",
@@ -1241,11 +1250,11 @@
   "stars": 2,
   "start": "2026-12-19T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "FedExForum, Memphis"
  },
  "nba-401910141": {
-  "_lastPick": "PHX ML (-229)",
+  "_lastPick": "PHX ML (-238)",
   "away": {
    "abbr": "PHX",
    "form": "WWLLL",
@@ -1259,7 +1268,7 @@
    "short": "Suns",
    "teamId": "21"
   },
-  "confidence": 67,
+  "confidence": 68,
   "espnId": "401910141",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1340,23 +1349,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910141",
   "market": "Moneyline",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
-   "mlAway": "-229",
+   "mlAway": "-238",
    "mlAwayOpen": "-240",
-   "mlHome": "+190",
+   "mlHome": "+196",
    "mlHomeOpen": "+198",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "PHX -6.5",
    "spreadOpen": "PHX -6.5",
-   "total": "227.5",
+   "total": "226.5",
    "totalOpen": "227.5"
   },
-  "pick": "PHX ML (-229)",
-  "reason": "PHX are about 67% no-vig at -229; ESPN's model has 72%. For: ESPN model 72% vs market 67%; last-5 scoring margin: MIL -19.4, PHX -2.4. Capped at 2★: NBA capped by lessons.",
+  "pick": "PHX ML (-238)",
+  "reason": "PHX are about 68% no-vig at -238; ESPN's model has 72%. For: last-5 scoring margin: MIL -19.4, PHX -2.4. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -1364,11 +1373,11 @@
   "stars": 2,
   "start": "2026-12-19T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Fiserv Forum, Milwaukee"
  },
  "nba-401910142": {
-  "_lastPick": "MIN ML (-135)",
+  "_lastPick": "MIN ML (-159)",
   "away": {
    "abbr": "LAL",
    "form": "WWLWW",
@@ -1380,7 +1389,7 @@
    "short": "Lakers",
    "teamId": "13"
   },
-  "confidence": 58,
+  "confidence": 60,
   "espnId": "401910142",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1433,6 +1442,13 @@
      "pos": "G",
      "stale": false,
      "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Anthony Edwards",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
     }
    ]
   },
@@ -1440,23 +1456,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910142",
   "market": "Moneyline",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
-   "mlAway": "+114",
+   "mlAway": "+134",
    "mlAwayOpen": "-107",
-   "mlHome": "-135",
+   "mlHome": "-159",
    "mlHomeOpen": "-111",
-   "provider": "DraftKings",
-   "spread": "MIN -2.5",
+   "provider": "Draft Kings",
+   "spread": "MIN -3.5",
    "spreadOpen": "MIN -1.5",
-   "total": "225.5",
+   "total": "224.5",
    "totalOpen": "224.5"
   },
-  "pick": "MIN ML (-135)",
-  "reason": "MIN are about 55% no-vig at -135; ESPN's model has 69%. For: ESPN model 69% vs market 55%; line moved toward MIN (-111 → -135).",
+  "pick": "MIN ML (-159)",
+  "reason": "MIN are about 59% no-vig at -159; ESPN's model has 69%. For: ESPN model 69% vs market 59%; line moved toward MIN (-111 → -159).",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1464,11 +1480,11 @@
   "stars": 2,
   "start": "2026-12-19T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Target Center, Minneapolis"
  },
  "nba-401910143": {
-  "_lastPick": "NO ML (-333)",
+  "_lastPick": "NO ML (-308)",
   "away": {
    "abbr": "SAC",
    "form": "LLWLL",
@@ -1480,7 +1496,7 @@
    "short": "Kings",
    "teamId": "23"
   },
-  "confidence": 71,
+  "confidence": 70,
   "espnId": "401910143",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1539,23 +1555,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910143",
   "market": "Moneyline",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
-   "mlAway": "+268",
+   "mlAway": "+250",
    "mlAwayOpen": "+285",
-   "mlHome": "-333",
+   "mlHome": "-308",
    "mlHomeOpen": "-358",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "NO -8.5",
    "spreadOpen": "NO -8.5",
-   "total": "232.5",
+   "total": "230.5",
    "totalOpen": "232.5"
   },
-  "pick": "NO ML (-333)",
-  "reason": "NO are about 74% no-vig at -333; ESPN's model has 71%. For: last-5 scoring margin: NO -0.6, SAC -9.6.",
+  "pick": "NO ML (-308)",
+  "reason": "NO are about 73% no-vig at -308; ESPN's model has 71%. For: last-5 scoring margin: NO -0.6, SAC -9.6. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1563,11 +1579,11 @@
   "stars": 2,
   "start": "2026-12-19T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "nba-401910144": {
-  "_lastPick": "SA ML (-599)",
+  "_lastPick": "SA ML (-597)",
   "away": {
    "abbr": "CHI",
    "form": "WLWWL",
@@ -1639,23 +1655,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910144",
   "market": "Moneyline",
   "news": [
-   "NBA trade season preview: Key decisions and deals to watch for all 30 teams",
-   "NBA trade intel: Execs dissect Nuggets-Clippers deal, struggling Cavs' options",
-   "Why Luka Doncic's dominance is historic -- but dangerous"
+   "Fantasy adds, NBA bets to make for Friday: Lakers may be without Luka",
+   "Fantasy hoops points league rankings update: Wemby takes the top spot over Jokic",
+   "Fantasy basketball Category and Roto rankings: Donovan Mitchell climbs into top 5"
   ],
   "odds": {
-   "mlAway": "+444",
+   "mlAway": "+443",
    "mlAwayOpen": "+492",
-   "mlHome": "-599",
+   "mlHome": "-597",
    "mlHomeOpen": "-680",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "SA -13.5",
    "spreadOpen": "SA -13.5",
-   "total": "224.5",
+   "total": "223.5",
    "totalOpen": "225.5"
   },
-  "pick": "SA ML (-599)",
-  "reason": "SA are about 82% no-vig at -599; ESPN's model has 88%. For: ESPN model 88% vs market 82%. Capped at 2★: NBA capped by lessons.",
+  "pick": "SA ML (-597)",
+  "reason": "SA are about 82% no-vig at -597; ESPN's model has 88%. For: ESPN model 88% vs market 82%. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1663,7 +1679,7 @@
   "stars": 2,
   "start": "2026-12-19T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Frost Bank Center, San Antonio"
  },
  "nba-401910145": {
@@ -1698,7 +1714,7 @@
   "stars": 1,
   "start": "2026-12-19T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Spectrum Center, Charlotte"
  },
  "nba-401910146": {
@@ -1733,7 +1749,7 @@
   "stars": 1,
   "start": "2026-12-20T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401910147": {
@@ -1768,7 +1784,7 @@
   "stars": 1,
   "start": "2026-12-20T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "American Airlines Center, Dallas"
  },
  "nba-401910148": {
@@ -1803,7 +1819,7 @@
   "stars": 1,
   "start": "2026-12-20T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Ball Arena, Denver"
  },
  "nba-401910149": {
@@ -1838,7 +1854,7 @@
   "stars": 1,
   "start": "2026-12-20T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Barclays Center, Brooklyn"
  },
  "nba-401910150": {
@@ -1873,7 +1889,7 @@
   "stars": 1,
   "start": "2026-12-20T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Scotiabank Arena, Toronto"
  },
  "nba-401910151": {
@@ -1908,7 +1924,7 @@
   "stars": 1,
   "start": "2026-12-20T21:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "FedExForum, Memphis"
  },
  "nba-401910152": {
@@ -1943,7 +1959,7 @@
   "stars": 1,
   "start": "2026-12-20T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401910153": {
@@ -1978,7 +1994,7 @@
   "stars": 1,
   "start": "2026-12-20T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Kaseya Center, Miami"
  },
  "nba-401910154": {
@@ -2013,7 +2029,7 @@
   "stars": 1,
   "start": "2026-12-21T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401910155": {
@@ -2048,7 +2064,7 @@
   "stars": 1,
   "start": "2026-12-21T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "nba-401910156": {
@@ -2083,7 +2099,7 @@
   "stars": 1,
   "start": "2026-12-21T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "TD Garden, Boston"
  },
  "nba-401910157": {
@@ -2118,7 +2134,7 @@
   "stars": 1,
   "start": "2026-12-21T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Fiserv Forum, Milwaukee"
  },
  "nba-401910158": {
@@ -2153,7 +2169,7 @@
   "stars": 1,
   "start": "2026-12-21T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Intuit Dome, Inglewood"
  },
  "ncaaf-401874295": {
@@ -2185,16 +2201,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874295",
   "news": [
-   "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
-   "College football betting: One bet to make for every bowl game",
-   "Connelly: Breaking down all four CFP first-round games"
+   "Paige Shiver files suit against Sherrone Moore, Michigan in state court",
+   "Jake Dickert details what to expect from Michigan's offense",
+   "QB Mason Heintschel to return to Pitt in '27 after ACL tear"
   ],
   "odds": {
    "mlAway": "-118",
    "mlAwayOpen": "-142",
    "mlHome": "-102",
    "mlHomeOpen": "+120",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "IU -1.5",
    "spreadOpen": "IU -2.5",
    "total": "44.5",
@@ -2210,7 +2226,7 @@
   "stars": 1,
   "start": "2026-12-19T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "LaVell Edwards Stadium, Provo"
  },
  "ncaaf-401874296": {
@@ -2244,16 +2260,16 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874296",
   "market": "Moneyline",
   "news": [
-   "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
-   "College football betting: One bet to make for every bowl game",
-   "Connelly: Breaking down all four CFP first-round games"
+   "Paige Shiver files suit against Sherrone Moore, Michigan in state court",
+   "Jake Dickert details what to expect from Michigan's offense",
+   "QB Mason Heintschel to return to Pitt in '27 after ACL tear"
   ],
   "odds": {
    "mlAway": "+164",
    "mlAwayOpen": "+205",
    "mlHome": "-198",
    "mlHomeOpen": "-250",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "TENN -4",
    "spreadOpen": "TENN -6",
    "total": "36.5",
@@ -2270,7 +2286,7 @@
   "stars": 2,
   "start": "2026-12-19T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Neyland Stadium, Knoxville"
  },
  "ncaaf-401874297": {
@@ -2304,16 +2320,16 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874297",
   "market": "Moneyline",
   "news": [
-   "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
-   "College football betting: One bet to make for every bowl game",
-   "Connelly: Breaking down all four CFP first-round games"
+   "Paige Shiver files suit against Sherrone Moore, Michigan in state court",
+   "Jake Dickert details what to expect from Michigan's offense",
+   "QB Mason Heintschel to return to Pitt in '27 after ACL tear"
   ],
   "odds": {
    "mlAway": "+625",
    "mlAwayOpen": "+950",
    "mlHome": "-950",
    "mlHomeOpen": "-1650",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "TEX -17.5",
    "spreadOpen": "TEX -21",
    "total": "51.5",
@@ -2328,7 +2344,7 @@
   "stars": 2,
   "start": "2026-12-19T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "DKR-Texas Memorial Stadium, Austin"
  },
  "ncaaf-401874298": {
@@ -2362,16 +2378,16 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874298",
   "market": "Moneyline",
   "news": [
-   "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
-   "College football betting: One bet to make for every bowl game",
-   "Connelly: Breaking down all four CFP first-round games"
+   "Paige Shiver files suit against Sherrone Moore, Michigan in state court",
+   "Jake Dickert details what to expect from Michigan's offense",
+   "QB Mason Heintschel to return to Pitt in '27 after ACL tear"
   ],
   "odds": {
    "mlAway": "+225",
    "mlAwayOpen": "+200",
    "mlHome": "-278",
    "mlHomeOpen": "-245",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "MIA -7",
    "spreadOpen": "MIA -6.5",
    "total": "64.5",
@@ -2386,7 +2402,7 @@
   "stars": 2,
   "start": "2026-12-20T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Hard Rock Stadium, Miami Gardens"
  },
  "ncaaf-401874403": {
@@ -2565,12 +2581,12 @@
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-18T16:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-18T13:58:09Z",
   "venue": "Flagler Credit Union Stadium, Boca Raton"
  },
  "ncaaf-401874406": {
-  "_lastPick": "ALA ML (-650)",
+  "_lastPick": "ALA ML (-575)",
   "away": {
    "abbr": "CIN",
    "form": "LWLLL",
@@ -2600,23 +2616,23 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874406",
   "market": "Moneyline",
   "news": [
-   "Betting lines for the first round of the CFP: Hoosiers, Vols slim favorites",
-   "College football betting: One bet to make for every bowl game",
-   "Connelly: Breaking down all four CFP first-round games"
+   "Paige Shiver files suit against Sherrone Moore, Michigan in state court",
+   "Jake Dickert details what to expect from Michigan's offense",
+   "QB Mason Heintschel to return to Pitt in '27 after ACL tear"
   ],
   "odds": {
-   "mlAway": "+470",
+   "mlAway": "+425",
    "mlAwayOpen": "+310",
-   "mlHome": "-650",
+   "mlHome": "-575",
    "mlHomeOpen": "-395",
-   "provider": "DraftKings",
-   "spread": "ALA -15.5",
+   "provider": "Draft Kings",
+   "spread": "ALA -14",
    "spreadOpen": "ALA -11.5",
-   "total": "54.5",
+   "total": "55.5",
    "totalOpen": "54.5"
   },
-  "pick": "ALA ML (-650)",
-  "reason": "ALA are about 83% no-vig at -650; ESPN's model has 89%. For: ESPN model 89% vs market 83%; line moved toward ALA (-395 → -650); form LWWWW vs LWLLL; last-5 scoring margin: ALA +18.3, CIN -17.7. Capped at 3★: prices of -400 or shorter pay too little for 4-5★.",
+  "pick": "ALA ML (-575)",
+  "reason": "ALA are about 82% no-vig at -575; ESPN's model has 89%. For: ESPN model 89% vs market 82%; line moved toward ALA (-395 → -575); form LWWWW vs LWLLL; last-5 scoring margin: ALA +18.3, CIN -17.7. Capped at 3★: prices of -400 or shorter pay too little for 4-5★.",
   "risks": [],
   "side": "home",
   "slug": "college-football",
@@ -2624,8 +2640,68 @@
   "stars": 3,
   "start": "2026-12-18T19:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Raymond James Stadium, Tampa"
+ },
+ "ncaaf-401874407": {
+  "_lastPick": "APP ML (-258)",
+  "away": {
+   "abbr": "APP",
+   "form": "LWWLL",
+   "name": "App State Mountaineers",
+   "record": "7-5",
+   "short": "App State",
+   "teamId": "2026"
+  },
+  "confidence": 61,
+  "espnId": "401874407",
+  "espnLeague": "college-football",
+  "espnSport": "football",
+  "espnWinProb": {
+   "away": 57.1,
+   "home": 42.9
+  },
+  "home": {
+   "abbr": "MTSU",
+   "form": "WWLWL",
+   "name": "Middle Tennessee Blue Raiders",
+   "record": "7-5",
+   "short": "MTSU",
+   "teamId": "2393"
+  },
+  "id": "ncaaf-401874407",
+  "league": "College Football",
+  "link": "https://www.espn.com/college-football/game/_/gameId/401874407",
+  "market": "Moneyline",
+  "news": [
+   "Paige Shiver files suit against Sherrone Moore, Michigan in state court",
+   "Jake Dickert details what to expect from Michigan's offense",
+   "QB Mason Heintschel to return to Pitt in '27 after ACL tear"
+  ],
+  "odds": {
+   "mlAway": "-258",
+   "mlAwayOpen": "-185",
+   "mlHome": "+210",
+   "mlHomeOpen": "+160",
+   "provider": "Draft Kings",
+   "spread": "APP -7",
+   "spreadOpen": "APP -4",
+   "total": "51.5",
+   "totalOpen": "53.5"
+  },
+  "pick": "APP ML (-258)",
+  "reason": "APP are about 69% no-vig at -258; ESPN's model has 57%. For: line moved toward APP (-185 → -258).",
+  "risks": [
+   "ESPN model only 57% vs market 69%"
+  ],
+  "side": "away",
+  "slug": "college-football",
+  "sport": "ncaaf",
+  "stars": 2,
+  "start": "2026-12-21T16:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-18T18:42:18Z",
+  "venue": "Brooks Stadium (SC), Conway"
  },
  "ncaaf-401932016": {
   "_lastPick": "FRES ML (-162)",
@@ -2885,16 +2961,16 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873125",
   "market": "Moneyline",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
    "mlAway": "-720",
    "mlAwayOpen": "-105",
-   "mlHome": "+518",
+   "mlHome": "+513",
    "mlHomeOpen": "-115",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "SEA -11.5",
    "spreadOpen": "PHI -1.5",
    "total": "38.5",
@@ -2909,7 +2985,7 @@
   "stars": 3,
   "start": "2026-12-19T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Lincoln Financial Field, Philadelphia"
  },
  "nfl-401873126": {
@@ -3022,16 +3098,16 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873126",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
    "mlAway": "+135",
    "mlAwayOpen": "+154",
    "mlHome": "-160",
    "mlHomeOpen": "-185",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "BUF -3",
    "spreadOpen": "BUF -3.5",
    "total": "56.5",
@@ -3045,15 +3121,16 @@
   "stars": 1,
   "start": "2026-12-20T01:20Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Highmark Stadium, Orchard Park"
  },
  "nfl-401873127": {
-  "_lastPick": "WSH ML (-251)",
+  "_lastPick": "WSH ML (-254)",
   "away": {
    "abbr": "ATL",
    "form": "LLLLL",
    "injuries": [
+    "Billy Bowman Jr. (CB) – Out, Hamstring",
     "Brian Robinson Jr. (RB) – Injured Reserve, Hamstring"
    ],
    "name": "Atlanta Falcons",
@@ -3083,6 +3160,13 @@
    "away": [
     {
      "detail": "Hamstring",
+     "player": "Billy Bowman Jr.",
+     "pos": "CB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
      "player": "Brian Robinson Jr.",
      "pos": "RB",
      "stale": false,
@@ -3095,23 +3179,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873127",
   "market": "Moneyline",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
-   "mlAway": "+208",
+   "mlAway": "+209",
    "mlAwayOpen": "+154",
-   "mlHome": "-251",
+   "mlHome": "-254",
    "mlHomeOpen": "-185",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "WSH -5.5",
    "spreadOpen": "WSH -3.5",
    "total": "41.5",
    "totalOpen": "46.5"
   },
-  "pick": "WSH ML (-251)",
-  "reason": "WSH are about 69% no-vig at -251; ESPN's model has 77%. For: ESPN model 77% vs market 69%; line moved toward WSH (-185 → -251); form WLWWW vs LLLLL; last-5 scoring margin: WSH +2.2, ATL -14.5.",
+  "pick": "WSH ML (-254)",
+  "reason": "WSH are about 69% no-vig at -254; ESPN's model has 77%. For: ESPN model 77% vs market 69%; line moved toward WSH (-185 → -254); form WLWWW vs LLLLL; last-5 scoring margin: WSH +2.2, ATL -14.5.",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -3119,7 +3203,7 @@
   "stars": 5,
   "start": "2026-12-20T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Northwest Stadium, Landover"
  },
  "nfl-401873128": {
@@ -3175,34 +3259,34 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873128",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
-   "mlAway": "+116",
+   "mlAway": "+115",
    "mlAwayOpen": "-135",
-   "mlHome": "-137",
+   "mlHome": "-136",
    "mlHomeOpen": "+114",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "PIT -2.5",
    "spreadOpen": "BAL -2.5",
    "total": "39.5",
    "totalOpen": "45.5"
   },
   "pick": "Pass",
-  "reason": "PIT about 56% no-vig at -137; no edge worth a pick.",
+  "reason": "PIT about 55% no-vig at -136; no edge worth a pick.",
   "risks": [],
   "slug": "nfl",
   "sport": "nfl",
   "stars": 1,
   "start": "2026-12-20T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Acrisure Stadium, Pittsburgh"
  },
  "nfl-401873129": {
-  "_lastPick": "CIN ML (-189)",
+  "_lastPick": "CIN ML (-188)",
   "away": {
    "abbr": "CIN",
    "form": "WLWLW",
@@ -3227,8 +3311,9 @@
    "form": "WLWWW",
    "injuries": [
     "Darren Waller (TE) – Doubtful, Knee",
-    "Ikem Ekwonu (OT) – Out, Knee",
-    "Xavier Legette (WR) – Injured Reserve, Knee"
+    "Patrick Jones II (LB) – Out, Ankle",
+    "Feleipe Franks (TE) – Out, Wrist",
+    "Ikem Ekwonu (OT) – Out, Knee"
    ],
    "name": "Carolina Panthers",
    "record": "7-6",
@@ -3251,6 +3336,13 @@
      "pos": "DE",
      "stale": true,
      "status": "Injured Reserve"
+    },
+    {
+     "detail": "Knee - ACL",
+     "player": "Erick All Jr.",
+     "pos": "TE",
+     "stale": true,
+     "status": "Injured Reserve"
     }
    ],
    "home": [
@@ -3262,18 +3354,25 @@
      "status": "Doubtful"
     },
     {
-     "detail": "Knee",
-     "player": "Ikem Ekwonu",
-     "pos": "OT",
+     "detail": "Ankle",
+     "player": "Patrick Jones II",
+     "pos": "LB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Wrist",
+     "player": "Feleipe Franks",
+     "pos": "TE",
      "stale": false,
      "status": "Out"
     },
     {
      "detail": "Knee",
-     "player": "Xavier Legette",
-     "pos": "WR",
+     "player": "Ikem Ekwonu",
+     "pos": "OT",
      "stale": false,
-     "status": "Injured Reserve"
+     "status": "Out"
     }
    ]
   },
@@ -3281,23 +3380,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873129",
   "market": "Moneyline",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
-   "mlAway": "-189",
+   "mlAway": "-188",
    "mlAwayOpen": "-142",
    "mlHome": "+158",
    "mlHomeOpen": "+120",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "CIN -3.5",
    "spreadOpen": "CIN -2.5",
    "total": "55.5",
    "totalOpen": "47.5"
   },
-  "pick": "CIN ML (-189)",
-  "reason": "CIN are about 63% no-vig at -189; ESPN's model has 62%. For: line moved toward CIN (-142 → -189).",
+  "pick": "CIN ML (-188)",
+  "reason": "CIN are about 63% no-vig at -188; ESPN's model has 62%. For: line moved toward CIN (-142 → -188).",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -3305,14 +3404,17 @@
   "stars": 2,
   "start": "2026-12-20T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Bank of America Stadium, Charlotte"
  },
  "nfl-401873130": {
   "away": {
    "abbr": "CLE",
    "form": "WWLWL",
-   "injuries": [],
+   "injuries": [
+    "Mike Hall Jr. (DT) – Out, Concussion",
+    "Quinshon Judkins (RB) – Out, Concussion"
+   ],
    "name": "Cleveland Browns",
    "record": "8-5",
    "short": "Browns",
@@ -3339,7 +3441,22 @@
   },
   "id": "nfl-401873130",
   "injuriesRaw": {
-   "away": [],
+   "away": [
+    {
+     "detail": "Concussion",
+     "player": "Mike Hall Jr.",
+     "pos": "DT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Concussion",
+     "player": "Quinshon Judkins",
+     "pos": "RB",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
    "home": [
     {
      "detail": "Ankle",
@@ -3353,16 +3470,16 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873130",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
    "mlAway": "+128",
    "mlAwayOpen": "+185",
    "mlHome": "-151",
    "mlHomeOpen": "-225",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "NYG -3",
    "spreadOpen": "NYG -4.5",
    "total": "41.5",
@@ -3379,7 +3496,7 @@
   "stars": 1,
   "start": "2026-12-20T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "MetLife Stadium, East Rutherford"
  },
  "nfl-401873131": {
@@ -3387,6 +3504,9 @@
    "abbr": "IND",
    "form": "WLLWL",
    "injuries": [
+    "Drew Ogletree (TE) – Out, Knee",
+    "Arden Key (DE) – Out, Ankle",
+    "Will Mallory (TE) – Out, Hamstring",
     "Sauce Gardner (CB) – Injured Reserve, Neck",
     "Alec Pierce (WR) – Injured Reserve, Heel"
    ],
@@ -3419,6 +3539,27 @@
   "id": "nfl-401873131",
   "injuriesRaw": {
    "away": [
+    {
+     "detail": "Knee",
+     "player": "Drew Ogletree",
+     "pos": "TE",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Arden Key",
+     "pos": "DE",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Will Mallory",
+     "pos": "TE",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Neck",
      "player": "Sauce Gardner",
@@ -3461,16 +3602,16 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873131",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
    "mlAway": "-116",
    "mlAwayOpen": "-125",
    "mlHome": "-101",
    "mlHomeOpen": "+105",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "IND -1.5",
    "spreadOpen": "IND -1.5",
    "total": "48.5",
@@ -3484,68 +3625,85 @@
   "stars": 1,
   "start": "2026-12-20T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Nissan Stadium, Nashville"
  },
  "nfl-401873132": {
+  "_lastPick": "HOU ML (-200)",
   "away": {
    "abbr": "JAX",
    "form": "WLWLW",
+   "injuries": [
+    "Trevor Lawrence (QB) – Out, Concussion"
+   ],
    "name": "Jacksonville Jaguars",
    "record": "9-4",
    "short": "Jaguars",
    "teamId": "30"
   },
-  "confidence": 55,
+  "confidence": 64,
   "espnId": "401873132",
   "espnLeague": "nfl",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 45.6,
-   "home": 54.1
+   "away": 34.0,
+   "home": 65.7
   },
   "home": {
    "abbr": "HOU",
    "form": "LLWWL",
+   "injuries": [],
    "name": "Houston Texans",
    "record": "5-8",
    "short": "Texans",
    "teamId": "34"
   },
   "id": "nfl-401873132",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Concussion",
+     "player": "Trevor Lawrence",
+     "pos": "QB",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
+   "home": []
+  },
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873132",
+  "market": "Moneyline",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
-   "mlAway": "+146",
+   "mlAway": "+167",
    "mlAwayOpen": "+130",
-   "mlHome": "-174",
+   "mlHome": "-200",
    "mlHomeOpen": "-155",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "HOU -3.5",
    "spreadOpen": "HOU -3",
-   "total": "41.5",
+   "total": "40.5",
    "totalOpen": "43.5"
   },
-  "pick": "Pass",
-  "reason": "HOU about 61% no-vig at -174; no edge worth a pick.",
-  "risks": [
-   "ESPN model only 54% vs market 61%"
-  ],
+  "pick": "HOU ML (-200)",
+  "reason": "HOU are about 64% no-vig at -200; ESPN's model has 66%. For: line moved toward HOU (-155 → -200); JAX QB Trevor Lawrence out.",
+  "risks": [],
+  "side": "home",
   "slug": "nfl",
   "sport": "nfl",
-  "stars": 1,
+  "stars": 2,
   "start": "2026-12-20T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Reliant Stadium, Houston"
  },
  "nfl-401873133": {
-  "_lastPick": "GB ML (-880)",
+  "_lastPick": "GB ML (-870)",
   "away": {
    "abbr": "MIA",
    "form": "LLLLL",
@@ -3570,6 +3728,7 @@
    "abbr": "GB",
    "form": "LWLLW",
    "injuries": [
+    "Karl Brooks (DT) – Out, Knee",
     "Tucker Kraft (TE) – Injured Reserve, Knee - MCL",
     "Warren Brinson (DT) – Injured Reserve, Groin"
    ],
@@ -3598,6 +3757,13 @@
    ],
    "home": [
     {
+     "detail": "Knee",
+     "player": "Karl Brooks",
+     "pos": "DT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
      "detail": "Knee - MCL",
      "player": "Tucker Kraft",
      "pos": "TE",
@@ -3617,23 +3783,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873133",
   "market": "Moneyline",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
-   "mlAway": "+600",
+   "mlAway": "+599",
    "mlAwayOpen": "+425",
-   "mlHome": "-880",
+   "mlHome": "-870",
    "mlHomeOpen": "-575",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "GB -13.5",
    "spreadOpen": "GB -10.5",
    "total": "42.5",
    "totalOpen": "45.5"
   },
-  "pick": "GB ML (-880)",
-  "reason": "GB are about 86% no-vig at -880; ESPN's model has 87%. For: line moved toward GB (-575 → -880); last-5 scoring margin: GB -5.8, MIA -13.4.",
+  "pick": "GB ML (-870)",
+  "reason": "GB are about 86% no-vig at -870; ESPN's model has 87%. For: line moved toward GB (-575 → -870); last-5 scoring margin: GB -5.8, MIA -13.4.",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -3641,17 +3807,15 @@
   "stars": 3,
   "start": "2026-12-20T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Lambeau Field, Green Bay"
  },
  "nfl-401873134": {
-  "_lastPick": "TB ML (-302)",
+  "_lastPick": "TB ML (-301)",
   "away": {
    "abbr": "NO",
    "form": "LLLLL",
-   "injuries": [
-    "Barion Brown (WR) – Out, Knee"
-   ],
+   "injuries": [],
    "name": "New Orleans Saints",
    "record": "3-10",
    "short": "Saints",
@@ -3668,7 +3832,11 @@
   "home": {
    "abbr": "TB",
    "form": "WWLLL",
-   "injuries": [],
+   "injuries": [
+    "Antoine Winfield Jr. (S) – Out, Ankle",
+    "Justin Skule (OT) – Out, Calf",
+    "Bucky Irving (RB) – Out, Ankle"
+   ],
    "name": "Tampa Bay Buccaneers",
    "record": "5-8",
    "short": "Buccaneers",
@@ -3676,38 +3844,52 @@
   },
   "id": "nfl-401873134",
   "injuriesRaw": {
-   "away": [
+   "away": [],
+   "home": [
     {
-     "detail": "Knee",
-     "player": "Barion Brown",
-     "pos": "WR",
+     "detail": "Ankle",
+     "player": "Antoine Winfield Jr.",
+     "pos": "S",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Calf",
+     "player": "Justin Skule",
+     "pos": "OT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Bucky Irving",
+     "pos": "RB",
      "stale": false,
      "status": "Out"
     }
-   ],
-   "home": []
+   ]
   },
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873134",
   "market": "Moneyline",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
-   "mlAway": "+246",
+   "mlAway": "+245",
    "mlAwayOpen": "+170",
-   "mlHome": "-302",
+   "mlHome": "-301",
    "mlHomeOpen": "-205",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "TB -6.5",
    "spreadOpen": "TB -3.5",
    "total": "42.5",
    "totalOpen": "45.5"
   },
-  "pick": "TB ML (-302)",
-  "reason": "TB are about 72% no-vig at -302; ESPN's model has 78%. For: ESPN model 78% vs market 72%; line moved toward TB (-205 → -302).",
+  "pick": "TB ML (-301)",
+  "reason": "TB are about 72% no-vig at -301; ESPN's model has 78%. For: ESPN model 78% vs market 72%; line moved toward TB (-205 → -301).",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -3715,11 +3897,11 @@
   "stars": 4,
   "start": "2026-12-20T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Raymond James Stadium, Tampa"
  },
  "nfl-401873135": {
-  "_lastPick": "NYJ ML (-233)",
+  "_lastPick": "NYJ ML (-246)",
   "away": {
    "abbr": "NYJ",
    "form": "LWWLL",
@@ -3799,25 +3981,25 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873135",
   "market": "Moneyline",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
-   "mlAway": "-233",
+   "mlAway": "-246",
    "mlAwayOpen": "-120",
-   "mlHome": "+193",
+   "mlHome": "+203",
    "mlHomeOpen": "+100",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "NYJ -5.5",
    "spreadOpen": "NYJ -1.5",
    "total": "43.5",
    "totalOpen": "41.5"
   },
-  "pick": "NYJ ML (-233)",
-  "reason": "NYJ are about 67% no-vig at -233; ESPN's model has 61%. For: line moved toward NYJ (-120 → -233); last-5 scoring margin: ARI -16.0, NYJ -1.8.",
+  "pick": "NYJ ML (-246)",
+  "reason": "NYJ are about 68% no-vig at -246; ESPN's model has 61%. For: line moved toward NYJ (-120 → -246); last-5 scoring margin: ARI -16.0, NYJ -1.8.",
   "risks": [
-   "ESPN model only 61% vs market 67%"
+   "ESPN model only 61% vs market 68%"
   ],
   "side": "away",
   "slug": "nfl",
@@ -3825,11 +4007,11 @@
   "stars": 2,
   "start": "2026-12-20T21:05Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "State Farm Stadium, Glendale"
  },
  "nfl-401873136": {
-  "_lastPick": "LAR ML (-211)",
+  "_lastPick": "LAR ML (-212)",
   "away": {
    "abbr": "DAL",
    "form": "LLWLW",
@@ -3909,23 +4091,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873136",
   "market": "Moneyline",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
    "mlAway": "+176",
    "mlAwayOpen": "+195",
-   "mlHome": "-211",
+   "mlHome": "-212",
    "mlHomeOpen": "-238",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "LAR -3.5",
    "spreadOpen": "LAR -5.5",
    "total": "51.5",
    "totalOpen": "52.5"
   },
-  "pick": "LAR ML (-211)",
-  "reason": "LAR are about 65% no-vig at -211; ESPN's model has 69%. For: last-5 scoring margin: LAR +4.8, DAL -3.0.",
+  "pick": "LAR ML (-212)",
+  "reason": "LAR are about 65% no-vig at -212; ESPN's model has 69%. For: last-5 scoring margin: LAR +4.8, DAL -3.0.",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -3933,11 +4115,11 @@
   "stars": 3,
   "start": "2026-12-20T21:25Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "SoFi Stadium, Inglewood"
  },
  "nfl-401873137": {
-  "_lastPick": "DEN ML (-304)",
+  "_lastPick": "DEN ML (-305)",
   "away": {
    "abbr": "DEN",
    "form": "WWLWW",
@@ -3997,23 +4179,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873137",
   "market": "Moneyline",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
-   "mlAway": "-304",
+   "mlAway": "-305",
    "mlAwayOpen": "-218",
-   "mlHome": "+247",
+   "mlHome": "+248",
    "mlHomeOpen": "+180",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "DEN -7",
    "spreadOpen": "DEN -4.5",
    "total": "45.5",
    "totalOpen": "41.5"
   },
-  "pick": "DEN ML (-304)",
-  "reason": "DEN are about 72% no-vig at -304; ESPN's model has 83%. For: ESPN model 83% vs market 72%; line moved toward DEN (-218 → -304); form WWLWW vs LWLLL; last-5 scoring margin: LV -10.5, DEN +6.2.",
+  "pick": "DEN ML (-305)",
+  "reason": "DEN are about 72% no-vig at -305; ESPN's model has 83%. For: ESPN model 83% vs market 72%; line moved toward DEN (-218 → -305); form WWLWW vs LWLLL; last-5 scoring margin: LV -10.5, DEN +6.2.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -4021,7 +4203,7 @@
   "stars": 5,
   "start": "2026-12-20T21:25Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Allegiant Stadium, Las Vegas"
  },
  "nfl-401873138": {
@@ -4103,23 +4285,23 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873138",
   "news": [
-   "What to know for Week 15: Ride with Prescott and Bryant, Harvey impresses",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Fantasy football buzz: Evans, McCaffrey carry 49ers to yet another win"
+   "DraftKings DFS cheat sheet: Best values for Sunday's main slate",
+   "2026 NFL awards tracker: Odds for MVP, Rookie of the Year and more",
+   "Super Bowl LXI odds: All 32 teams' odds to win the championship"
   ],
   "odds": {
-   "mlAway": "+171",
+   "mlAway": "+174",
    "mlAwayOpen": "-125",
-   "mlHome": "-205",
+   "mlHome": "-208",
    "mlHomeOpen": "+105",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "MIN -4.5",
    "spreadOpen": "DET -1.5",
    "total": "44.5",
    "totalOpen": "46.5"
   },
   "pick": "Pass",
-  "reason": "MIN about 65% no-vig at -205; no edge worth a pick.",
+  "reason": "MIN about 65% no-vig at -208; no edge worth a pick.",
   "risks": [
    "ESPN model only 50% vs market 65%"
   ],
@@ -4128,7 +4310,7 @@
   "stars": 1,
   "start": "2026-12-21T01:20Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "U.S. Bank Stadium, Minneapolis"
  },
  "soccer-401874777": {
@@ -4140,7 +4322,7 @@
    "short": "Napoli",
    "teamId": "114"
   },
-  "confidence": 36,
+  "confidence": 37,
   "espnId": "401874777",
   "espnLeague": "ita.1",
   "espnSport": "soccer",
@@ -4156,31 +4338,31 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401874777",
   "news": [
+   "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
-   "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan"
+   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss"
   ],
   "odds": {
-   "mlAway": "+150",
+   "mlAway": "+155",
    "mlAwayOpen": "+115",
    "mlDraw": "+275",
-   "mlHome": "+145",
+   "mlHome": "+140",
    "mlHomeOpen": "+170",
    "provider": "DraftKings",
-   "spread": "ATA +145",
+   "spread": "ATA +140",
    "spreadOpen": "NAP -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Atalanta about 38% no-vig at +145; no edge worth a pick.",
+  "reason": "Atalanta about 39% no-vig at +140; no edge worth a pick.",
   "risks": [],
   "slug": "ita.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-20T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "New Balance Arena, Bergamo"
  },
  "soccer-401874785": {
@@ -4208,9 +4390,9 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401874785",
   "news": [
+   "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
-   "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan"
+   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss"
   ],
   "odds": {
    "mlAway": "+285",
@@ -4232,7 +4414,7 @@
   "stars": 1,
   "start": "2026-12-20T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Stadio Olimpico Grande Torino, Torino"
  },
  "soccer-401874813": {
@@ -4260,9 +4442,9 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401874813",
   "news": [
+   "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
-   "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan"
+   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss"
   ],
   "odds": {
    "mlAway": "+280",
@@ -4287,7 +4469,7 @@
   "stars": 1,
   "start": "2026-12-19T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Olimpico, Roma"
  },
  "soccer-401874836": {
@@ -4315,9 +4497,9 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401874836",
   "news": [
+   "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
-   "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan"
+   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss"
   ],
   "odds": {
    "mlAway": "+215",
@@ -4339,7 +4521,7 @@
   "stars": 1,
   "start": "2026-12-20T11:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Stadio Artemio Franchi, Firenze"
  },
  "soccer-401874973": {
@@ -4367,9 +4549,9 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401874973",
   "news": [
+   "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
-   "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan"
+   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss"
   ],
   "odds": {
    "mlAway": "+280",
@@ -4393,11 +4575,11 @@
   "stars": 1,
   "start": "2026-12-19T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Mapei Stadium, Reggio Emilia"
  },
  "soccer-401874996": {
-  "_lastPick": "Inter Milan ML (-380)",
+  "_lastPick": "Inter Milan ML (-390)",
   "away": {
    "abbr": "INT",
    "form": "DLDWW",
@@ -4423,24 +4605,24 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401874996",
   "market": "Moneyline",
   "news": [
+   "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
-   "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan"
+   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss"
   ],
   "odds": {
-   "mlAway": "-380",
+   "mlAway": "-390",
    "mlAwayOpen": "-370",
    "mlDraw": "+475",
-   "mlHome": "+800",
+   "mlHome": "+850",
    "mlHomeOpen": "+650",
    "provider": "DraftKings",
-   "spread": "INT -380",
+   "spread": "INT -390",
    "spreadOpen": "INT -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Inter Milan ML (-380)",
-  "reason": "Inter Milan are about 74% no-vig at -380.",
+  "pick": "Inter Milan ML (-390)",
+  "reason": "Inter Milan are about 74% no-vig at -390.",
   "risks": [],
   "side": "away",
   "slug": "ita.1",
@@ -4448,7 +4630,7 @@
   "stars": 2,
   "start": "2026-12-18T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Via Del Mare, Lecce"
  },
  "soccer-401875016": {
@@ -4481,13 +4663,13 @@
    "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan"
   ],
   "odds": {
-   "mlAway": "+100",
+   "mlAway": "+120",
    "mlAwayOpen": "+125",
    "mlDraw": "+280",
-   "mlHome": "+210",
+   "mlHome": "+175",
    "mlHomeOpen": "+165",
    "provider": "DraftKings",
-   "spread": "LAZ +100",
+   "spread": "LAZ +120",
    "spreadOpen": "LAZ -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
@@ -4499,7 +4681,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-18T17:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-18T13:58:09Z",
   "venue": "Stadio Benito Stirpe, Frosinone"
  },
@@ -4528,9 +4710,9 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401875044",
   "news": [
+   "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
-   "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan"
+   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss"
   ],
   "odds": {
    "mlAway": "+160",
@@ -4552,7 +4734,7 @@
   "stars": 1,
   "start": "2026-12-19T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "San Siro, Milano"
  },
  "soccer-401875045": {
@@ -4580,9 +4762,9 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401875045",
   "news": [
+   "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
-   "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan"
+   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss"
   ],
   "odds": {
    "mlAway": "+230",
@@ -4604,7 +4786,7 @@
   "stars": 1,
   "start": "2026-12-20T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Stadio Luigi Ferraris, Genova"
  },
  "soccer-401875118": {
@@ -4632,9 +4814,9 @@
   "league": "Serie A",
   "link": "https://www.espn.com/soccer/match/_/gameId/401875118",
   "news": [
+   "Amorim 'really happy' at AC Milan after 'difficult time' in career at Man United",
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more",
-   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss",
-   "Transfer rumors, news: Juventus want USMNT's Folarin Balogun on loan"
+   "Roma coach Gasperini gets 2-match ban after red card in Lazio loss"
   ],
   "odds": {
    "mlAway": "+205",
@@ -4656,7 +4838,7 @@
   "stars": 1,
   "start": "2026-12-20T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Stadio Pier Luigi Penzo, Venezia"
  },
  "soccer-401878738": {
@@ -4684,9 +4866,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878738",
   "news": [
-   "Enzo Maresca: Man City uncertainty won't impact January transfers",
-   "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-   "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out"
+   "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+   "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+   "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'"
   ],
   "odds": {
    "mlAway": "+210",
@@ -4710,11 +4892,11 @@
   "stars": 1,
   "start": "2026-12-20T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Stadium of Light, Sunderland"
  },
  "soccer-401878739": {
-  "_lastPick": "Brighton ML (-320)",
+  "_lastPick": "Brighton ML (-330)",
   "away": {
    "abbr": "IPS",
    "form": "LLLDL",
@@ -4723,7 +4905,7 @@
    "short": "Ipswich",
    "teamId": "373"
   },
-  "confidence": 70,
+  "confidence": 71,
   "espnId": "401878739",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4740,24 +4922,24 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401878739",
   "market": "Moneyline",
   "news": [
-   "Enzo Maresca: Man City uncertainty won't impact January transfers",
-   "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-   "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out"
+   "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+   "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+   "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'"
   ],
   "odds": {
-   "mlAway": "+800",
+   "mlAway": "+850",
    "mlAwayOpen": "+650",
-   "mlDraw": "+450",
-   "mlHome": "-320",
+   "mlDraw": "+475",
+   "mlHome": "-330",
    "mlHomeOpen": "-275",
    "provider": "DraftKings",
-   "spread": "BHA -320",
+   "spread": "BHA -330",
    "spreadOpen": "BHA -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Brighton ML (-320)",
-  "reason": "Brighton are about 72% no-vig at -320. For: last-5 shots-on-target margin: BHA +2.0, IPS -3.6.",
+  "pick": "Brighton ML (-330)",
+  "reason": "Brighton are about 73% no-vig at -330. For: last-5 shots-on-target margin: BHA +2.0, IPS -3.6.",
   "risks": [],
   "side": "home",
   "slug": "eng.1",
@@ -4765,7 +4947,7 @@
   "stars": 3,
   "start": "2026-12-20T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "American Express Stadium, Falmer"
  },
  "soccer-401878740": {
@@ -4795,9 +4977,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401878740",
   "market": "Moneyline",
   "news": [
-   "Enzo Maresca: Man City uncertainty won't impact January transfers",
-   "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-   "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out"
+   "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+   "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+   "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'"
   ],
   "odds": {
    "mlAway": "+700",
@@ -4822,7 +5004,7 @@
   "stars": 3,
   "start": "2026-12-19T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Vitality Stadium, Bournemouth"
  },
  "soccer-401879198": {
@@ -4834,7 +5016,7 @@
    "short": "Everton",
    "teamId": "368"
   },
-  "confidence": 41,
+  "confidence": 42,
   "espnId": "401879198",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4850,31 +5032,31 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879198",
   "news": [
-   "Enzo Maresca: Man City uncertainty won't impact January transfers",
-   "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-   "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out"
+   "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+   "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+   "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'"
   ],
   "odds": {
-   "mlAway": "+250",
+   "mlAway": "+260",
    "mlAwayOpen": "+270",
-   "mlDraw": "+235",
-   "mlHome": "+115",
+   "mlDraw": "+240",
+   "mlHome": "+110",
    "mlHomeOpen": "+100",
    "provider": "DraftKings",
-   "spread": "NFO +115",
+   "spread": "NFO +110",
    "spreadOpen": "NFO -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Nottm Forest about 44% no-vig at +115; no edge worth a pick.",
+  "reason": "Nottm Forest about 45% no-vig at +110; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-20T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "The City Ground, Nottingham"
  },
  "soccer-401879199": {
@@ -4904,9 +5086,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879199",
   "market": "Moneyline",
   "news": [
-   "Enzo Maresca: Man City uncertainty won't impact January transfers",
-   "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-   "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out"
+   "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+   "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+   "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'"
   ],
   "odds": {
    "mlAway": "+850",
@@ -4932,7 +5114,7 @@
   "stars": 3,
   "start": "2026-12-19T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Etihad Stadium, Manchester"
  },
  "soccer-401879200": {
@@ -4960,9 +5142,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879200",
   "news": [
-   "Enzo Maresca: Man City uncertainty won't impact January transfers",
-   "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-   "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out"
+   "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+   "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+   "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'"
   ],
   "odds": {
    "mlAway": "+295",
@@ -4984,7 +5166,7 @@
   "stars": 1,
   "start": "2026-12-19T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Anfield, Liverpool"
  },
  "soccer-401879201": {
@@ -5012,9 +5194,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879201",
   "news": [
-   "Enzo Maresca: Man City uncertainty won't impact January transfers",
-   "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-   "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out"
+   "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+   "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+   "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'"
   ],
   "odds": {
    "mlAway": "+340",
@@ -5036,7 +5218,7 @@
   "stars": 1,
   "start": "2026-12-19T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Elland Road, Leeds"
  },
  "soccer-401879203": {
@@ -5064,9 +5246,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879203",
   "news": [
-   "Enzo Maresca: Man City uncertainty won't impact January transfers",
-   "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-   "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out"
+   "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+   "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+   "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'"
   ],
   "odds": {
    "mlAway": "+260",
@@ -5090,7 +5272,7 @@
   "stars": 1,
   "start": "2026-12-19T12:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Gtech Community Stadium, Brentford"
  },
  "soccer-401879204": {
@@ -5120,9 +5302,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879204",
   "market": "Moneyline",
   "news": [
-   "Enzo Maresca: Man City uncertainty won't impact January transfers",
-   "Transfer rumors, news: Arsenal eye five-man winger short list after Antonio Nusa blow",
-   "Marcus Rashford talks to Mauricio Pochettino about 'rules' after night out"
+   "Gary O'Neil: Ipswich are 'together and united' despite taunts from own fans",
+   "Trey Nyoni: I'm 'ahead of schedule' in Liverpool breakthrough season",
+   "Spurs' Roberto De Zerbi backs Mateus Fernandes but calls for more 'personality'"
   ],
   "odds": {
    "mlAway": "+650",
@@ -5145,7 +5327,7 @@
   "stars": 2,
   "start": "2026-12-20T16:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Emirates Stadium, London"
  },
  "soccer-401882757": {
@@ -5197,11 +5379,11 @@
   "stars": 1,
   "start": "2026-12-19T15:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Mestalla Stadium, Manises"
  },
  "soccer-401882758": {
-  "_lastPick": "Sevilla ML (-180)",
+  "_lastPick": "Sevilla ML (-190)",
   "away": {
    "abbr": "RAC",
    "form": "DLLWW",
@@ -5210,7 +5392,7 @@
    "short": "Racing",
    "teamId": "87"
   },
-  "confidence": 58,
+  "confidence": 60,
   "espnId": "401882758",
   "espnLeague": "esp.1",
   "espnSport": "soccer",
@@ -5232,19 +5414,19 @@
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more"
   ],
   "odds": {
-   "mlAway": "+425",
+   "mlAway": "+450",
    "mlAwayOpen": "+475",
-   "mlDraw": "+370",
-   "mlHome": "-180",
+   "mlDraw": "+380",
+   "mlHome": "-190",
    "mlHomeOpen": "-210",
    "provider": "DraftKings",
-   "spread": "SEV -180",
+   "spread": "SEV -190",
    "spreadOpen": "SEV -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Sevilla ML (-180)",
-  "reason": "Sevilla are about 61% no-vig at -180.",
+  "pick": "Sevilla ML (-190)",
+  "reason": "Sevilla are about 63% no-vig at -190.",
   "risks": [],
   "side": "home",
   "slug": "esp.1",
@@ -5252,7 +5434,7 @@
   "stars": 2,
   "start": "2026-12-19T13:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Ramón Sánchez Pizjuán Stadium, Sevilla"
  },
  "soccer-401882759": {
@@ -5307,7 +5489,7 @@
   "stars": 2,
   "start": "2026-12-20T13:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Estadio de Vallecas, Madrid"
  },
  "soccer-401882760": {
@@ -5359,7 +5541,7 @@
   "stars": 1,
   "start": "2026-12-19T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "El Sadar, Pamplona"
  },
  "soccer-401882761": {
@@ -5413,7 +5595,7 @@
   "stars": 1,
   "start": "2026-12-20T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Estadio Coliseum, Getafe"
  },
  "soccer-401882762": {
@@ -5468,11 +5650,11 @@
   "stars": 3,
   "start": "2026-12-19T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Spotify Camp Nou, Barcelona"
  },
  "soccer-401882763": {
-  "_lastPick": "Real Madrid ML (-425)",
+  "_lastPick": "Real Madrid ML (-450)",
   "away": {
    "abbr": "RMA",
    "form": "WWWDW",
@@ -5481,7 +5663,7 @@
    "short": "Real Madrid",
    "teamId": "86"
   },
-  "confidence": 75,
+  "confidence": 76,
   "espnId": "401882763",
   "espnLeague": "esp.1",
   "espnSport": "soccer",
@@ -5503,19 +5685,19 @@
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more"
   ],
   "odds": {
-   "mlAway": "-425",
+   "mlAway": "-450",
    "mlAwayOpen": "-285",
-   "mlDraw": "+550",
+   "mlDraw": "+600",
    "mlHome": "+1000",
    "mlHomeOpen": "+600",
    "provider": "DraftKings",
-   "spread": "RMA -425",
+   "spread": "RMA -450",
    "spreadOpen": "RMA -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Real Madrid ML (-425)",
-  "reason": "Real Madrid are about 77% no-vig at -425. For: line moved toward Real Madrid (-285 → -425); last-5 shots-on-target margin: DEP -4.2, RMA +4.4.",
+  "pick": "Real Madrid ML (-450)",
+  "reason": "Real Madrid are about 78% no-vig at -450. For: line moved toward Real Madrid (-285 → -450); last-5 shots-on-target margin: DEP -4.2, RMA +4.4.",
   "risks": [],
   "side": "away",
   "slug": "esp.1",
@@ -5523,7 +5705,7 @@
   "stars": 3,
   "start": "2026-12-20T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Riazor, La Coruña"
  },
  "soccer-401882764": {
@@ -5535,7 +5717,7 @@
    "short": "Atlético",
    "teamId": "1068"
   },
-  "confidence": 47,
+  "confidence": 46,
   "espnId": "401882764",
   "espnLeague": "esp.1",
   "espnSport": "soccer",
@@ -5556,26 +5738,26 @@
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more"
   ],
   "odds": {
-   "mlAway": "-110",
+   "mlAway": "-105",
    "mlAwayOpen": "-115",
-   "mlDraw": "+260",
-   "mlHome": "+310",
+   "mlDraw": "+255",
+   "mlHome": "+300",
    "mlHomeOpen": "+300",
    "provider": "DraftKings",
-   "spread": "ATM -110",
+   "spread": "ATM -105",
    "spreadOpen": "ATM -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Atlético about 50% no-vig at -110; no edge worth a pick.",
+  "reason": "Atlético about 49% no-vig at -105; no edge worth a pick.",
   "risks": [],
   "slug": "esp.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-20T15:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Balaidos, Vigo"
  },
  "soccer-401882766": {
@@ -5627,7 +5809,7 @@
   "stars": 1,
   "start": "2026-12-20T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Mendizorrotza, Vitoria-Gasteiz"
  },
  "soccer-401884692": {
@@ -5639,7 +5821,7 @@
    "short": "Hamburg",
    "teamId": "127"
   },
-  "confidence": 52,
+  "confidence": 53,
   "espnId": "401884692",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -5660,26 +5842,26 @@
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more"
   ],
   "odds": {
-   "mlAway": "+300",
+   "mlAway": "+320",
    "mlAwayOpen": "+220",
-   "mlDraw": "+300",
-   "mlHome": "-140",
+   "mlDraw": "+310",
+   "mlHome": "-150",
    "mlHomeOpen": "-105",
    "provider": "DraftKings",
-   "spread": "ELV -140",
+   "spread": "ELV -150",
    "spreadOpen": "ELV -0.5",
    "total": "3.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Elversberg about 54% no-vig at -140; no edge worth a pick.",
+  "reason": "Elversberg about 55% no-vig at -150; no edge worth a pick.",
   "risks": [],
   "slug": "ger.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-19T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "URSAPHARM-Arena an der Kaiserlinde, Spiesen-Elversberg"
  },
  "soccer-401884693": {
@@ -5731,7 +5913,7 @@
   "stars": 1,
   "start": "2026-12-20T18:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Veltins Arena, Gelsenkirchen"
  },
  "soccer-401884694": {
@@ -5783,7 +5965,7 @@
   "stars": 1,
   "start": "2026-12-20T16:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Stadion An der Alten Försterei, Berlin"
  },
  "soccer-401884695": {
@@ -5795,7 +5977,7 @@
    "short": "Cologne",
    "teamId": "122"
   },
-  "confidence": 43,
+  "confidence": 42,
   "espnId": "401884695",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -5816,31 +5998,32 @@
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more"
   ],
   "odds": {
-   "mlAway": "+240",
+   "mlAway": "+230",
    "mlAwayOpen": "+295",
-   "mlDraw": "+275",
-   "mlHome": "-110",
+   "mlDraw": "+270",
+   "mlHome": "-105",
    "mlHomeOpen": "-145",
    "provider": "DraftKings",
-   "spread": "M05 -110",
+   "spread": "M05 -105",
    "spreadOpen": "M05 -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Mainz about 48% no-vig at -110; no edge worth a pick.",
+  "reason": "Mainz about 47% no-vig at -105; no edge worth a pick.",
   "risks": [
-   "line drifted away (-145 → -110)"
+   "line drifted away (-145 → -105)"
   ],
   "slug": "ger.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-19T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "MEWA ARENA, Mainz"
  },
  "soccer-401884696": {
+  "_lastPick": "Augsburg ML (-180)",
   "away": {
    "abbr": "SCP",
    "form": "LLWLW",
@@ -5849,7 +6032,7 @@
    "short": "Paderborn",
    "teamId": "3307"
   },
-  "confidence": 56,
+  "confidence": 58,
   "espnId": "401884696",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -5864,32 +6047,34 @@
   "id": "soccer-401884696",
   "league": "Bundesliga",
   "link": "https://www.espn.com/soccer/match/_/gameId/401884696",
+  "market": "Moneyline",
   "news": [
    "Police rush to Bayern Munich's training ground after masked man climbs floodlight",
    "ESPN ScoutCenter: Who could Bayern Munich sign to replace the injured Harry Kane?",
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more"
   ],
   "odds": {
-   "mlAway": "+330",
+   "mlAway": "+370",
    "mlAwayOpen": "+260",
-   "mlDraw": "+340",
-   "mlHome": "-165",
+   "mlDraw": "+350",
+   "mlHome": "-180",
    "mlHomeOpen": "-130",
    "provider": "DraftKings",
-   "spread": "FCA -165",
+   "spread": "FCA -180",
    "spreadOpen": "FCA -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Pass",
-  "reason": "Augsburg about 58% no-vig at -165; no edge worth a pick.",
+  "pick": "Augsburg ML (-180)",
+  "reason": "Augsburg are about 60% no-vig at -180. For: line moved toward Augsburg (-130 → -180); last-5 shots-on-target margin: FCA +3.0, SCP -2.0.",
   "risks": [],
+  "side": "home",
   "slug": "ger.1",
   "sport": "soccer",
-  "stars": 1,
+  "stars": 2,
   "start": "2026-12-19T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "WWK Arena, Augsburg"
  },
  "soccer-401884697": {
@@ -5901,7 +6086,7 @@
    "short": "Stuttgart",
    "teamId": "134"
   },
-  "confidence": 47,
+  "confidence": 46,
   "espnId": "401884697",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -5922,30 +6107,30 @@
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more"
   ],
   "odds": {
-   "mlAway": "+255",
+   "mlAway": "+245",
    "mlAwayOpen": "+205",
    "mlDraw": "+265",
-   "mlHome": "-110",
+   "mlHome": "-105",
    "mlHomeOpen": "+105",
    "provider": "DraftKings",
-   "spread": "SCF -110",
+   "spread": "SCF -105",
    "spreadOpen": "SCF -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Freiburg about 49% no-vig at -110; no edge worth a pick.",
+  "reason": "Freiburg about 48% no-vig at -105; no edge worth a pick.",
   "risks": [],
   "slug": "ger.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-20T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Europa-Park Stadion, Freiburg im Breisgau"
  },
  "soccer-401884698": {
-  "_lastPick": "Leverkusen ML (-225)",
+  "_lastPick": "Leverkusen ML (-240)",
   "away": {
    "abbr": "SGE",
    "form": "DWWDW",
@@ -5954,7 +6139,7 @@
    "short": "Frankfurt",
    "teamId": "125"
   },
-  "confidence": 61,
+  "confidence": 62,
   "espnId": "401884698",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -5976,19 +6161,19 @@
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more"
   ],
   "odds": {
-   "mlAway": "+425",
+   "mlAway": "+450",
    "mlAwayOpen": "+390",
-   "mlDraw": "+400",
-   "mlHome": "-225",
+   "mlDraw": "+425",
+   "mlHome": "-240",
    "mlHomeOpen": "-215",
    "provider": "DraftKings",
-   "spread": "B04 -225",
+   "spread": "B04 -240",
    "spreadOpen": "B04 -1.5",
-   "total": "3.5",
+   "total": "4.5",
    "totalOpen": "3.5"
   },
-  "pick": "Leverkusen ML (-225)",
-  "reason": "Leverkusen are about 64% no-vig at -225.",
+  "pick": "Leverkusen ML (-240)",
+  "reason": "Leverkusen are about 65% no-vig at -240.",
   "risks": [],
   "side": "home",
   "slug": "ger.1",
@@ -5996,7 +6181,7 @@
   "stars": 2,
   "start": "2026-12-19T14:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "BayArena, Leverkusen"
  },
  "soccer-401884699": {
@@ -6008,7 +6193,7 @@
    "short": "Dortmund",
    "teamId": "124"
   },
-  "confidence": 43,
+  "confidence": 44,
   "espnId": "401884699",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -6029,19 +6214,19 @@
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more"
   ],
   "odds": {
-   "mlAway": "+205",
+   "mlAway": "+220",
    "mlAwayOpen": "+175",
    "mlDraw": "+310",
-   "mlHome": "-105",
+   "mlHome": "-110",
    "mlHomeOpen": "+110",
    "provider": "DraftKings",
-   "spread": "RBL -105",
+   "spread": "RBL -110",
    "spreadOpen": "RBL -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "RB Leipzig about 47% no-vig at -105; no edge worth a pick.",
+  "reason": "RB Leipzig about 48% no-vig at -110; no edge worth a pick.",
   "risks": [
    "opponent in better form (WWWLL)"
   ],
@@ -6050,11 +6235,11 @@
   "stars": 1,
   "start": "2026-12-19T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Red Bull Arena, Leipzig"
  },
  "soccer-401884700": {
-  "_lastPick": "Bayern ML (-320)",
+  "_lastPick": "Bayern ML (-400)",
   "away": {
    "abbr": "SVW",
    "form": "LLDWL",
@@ -6063,7 +6248,7 @@
    "short": "Bremen",
    "teamId": "137"
   },
-  "confidence": 66,
+  "confidence": 68,
   "espnId": "401884700",
   "espnLeague": "ger.1",
   "espnSport": "soccer",
@@ -6085,21 +6270,21 @@
    "Rating soccer's ugliest Christmas sweaters: Arsenal, Liverpool, Man United, more"
   ],
   "odds": {
-   "mlAway": "+600",
+   "mlAway": "+700",
    "mlAwayOpen": "+850",
-   "mlDraw": "+475",
-   "mlHome": "-320",
+   "mlDraw": "+500",
+   "mlHome": "-400",
    "mlHomeOpen": "-600",
    "provider": "DraftKings",
-   "spread": "MUN -320",
+   "spread": "MUN -400",
    "spreadOpen": "MUN -2.5",
-   "total": "3.5",
+   "total": "4.5",
    "totalOpen": "4.5"
   },
-  "pick": "Bayern ML (-320)",
-  "reason": "Bayern are about 71% no-vig at -320.",
+  "pick": "Bayern ML (-400)",
+  "reason": "Bayern are about 73% no-vig at -400.",
   "risks": [
-   "line drifted away (-600 → -320)"
+   "line drifted away (-600 → -400)"
   ],
   "side": "home",
   "slug": "ger.1",
@@ -6107,11 +6292,11 @@
   "stars": 2,
   "start": "2026-12-18T19:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "Allianz Arena, München"
  },
  "soccer-401938809": {
-  "_lastPick": "Vancouver ML (-195)",
+  "_lastPick": "Vancouver ML (-200)",
   "away": {
    "abbr": "NE",
    "form": "WWWLW",
@@ -6119,7 +6304,7 @@
    "short": "New England",
    "teamId": "189"
   },
-  "confidence": 59,
+  "confidence": 60,
   "espnId": "401938809",
   "espnLeague": "usa.1",
   "espnSport": "soccer",
@@ -6143,16 +6328,16 @@
    "mlAway": "+450",
    "mlAwayOpen": "+425",
    "mlDraw": "+330",
-   "mlHome": "-195",
+   "mlHome": "-200",
    "mlHomeOpen": "-190",
    "provider": "DraftKings",
-   "spread": "VAN -195",
+   "spread": "VAN -200",
    "spreadOpen": "VAN -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
-  "pick": "Vancouver ML (-195)",
-  "reason": "Vancouver are about 61% no-vig at -195. For: last-5 shots-on-target margin: VAN +2.8, NE -1.4.",
+  "pick": "Vancouver ML (-200)",
+  "reason": "Vancouver are about 62% no-vig at -200. For: last-5 shots-on-target margin: VAN +2.8, NE -1.4.",
   "risks": [],
   "side": "home",
   "slug": "usa.1",
@@ -6160,7 +6345,7 @@
   "stars": 2,
   "start": "2026-12-19T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-18T13:58:09Z",
+  "updatedAt": "2026-12-18T18:42:18Z",
   "venue": "BC Place, Vancouver"
  }
 }
