@@ -12959,5 +12959,58 @@
   "status": "open",
   "toReturn": 26.58,
   "week": "2026-12-14"
+ },
+ "b-20261219-1726-p3": {
+  "decimal": 1.374,
+  "kind": "parlay",
+  "label": "3-leg parlay -267",
+  "legs": [
+   {
+    "confidence": 85,
+    "gameId": "nfl-401873133",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "MIA @ GB",
+    "pick": "GB ML (-980)",
+    "price": "-980",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-20T18:00Z"
+   },
+   {
+    "confidence": 84,
+    "gameId": "nfl-401873125",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "SEA @ PHI",
+    "pick": "SEA ML (-780)",
+    "price": "-780",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-19T22:00Z"
+   },
+   {
+    "confidence": 84,
+    "gameId": "ncaaf-401874297",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "BOIS @ TEX",
+    "pick": "TEX ML (-950)",
+    "price": "-950",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-19T20:30Z"
+   }
+  ],
+  "odds": "-267",
+  "placedAt": "2026-12-19T17:26:24Z",
+  "reason": "Legs: GB ML (-980), SEA ML (-780), TEX ML (-950)",
+  "ref": "20261219-1726-3",
+  "size": 3,
+  "stake": 57.7,
+  "start": "2026-12-19T20:30Z",
+  "status": "open",
+  "toReturn": 79.28,
+  "week": "2026-12-14"
  }
 }
