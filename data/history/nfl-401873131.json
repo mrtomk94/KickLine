@@ -1,0 +1,132 @@
+{
+ "id": "nfl-401873131",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-20T18:00Z",
+ "home": {
+  "name": "Tennessee Titans",
+  "abbr": "TEN",
+  "teamId": "10",
+  "score": 20.0
+ },
+ "away": {
+  "name": "Indianapolis Colts",
+  "abbr": "IND",
+  "teamId": "11",
+  "score": 14.0
+ },
+ "odds": {
+  "mlAway": "+113",
+  "mlAwayOpen": "-125",
+  "mlHome": "-134",
+  "mlHomeOpen": "+105",
+  "provider": "DraftKings",
+  "spread": "TEN -2.5",
+  "spreadOpen": "IND -1.5",
+  "total": "47.5",
+  "totalOpen": "47.5"
+ },
+ "espnWinProb": {
+  "away": 57.1,
+  "home": 42.5
+ },
+ "teams": {
+  "away": {
+   "abbr": "IND",
+   "stats": {
+    "firstDowns": "14",
+    "firstDownsPassing": "7",
+    "firstDownsRushing": "4",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "5-15",
+    "fourthDownEff": "1-2",
+    "totalOffensivePlays": "58",
+    "totalYards": "256",
+    "yardsPerPlay": "4.4",
+    "totalDrives": "11",
+    "netPassingYards": "135",
+    "completionAttempts": "18/32",
+    "yardsPerPass": "4.0",
+    "interceptions": "0",
+    "sacksYardsLost": "2-10",
+    "rushingYards": "121",
+    "rushingAttempts": "24",
+    "yardsPerRushAttempt": "5.0",
+    "redZoneAttempts": "1-2",
+    "totalPenaltiesYards": "5-30",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "26:56"
+   }
+  },
+  "home": {
+   "abbr": "TEN",
+   "stats": {
+    "firstDowns": "23",
+    "firstDownsPassing": "16",
+    "firstDownsRushing": "7",
+    "firstDownsPenalty": "0",
+    "thirdDownEff": "6-14",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "70",
+    "totalYards": "365",
+    "yardsPerPlay": "5.2",
+    "totalDrives": "12",
+    "netPassingYards": "214",
+    "completionAttempts": "25/37",
+    "yardsPerPass": "5.2",
+    "interceptions": "0",
+    "sacksYardsLost": "4-35",
+    "rushingYards": "151",
+    "rushingAttempts": "29",
+    "yardsPerRushAttempt": "5.2",
+    "redZoneAttempts": "2-4",
+    "totalPenaltiesYards": "6-62",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "33:04"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "10:33",
+   "team": "TEN",
+   "text": "Elic Ayomanor 10 Yd pass from Cam Ward (Joey Slye Kick)"
+  },
+  {
+   "period": 1,
+   "clock": "8:17",
+   "team": "TEN",
+   "text": "Gunnar Helm 9 Yd pass from Cam Ward (Joey Slye Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "14:27",
+   "team": "TEN",
+   "text": "Joey Slye 33 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "6:47",
+   "team": "TEN",
+   "text": "Joey Slye 23 Yd Field Goal "
+  },
+  {
+   "period": 2,
+   "clock": "1:03",
+   "team": "IND",
+   "text": "Anthony Richardson Sr. 2 Yd Rush (Spencer Shrader Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "2:12",
+   "team": "IND",
+   "text": "Seth McGowan 57 Yd Rush (Spencer Shrader Kick)"
+  }
+ ]
+}

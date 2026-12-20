@@ -1,0 +1,132 @@
+{
+ "id": "nfl-401873132",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-20T18:00Z",
+ "home": {
+  "name": "Houston Texans",
+  "abbr": "HOU",
+  "teamId": "34",
+  "score": 10.0
+ },
+ "away": {
+  "name": "Jacksonville Jaguars",
+  "abbr": "JAX",
+  "teamId": "30",
+  "score": 16.0
+ },
+ "odds": {
+  "mlAway": "+169",
+  "mlAwayOpen": "+130",
+  "mlHome": "-202",
+  "mlHomeOpen": "-155",
+  "provider": "DraftKings",
+  "spread": "HOU -3.5",
+  "spreadOpen": "HOU -3",
+  "total": "40.5",
+  "totalOpen": "43.5"
+ },
+ "espnWinProb": {
+  "away": 34.0,
+  "home": 65.7
+ },
+ "teams": {
+  "away": {
+   "abbr": "JAX",
+   "stats": {
+    "firstDowns": "14",
+    "firstDownsPassing": "3",
+    "firstDownsRushing": "10",
+    "firstDownsPenalty": "1",
+    "thirdDownEff": "7-18",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "68",
+    "totalYards": "233",
+    "yardsPerPlay": "3.4",
+    "totalDrives": "13",
+    "netPassingYards": "72",
+    "completionAttempts": "11/23",
+    "yardsPerPass": "3.0",
+    "interceptions": "1",
+    "sacksYardsLost": "1-8",
+    "rushingYards": "161",
+    "rushingAttempts": "44",
+    "yardsPerRushAttempt": "3.7",
+    "redZoneAttempts": "1-2",
+    "totalPenaltiesYards": "4-40",
+    "turnovers": "1",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "34:29"
+   }
+  },
+  "home": {
+   "abbr": "HOU",
+   "stats": {
+    "firstDowns": "12",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "1",
+    "firstDownsPenalty": "0",
+    "thirdDownEff": "1-13",
+    "fourthDownEff": "1-3",
+    "totalOffensivePlays": "59",
+    "totalYards": "248",
+    "yardsPerPlay": "4.2",
+    "totalDrives": "13",
+    "netPassingYards": "219",
+    "completionAttempts": "27/45",
+    "yardsPerPass": "4.7",
+    "interceptions": "2",
+    "sacksYardsLost": "2-16",
+    "rushingYards": "29",
+    "rushingAttempts": "12",
+    "yardsPerRushAttempt": "2.4",
+    "redZoneAttempts": "0-0",
+    "totalPenaltiesYards": "3-35",
+    "turnovers": "3",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "25:31"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "6:10",
+   "team": "JAX",
+   "text": "Cam Little 47 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "9:40",
+   "team": "JAX",
+   "text": "Cam Little 23 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "1:55",
+   "team": "JAX",
+   "text": "Bhayshul Tuten 4 Yd Rush (Cam Little Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:11",
+   "team": "HOU",
+   "text": "Ka'imi Fairbairn 59 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "3:28",
+   "team": "JAX",
+   "text": "Cam Little 42 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "1:13",
+   "team": "HOU",
+   "text": "Marvin Harrison Jr. 27 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)"
+  }
+ ]
+}

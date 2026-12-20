@@ -1,0 +1,126 @@
+{
+ "id": "nfl-401873133",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-20T18:00Z",
+ "home": {
+  "name": "Green Bay Packers",
+  "abbr": "GB",
+  "teamId": "9",
+  "score": 28.0
+ },
+ "away": {
+  "name": "Miami Dolphins",
+  "abbr": "MIA",
+  "teamId": "15",
+  "score": 7.0
+ },
+ "odds": {
+  "mlAway": "+690",
+  "mlAwayOpen": "+425",
+  "mlHome": "-1060",
+  "mlHomeOpen": "-575",
+  "provider": "DraftKings",
+  "spread": "GB -13.5",
+  "spreadOpen": "GB -10.5",
+  "total": "45.5",
+  "totalOpen": "45.5"
+ },
+ "espnWinProb": {
+  "away": 12.9,
+  "home": 87.0
+ },
+ "teams": {
+  "away": {
+   "abbr": "MIA",
+   "stats": {
+    "firstDowns": "9",
+    "firstDownsPassing": "4",
+    "firstDownsRushing": "4",
+    "firstDownsPenalty": "1",
+    "thirdDownEff": "3-11",
+    "fourthDownEff": "0-1",
+    "totalOffensivePlays": "40",
+    "totalYards": "161",
+    "yardsPerPlay": "4.0",
+    "totalDrives": "9",
+    "netPassingYards": "80",
+    "completionAttempts": "9/15",
+    "yardsPerPass": "4.2",
+    "interceptions": "0",
+    "sacksYardsLost": "4-30",
+    "rushingYards": "81",
+    "rushingAttempts": "21",
+    "yardsPerRushAttempt": "3.9",
+    "redZoneAttempts": "0-0",
+    "totalPenaltiesYards": "3-20",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "21:53"
+   }
+  },
+  "home": {
+   "abbr": "GB",
+   "stats": {
+    "firstDowns": "26",
+    "firstDownsPassing": "15",
+    "firstDownsRushing": "11",
+    "firstDownsPenalty": "0",
+    "thirdDownEff": "8-15",
+    "fourthDownEff": "2-2",
+    "totalOffensivePlays": "73",
+    "totalYards": "380",
+    "yardsPerPlay": "5.2",
+    "totalDrives": "10",
+    "netPassingYards": "217",
+    "completionAttempts": "22/32",
+    "yardsPerPass": "6.4",
+    "interceptions": "0",
+    "sacksYardsLost": "2-9",
+    "rushingYards": "163",
+    "rushingAttempts": "39",
+    "yardsPerRushAttempt": "4.2",
+    "redZoneAttempts": "4-5",
+    "totalPenaltiesYards": "4-40",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "38:07"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 2,
+   "clock": "11:27",
+   "team": "GB",
+   "text": "Jordan Love 12 Yd Rush (Trey Smack Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "9:24",
+   "team": "MIA",
+   "text": "Kevin Coleman Jr. 38 Yd pass from Malik Willis (Daniel Carlson Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:37",
+   "team": "GB",
+   "text": "Chris Brooks 11 Yd pass from Jordan Love (Trey Smack Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "13:35",
+   "team": "GB",
+   "text": "Josh Jacobs 1 Yd Rush (Trey Smack Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "6:09",
+   "team": "GB",
+   "text": "Christian Watson 4 Yd pass from Jordan Love (Trey Smack Kick)"
+  }
+ ]
+}
