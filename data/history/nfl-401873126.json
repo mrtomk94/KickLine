@@ -1,0 +1,156 @@
+{
+ "id": "nfl-401873126",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-20T01:20Z",
+ "home": {
+  "name": "Buffalo Bills",
+  "abbr": "BUF",
+  "teamId": "2",
+  "score": 34.0
+ },
+ "away": {
+  "name": "Chicago Bears",
+  "abbr": "CHI",
+  "teamId": "3",
+  "score": 28.0
+ },
+ "odds": {
+  "mlAway": "+149",
+  "mlAwayOpen": "+154",
+  "mlHome": "-177",
+  "mlHomeOpen": "-185",
+  "provider": "DraftKings",
+  "spread": "BUF -3",
+  "spreadOpen": "BUF -3.5",
+  "total": "56.5",
+  "totalOpen": "51.5"
+ },
+ "espnWinProb": {
+  "away": 39.4,
+  "home": 60.3
+ },
+ "teams": {
+  "away": {
+   "abbr": "CHI",
+   "stats": {
+    "firstDowns": "27",
+    "firstDownsPassing": "18",
+    "firstDownsRushing": "7",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "6-11",
+    "fourthDownEff": "0-1",
+    "totalOffensivePlays": "64",
+    "totalYards": "465",
+    "yardsPerPlay": "7.3",
+    "totalDrives": "11",
+    "netPassingYards": "350",
+    "completionAttempts": "26/36",
+    "yardsPerPass": "8.5",
+    "interceptions": "0",
+    "sacksYardsLost": "5-41",
+    "rushingYards": "115",
+    "rushingAttempts": "23",
+    "yardsPerRushAttempt": "5.0",
+    "redZoneAttempts": "3-3",
+    "totalPenaltiesYards": "4-25",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "30:56"
+   }
+  },
+  "home": {
+   "abbr": "BUF",
+   "stats": {
+    "firstDowns": "21",
+    "firstDownsPassing": "13",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "0",
+    "thirdDownEff": "6-12",
+    "fourthDownEff": "1-1",
+    "totalOffensivePlays": "60",
+    "totalYards": "444",
+    "yardsPerPlay": "7.4",
+    "totalDrives": "10",
+    "netPassingYards": "275",
+    "completionAttempts": "17/28",
+    "yardsPerPass": "8.9",
+    "interceptions": "1",
+    "sacksYardsLost": "3-21",
+    "rushingYards": "169",
+    "rushingAttempts": "29",
+    "yardsPerRushAttempt": "5.8",
+    "redZoneAttempts": "2-3",
+    "totalPenaltiesYards": "7-65",
+    "turnovers": "1",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "29:04"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "11:20",
+   "team": "CHI",
+   "text": "Kyle Monangai 18 Yd Rush (Cairo Santos Kick)"
+  },
+  {
+   "period": 1,
+   "clock": "4:42",
+   "team": "CHI",
+   "text": "Caleb Williams 24 Yd Rush (Cairo Santos Kick)"
+  },
+  {
+   "period": 1,
+   "clock": "2:10",
+   "team": "BUF",
+   "text": "DJ Moore 22 Yd pass from Josh Allen (Tyler Bass PAT Failed)"
+  },
+  {
+   "period": 2,
+   "clock": "10:43",
+   "team": "BUF",
+   "text": "Tyler Bass 37 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "1:13",
+   "team": "BUF",
+   "text": "DJ Moore 4 Yd pass from Josh Allen (Josh Allen Run for Two-Point Conversion)"
+  },
+  {
+   "period": 4,
+   "clock": "11:22",
+   "team": "BUF",
+   "text": "Khalil Shakir 36 Yd pass from Josh Allen (Tyler Bass Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "7:58",
+   "team": "CHI",
+   "text": "D'Andre Swift 2 Yd Rush (Cairo Santos Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "4:48",
+   "team": "BUF",
+   "text": "Keon Coleman 10 Yd pass from Josh Allen (Tyler Bass Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "2:42",
+   "team": "CHI",
+   "text": "Luther Burden III 7 Yd pass from Caleb Williams (Cairo Santos Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "0:23",
+   "team": "BUF",
+   "text": "Tyler Bass 45 Yd Field Goal"
+  }
+ ]
+}
