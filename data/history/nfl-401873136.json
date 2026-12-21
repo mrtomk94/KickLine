@@ -1,0 +1,150 @@
+{
+ "id": "nfl-401873136",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-20T21:25Z",
+ "home": {
+  "name": "Los Angeles Rams",
+  "abbr": "LAR",
+  "teamId": "14",
+  "score": 30.0
+ },
+ "away": {
+  "name": "Dallas Cowboys",
+  "abbr": "DAL",
+  "teamId": "6",
+  "score": 23.0
+ },
+ "odds": {
+  "mlAway": "+188",
+  "mlAwayOpen": "+195",
+  "mlHome": "-226",
+  "mlHomeOpen": "-238",
+  "provider": "DraftKings",
+  "spread": "LAR -4.5",
+  "spreadOpen": "LAR -5.5",
+  "total": "51.5",
+  "totalOpen": "52.5"
+ },
+ "espnWinProb": {
+  "away": 31.0,
+  "home": 68.8
+ },
+ "teams": {
+  "away": {
+   "abbr": "DAL",
+   "stats": {
+    "firstDowns": "18",
+    "firstDownsPassing": "7",
+    "firstDownsRushing": "9",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "6-12",
+    "fourthDownEff": "1-1",
+    "totalOffensivePlays": "52",
+    "totalYards": "276",
+    "yardsPerPlay": "5.3",
+    "totalDrives": "7",
+    "netPassingYards": "161",
+    "completionAttempts": "15/25",
+    "yardsPerPass": "5.8",
+    "interceptions": "0",
+    "sacksYardsLost": "3-20",
+    "rushingYards": "115",
+    "rushingAttempts": "24",
+    "yardsPerRushAttempt": "4.8",
+    "redZoneAttempts": "3-3",
+    "totalPenaltiesYards": "7-83",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "23:05"
+   }
+  },
+  "home": {
+   "abbr": "LAR",
+   "stats": {
+    "firstDowns": "32",
+    "firstDownsPassing": "12",
+    "firstDownsRushing": "16",
+    "firstDownsPenalty": "4",
+    "thirdDownEff": "5-8",
+    "fourthDownEff": "0-1",
+    "totalOffensivePlays": "65",
+    "totalYards": "370",
+    "yardsPerPlay": "5.7",
+    "totalDrives": "8",
+    "netPassingYards": "180",
+    "completionAttempts": "24/28",
+    "yardsPerPass": "6.4",
+    "interceptions": "0",
+    "sacksYardsLost": "0-0",
+    "rushingYards": "190",
+    "rushingAttempts": "37",
+    "yardsPerRushAttempt": "5.1",
+    "redZoneAttempts": "4-6",
+    "totalPenaltiesYards": "4-36",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "36:55"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 2,
+   "clock": "10:36",
+   "team": "DAL",
+   "text": "Dak Prescott 1 Yd Rush (Brandon Aubrey PAT Failed)"
+  },
+  {
+   "period": 2,
+   "clock": "5:02",
+   "team": "LAR",
+   "text": "Blake Corum 1 Yd Rush (Brandon McManus Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:23",
+   "team": "DAL",
+   "text": "Dak Prescott 1 Yd Rush (Brandon Aubrey Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "9:32",
+   "team": "LAR",
+   "text": "Brandon McManus 29 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "5:33",
+   "team": "LAR",
+   "text": "Xavier Smith 5 Yd Rush (Brandon McManus PAT Failed)"
+  },
+  {
+   "period": 3,
+   "clock": "0:32",
+   "team": "LAR",
+   "text": "Kyren Williams 7 Yd pass from Matthew Stafford (Brandon McManus Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "10:54",
+   "team": "DAL",
+   "text": "Dak Prescott 4 Yd Rush (Brandon Aubrey Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "5:13",
+   "team": "LAR",
+   "text": "Konata Mumpfield 3 Yd pass from Matthew Stafford (Brandon McManus Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "3:57",
+   "team": "DAL",
+   "text": "Brandon Aubrey 48 Yd Field Goal"
+  }
+ ]
+}

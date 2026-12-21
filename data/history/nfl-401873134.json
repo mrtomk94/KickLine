@@ -1,0 +1,156 @@
+{
+ "id": "nfl-401873134",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-20T18:00Z",
+ "home": {
+  "name": "Tampa Bay Buccaneers",
+  "abbr": "TB",
+  "teamId": "27",
+  "score": 20.0
+ },
+ "away": {
+  "name": "New Orleans Saints",
+  "abbr": "NO",
+  "teamId": "18",
+  "score": 32.0
+ },
+ "odds": {
+  "mlAway": "+243",
+  "mlAwayOpen": "+170",
+  "mlHome": "-298",
+  "mlHomeOpen": "-205",
+  "provider": "DraftKings",
+  "spread": "TB -6.5",
+  "spreadOpen": "TB -3.5",
+  "total": "43.5",
+  "totalOpen": "45.5"
+ },
+ "espnWinProb": {
+  "away": 22.8,
+  "home": 77.0
+ },
+ "teams": {
+  "away": {
+   "abbr": "NO",
+   "stats": {
+    "firstDowns": "18",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "7",
+    "firstDownsPenalty": "0",
+    "thirdDownEff": "7-15",
+    "fourthDownEff": "1-1",
+    "totalOffensivePlays": "65",
+    "totalYards": "346",
+    "yardsPerPlay": "5.3",
+    "totalDrives": "14",
+    "netPassingYards": "223",
+    "completionAttempts": "24/35",
+    "yardsPerPass": "5.7",
+    "interceptions": "1",
+    "sacksYardsLost": "4-18",
+    "rushingYards": "123",
+    "rushingAttempts": "26",
+    "yardsPerRushAttempt": "4.7",
+    "redZoneAttempts": "2-3",
+    "totalPenaltiesYards": "7-76",
+    "turnovers": "1",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "30:25"
+   }
+  },
+  "home": {
+   "abbr": "TB",
+   "stats": {
+    "firstDowns": "21",
+    "firstDownsPassing": "10",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "5-14",
+    "fourthDownEff": "1-2",
+    "totalOffensivePlays": "65",
+    "totalYards": "290",
+    "yardsPerPlay": "4.5",
+    "totalDrives": "12",
+    "netPassingYards": "151",
+    "completionAttempts": "17/34",
+    "yardsPerPass": "4.1",
+    "interceptions": "2",
+    "sacksYardsLost": "3-16",
+    "rushingYards": "139",
+    "rushingAttempts": "28",
+    "yardsPerRushAttempt": "5.0",
+    "redZoneAttempts": "2-5",
+    "totalPenaltiesYards": "4-25",
+    "turnovers": "5",
+    "fumblesLost": "3",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "29:35"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "4:06",
+   "team": "NO",
+   "text": "Charlie Smyth 27 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "13:34",
+   "team": "TB",
+   "text": "Sean Tucker 1 Yd Rush (Chase McLaughlin Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:25",
+   "team": "TB",
+   "text": "Chase McLaughlin 34 Yd Field Goal "
+  },
+  {
+   "period": 3,
+   "clock": "12:01",
+   "team": "NO",
+   "text": "Charlie Smyth 47 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "6:58",
+   "team": "TB",
+   "text": "Sean Tucker 1 Yd Rush (Chase McLaughlin Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "4:00",
+   "team": "NO",
+   "text": "Audric Estime 46 Yd Rush (Two-Point Run Conversion Failed)"
+  },
+  {
+   "period": 3,
+   "clock": "1:13",
+   "team": "NO",
+   "text": "Chris Olave 65 Yd pass from Spencer Rattler (Two-Point Pass Conversion Failed)"
+  },
+  {
+   "period": 3,
+   "clock": "0:06",
+   "team": "NO",
+   "text": "Travis Etienne Jr. 2 Yd Rush (Charlie Smyth Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "13:20",
+   "team": "TB",
+   "text": "Chase McLaughlin 50 Yd Field Goal "
+  },
+  {
+   "period": 4,
+   "clock": "1:46",
+   "team": "NO",
+   "text": "Audric Estime 2 Yd Rush (Charlie Smyth Kick)"
+  }
+ ]
+}
