@@ -1,0 +1,150 @@
+{
+ "id": "nfl-401873138",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-21T01:20Z",
+ "home": {
+  "name": "Minnesota Vikings",
+  "abbr": "MIN",
+  "teamId": "16",
+  "score": 24.0
+ },
+ "away": {
+  "name": "Detroit Lions",
+  "abbr": "DET",
+  "teamId": "8",
+  "score": 27.0
+ },
+ "odds": {
+  "mlAway": "+165",
+  "mlAwayOpen": "-125",
+  "mlHome": "-197",
+  "mlHomeOpen": "+105",
+  "provider": "DraftKings",
+  "spread": "MIN -4.5",
+  "spreadOpen": "DET -1.5",
+  "total": "46.5",
+  "totalOpen": "46.5"
+ },
+ "espnWinProb": {
+  "away": 49.1,
+  "home": 50.5
+ },
+ "teams": {
+  "away": {
+   "abbr": "DET",
+   "stats": {
+    "firstDowns": "14",
+    "firstDownsPassing": "8",
+    "firstDownsRushing": "4",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "6-14",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "56",
+    "totalYards": "293",
+    "yardsPerPlay": "5.2",
+    "totalDrives": "10",
+    "netPassingYards": "158",
+    "completionAttempts": "19/26",
+    "yardsPerPass": "5.9",
+    "interceptions": "0",
+    "sacksYardsLost": "1-9",
+    "rushingYards": "135",
+    "rushingAttempts": "29",
+    "yardsPerRushAttempt": "4.7",
+    "redZoneAttempts": "1-2",
+    "totalPenaltiesYards": "3-18",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "1",
+    "possessionTime": "29:26"
+   }
+  },
+  "home": {
+   "abbr": "MIN",
+   "stats": {
+    "firstDowns": "23",
+    "firstDownsPassing": "18",
+    "firstDownsRushing": "3",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "5-13",
+    "fourthDownEff": "1-1",
+    "totalOffensivePlays": "69",
+    "totalYards": "278",
+    "yardsPerPlay": "4.0",
+    "totalDrives": "11",
+    "netPassingYards": "202",
+    "completionAttempts": "35/44",
+    "yardsPerPass": "4.0",
+    "interceptions": "2",
+    "sacksYardsLost": "7-60",
+    "rushingYards": "76",
+    "rushingAttempts": "18",
+    "yardsPerRushAttempt": "4.2",
+    "redZoneAttempts": "2-2",
+    "totalPenaltiesYards": "4-40",
+    "turnovers": "2",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "30:34"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "8:27",
+   "team": "DET",
+   "text": "Jake Bates 36 Yd Field Goal "
+  },
+  {
+   "period": 1,
+   "clock": "3:27",
+   "team": "MIN",
+   "text": "Jordan Addison 28 Yd pass from Kirk Cousins (Will Reichard Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "13:36",
+   "team": "DET",
+   "text": "Jahmyr Gibbs 14 Yd Rush (Jake Bates Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:00",
+   "team": "MIN",
+   "text": "Will Reichard 49 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "10:54",
+   "team": "DET",
+   "text": "Jahmyr Gibbs 57 Yd Rush (Jake Bates Kick)"
+  },
+  {
+   "period": 3,
+   "clock": "2:16",
+   "team": "MIN",
+   "text": "Justin Jefferson 7 Yd pass from Kirk Cousins (Will Reichard Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "14:08",
+   "team": "DET",
+   "text": "D.J. Reed 32 Yd Interception Return (Jake Bates Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "6:51",
+   "team": "DET",
+   "text": "Jake Bates 53 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "2:04",
+   "team": "MIN",
+   "text": "T.J. Hockenson 1 Yd pass from Kirk Cousins (Will Reichard Kick)"
+  }
+ ]
+}
