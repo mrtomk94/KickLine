@@ -6,7 +6,8 @@
    "form": "WWLWW",
    "injuries": [
     "Jayden Quaintance (F) – Out, Knee",
-    "De'Aaron Fox (G) – Out, Hamstring"
+    "De'Aaron Fox (G) – Out, Hamstring",
+    "Keldon Johnson (F) – Out, Hamstring"
    ],
    "name": "San Antonio Spurs",
    "record": "25-6",
@@ -25,6 +26,7 @@
    "abbr": "NY",
    "form": "LLWWL",
    "injuries": [
+    "Landry Shamet (G) – Out, Calf",
     "Miles McBride (G) – Out, Groin",
     "Mohamed Diawara (F) – Out, Calf",
     "Jordan Clarkson (G) – Out, Foot"
@@ -50,9 +52,23 @@
      "pos": "G",
      "stale": false,
      "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Keldon Johnson",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
     }
    ],
    "home": [
+    {
+     "detail": "Calf",
+     "player": "Landry Shamet",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Groin",
      "player": "Miles McBride",
@@ -80,16 +96,16 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401909097",
   "market": "Moneyline",
   "news": [
-   "Fantasy adds, NBA bets to make for Tuesday: Murray-Boyles, McCain lead streamers",
-   "Stephen A.: Knicks spent too much time celebrating instead of preparing",
-   "Sources: LeBron James expected to remove backing from youth circuit"
+   "NBA owners unanimously approve Las Vegas expansion team",
+   "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
   ],
   "odds": {
    "mlAway": "-158",
    "mlAwayOpen": "+100",
    "mlHome": "+133",
    "mlHomeOpen": "-120",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "SA -3.5",
    "spreadOpen": "NY -1.5",
    "total": "214.5",
@@ -104,8 +120,155 @@
   "stars": 2,
   "start": "2026-12-25T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Madison Square Garden, New York"
+ },
+ "nba-401909098": {
+  "_lastPick": "BOS ML (-231)",
+  "away": {
+   "abbr": "MIA",
+   "form": "WWWLW",
+   "name": "Miami Heat",
+   "record": "20-9",
+   "short": "Heat",
+   "teamId": "14"
+  },
+  "confidence": 67,
+  "espnId": "401909098",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 28.8,
+   "home": 71.2
+  },
+  "home": {
+   "abbr": "BOS",
+   "form": "WWWWW",
+   "name": "Boston Celtics",
+   "record": "21-8",
+   "short": "Celtics",
+   "teamId": "2"
+  },
+  "id": "nba-401909098",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401909098",
+  "market": "Moneyline",
+  "news": [
+   "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
+   "Windy: Bucks facing brutal future after cap circumvention punishment"
+  ],
+  "odds": {
+   "mlAway": "+191",
+   "mlAwayOpen": "+164",
+   "mlHome": "-231",
+   "mlHomeOpen": "-198",
+   "provider": "DraftKings",
+   "spread": "BOS -6.5",
+   "spreadOpen": "BOS -5.5",
+   "total": "226.5",
+   "totalOpen": "229.5"
+  },
+  "pick": "BOS ML (-231)",
+  "reason": "BOS are about 67% no-vig at -231; ESPN's model has 71%. For: last-5 scoring margin: BOS +12.8, MIA +5.4. Capped at 2★: NBA capped by lessons.",
+  "risks": [],
+  "side": "home",
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 2,
+  "start": "2026-12-25T19:30Z",
+  "state": "pre",
+  "updatedAt": "2026-12-22T22:30:15Z",
+  "venue": "TD Garden, Boston"
+ },
+ "nba-401909099": {
+  "_lastPick": "LAL ML (-305)",
+  "away": {
+   "abbr": "PHI",
+   "form": "LWLLL",
+   "injuries": [
+    "LeBron James (F) – Out, Back",
+    "Joel Embiid (C) – Out, Ankle"
+   ],
+   "name": "Philadelphia 76ers",
+   "record": "19-10",
+   "short": "76ers",
+   "teamId": "20"
+  },
+  "confidence": 70,
+  "espnId": "401909099",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 30.4,
+   "home": 69.6
+  },
+  "home": {
+   "abbr": "LAL",
+   "form": "WWWWW",
+   "injuries": [],
+   "name": "Los Angeles Lakers",
+   "record": "23-6",
+   "short": "Lakers",
+   "teamId": "13"
+  },
+  "id": "nba-401909099",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Back",
+     "player": "LeBron James",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Joel Embiid",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Achilles",
+     "player": "Ariel Hukporti",
+     "pos": "C",
+     "stale": true,
+     "status": "Out"
+    }
+   ],
+   "home": []
+  },
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401909099",
+  "market": "Moneyline",
+  "news": [
+   "NBA owners unanimously approve Las Vegas expansion team",
+   "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
+  ],
+  "odds": {
+   "mlAway": "+248",
+   "mlAwayOpen": "+100",
+   "mlHome": "-305",
+   "mlHomeOpen": "-120",
+   "provider": "DraftKings",
+   "spread": "LAL -7.5",
+   "spreadOpen": "LAL -1.5",
+   "total": "226.5",
+   "totalOpen": "234.5"
+  },
+  "pick": "LAL ML (-305)",
+  "reason": "LAL are about 72% no-vig at -305; ESPN's model has 70%. For: line moved toward LAL (-120 → -305); form WWWWW vs LWLLL; last-5 scoring margin: LAL +7.0, PHI -15.0.",
+  "risks": [],
+  "side": "home",
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 2,
+  "start": "2026-12-25T22:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-22T22:30:15Z",
+  "venue": "crypto.com Arena, Los Angeles"
  },
  "nba-401910159": {
   "away": {
@@ -1339,19 +1502,19 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910169",
   "news": [
-   "Fantasy adds, NBA bets to make for Tuesday: Murray-Boyles, McCain lead streamers",
-   "Stephen A.: Knicks spent too much time celebrating instead of preparing",
-   "Sources: LeBron James expected to remove backing from youth circuit"
+   "NBA owners unanimously approve Las Vegas expansion team",
+   "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
   ],
   "odds": {
    "mlAway": "-101",
    "mlAwayOpen": "-114",
    "mlHome": "-117",
    "mlHomeOpen": "-104",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "WSH -1.5",
    "spreadOpen": "TOR -1.5",
-   "total": "222.5",
+   "total": "221.5",
    "totalOpen": "218.5"
   },
   "pick": "Pass",
@@ -1362,7 +1525,7 @@
   "stars": 1,
   "start": "2026-12-23T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Capital One Arena, Washington"
  },
  "nba-401910170": {
@@ -1457,30 +1620,30 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910170",
   "news": [
-   "Fantasy adds, NBA bets to make for Tuesday: Murray-Boyles, McCain lead streamers",
-   "Stephen A.: Knicks spent too much time celebrating instead of preparing",
-   "Sources: LeBron James expected to remove backing from youth circuit"
+   "NBA owners unanimously approve Las Vegas expansion team",
+   "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
   ],
   "odds": {
-   "mlAway": "+103",
+   "mlAway": "+100",
    "mlAwayOpen": "-140",
-   "mlHome": "-122",
+   "mlHome": "-118",
    "mlHomeOpen": "+118",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "OKC -1.5",
    "spreadOpen": "DET -2.5",
-   "total": "219.5",
+   "total": "218.5",
    "totalOpen": "217.5"
   },
   "pick": "Pass",
-  "reason": "OKC about 53% no-vig at -122; no edge worth a pick.",
+  "reason": "OKC about 52% no-vig at -118; no edge worth a pick.",
   "risks": [],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-23T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Paycom Center, Oklahoma City"
  },
  "nba-401910171": {
@@ -1488,9 +1651,9 @@
    "abbr": "DAL",
    "form": "WLWWW",
    "injuries": [
+    "Tarik Biberovic (F) – Out, Heel",
     "Jett Howard (G) – Out, Knee",
     "Sergio de Larrea (F) – Out, Knee",
-    "Tarik Biberovic (F) – Out, Heel",
     "Kyrie Irving (G) – Out, Knee"
    ],
    "name": "Dallas Mavericks",
@@ -1498,19 +1661,21 @@
    "short": "Mavericks",
    "teamId": "6"
   },
-  "confidence": 53,
+  "confidence": 52,
   "espnId": "401910171",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 40.8,
-   "home": 59.2
+   "away": 48.5,
+   "home": 51.5
   },
   "home": {
    "abbr": "GS",
    "form": "WLLLW",
    "injuries": [
-    "De'Anthony Melton (G) – Out, Knee"
+    "Al Horford (C) – Out, Back",
+    "Draymond Green (F) – Out, Abdomen",
+    "Stephen Curry (G) – Out, Elbow"
    ],
    "name": "Golden State Warriors",
    "record": "15-13",
@@ -1520,6 +1685,13 @@
   "id": "nba-401910171",
   "injuriesRaw": {
    "away": [
+    {
+     "detail": "Heel",
+     "player": "Tarik Biberovic",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Knee",
      "player": "Jett Howard",
@@ -1535,13 +1707,6 @@
      "status": "Out"
     },
     {
-     "detail": "Heel",
-     "player": "Tarik Biberovic",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
      "detail": "Knee",
      "player": "Kyrie Irving",
      "pos": "G",
@@ -1551,8 +1716,22 @@
    ],
    "home": [
     {
-     "detail": "Knee",
-     "player": "De'Anthony Melton",
+     "detail": "Back",
+     "player": "Al Horford",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Abdomen",
+     "player": "Draymond Green",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Elbow",
+     "player": "Stephen Curry",
      "pos": "G",
      "stale": false,
      "status": "Out"
@@ -1562,33 +1741,32 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910171",
   "news": [
-   "Fantasy adds, NBA bets to make for Tuesday: Murray-Boyles, McCain lead streamers",
-   "Stephen A.: Knicks spent too much time celebrating instead of preparing",
-   "Sources: LeBron James expected to remove backing from youth circuit"
+   "NBA owners unanimously approve Las Vegas expansion team",
+   "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
   ],
   "odds": {
-   "mlAway": "+125",
+   "mlAway": "-145",
    "mlAwayOpen": "+123",
-   "mlHome": "-149",
+   "mlHome": "+123",
    "mlHomeOpen": "-146",
-   "provider": "Draft Kings",
-   "spread": "GS -3.5",
+   "provider": "DraftKings",
+   "spread": "DAL -2.5",
    "spreadOpen": "GS -3.5",
-   "total": "227.5",
+   "total": "221.5",
    "totalOpen": "225.5"
   },
   "pick": "Pass",
-  "reason": "GS about 57% no-vig at -149; no edge worth a pick.",
+  "reason": "DAL about 57% no-vig at -145; no edge worth a pick.",
   "risks": [
-   "opponent in better form (WLWWW)",
-   "history stats favor the opponent"
+   "ESPN model only 48% vs market 57%"
   ],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-23T03:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Chase Center, San Francisco"
  },
  "nba-401910172": {
@@ -1623,42 +1801,128 @@
   "stars": 1,
   "start": "2026-12-24T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401910173": {
   "away": {
    "abbr": "CHA",
+   "form": "WLWWW",
+   "injuries": [
+    "Moussa Diabate (F) – Out, Concussion",
+    "Kon Knueppel (G) – Out, Hamstring"
+   ],
    "name": "Charlotte Hornets",
    "record": "10-18",
    "short": "Hornets",
    "teamId": "30"
   },
+  "confidence": 54,
   "espnId": "401910173",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 40.1,
+   "home": 59.9
+  },
   "home": {
    "abbr": "ORL",
+   "form": "WLWLW",
+   "injuries": [
+    "Paolo Banchero (F) – Out, Ankle",
+    "Franz Wagner (F) – Out, Ankle",
+    "Goga Bitadze (C) – Out, Pectoral",
+    "Noah Penda (F) – Out, Hamstring",
+    "Jonathan Isaac (F) – Out, Knee"
+   ],
    "name": "Orlando Magic",
    "record": "15-13",
    "short": "Magic",
    "teamId": "19"
   },
   "id": "nba-401910173",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Concussion",
+     "player": "Moussa Diabate",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Kon Knueppel",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Ankle",
+     "player": "Paolo Banchero",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Franz Wagner",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Pectoral",
+     "player": "Goga Bitadze",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Noah Penda",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Jonathan Isaac",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910173",
+  "news": [
+   "NBA owners unanimously approve Las Vegas expansion team",
+   "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "+115",
+   "mlAwayOpen": "+110",
+   "mlHome": "-136",
+   "mlHomeOpen": "-130",
+   "provider": "DraftKings",
+   "spread": "ORL -2.5",
+   "spreadOpen": "ORL -2.5",
+   "total": "206.5",
+   "totalOpen": "206.5"
   },
   "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "reason": "ORL about 55% no-vig at -136; no edge worth a pick.",
   "risks": [],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-24T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Kia Center, Orlando"
  },
  "nba-401910174": {
@@ -1693,7 +1957,7 @@
   "stars": 1,
   "start": "2026-12-24T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Capital One Arena, Washington"
  },
  "nba-401910175": {
@@ -1728,42 +1992,105 @@
   "stars": 1,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "TD Garden, Boston"
  },
  "nba-401910176": {
+  "_lastPick": "SA ML (-569)",
   "away": {
    "abbr": "SA",
+   "form": "WWLWW",
+   "injuries": [
+    "Jayden Quaintance (F) – Out, Knee",
+    "De'Aaron Fox (G) – Out, Hamstring",
+    "Keldon Johnson (F) – Out, Hamstring"
+   ],
    "name": "San Antonio Spurs",
    "record": "25-6",
    "short": "Spurs",
    "teamId": "24"
   },
+  "confidence": 80,
   "espnId": "401910176",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 84.8,
+   "home": 15.2
+  },
   "home": {
    "abbr": "BKN",
+   "form": "WWLLW",
+   "injuries": [],
    "name": "Brooklyn Nets",
    "record": "11-18",
    "short": "Nets",
    "teamId": "17"
   },
   "id": "nba-401910176",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Knee",
+     "player": "Jayden Quaintance",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "De'Aaron Fox",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Keldon Johnson",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Hamstring",
+     "player": "Nolan Traore",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910176",
+  "market": "Moneyline",
+  "news": [
+   "NBA owners unanimously approve Las Vegas expansion team",
+   "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "-569",
+   "mlAwayOpen": "-569",
+   "mlHome": "+426",
+   "mlHomeOpen": "+426",
+   "provider": "DraftKings",
+   "spread": "SA -11.5",
+   "spreadOpen": "SA -11.5",
+   "total": "218.5",
+   "totalOpen": "218.5"
   },
-  "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "pick": "SA ML (-569)",
+  "reason": "SA are about 82% no-vig at -569; ESPN's model has 85%.",
   "risks": [],
+  "side": "away",
   "slug": "nba",
   "sport": "nba",
-  "stars": 1,
+  "stars": 2,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Barclays Center, Brooklyn"
  },
  "nba-401910177": {
@@ -1798,7 +2125,7 @@
   "stars": 1,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Kaseya Center, Miami"
  },
  "nba-401910178": {
@@ -1833,42 +2160,106 @@
   "stars": 1,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Madison Square Garden, New York"
  },
  "nba-401910179": {
+  "_lastPick": "HOU ML (-203)",
   "away": {
    "abbr": "HOU",
+   "form": "LWWLL",
+   "injuries": [
+    "Jabari Smith Jr. (F) – Out, Ankle"
+   ],
    "name": "Houston Rockets",
    "record": "21-8",
    "short": "Rockets",
    "teamId": "10"
   },
+  "confidence": 63,
   "espnId": "401910179",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 65.9,
+   "home": 34.1
+  },
   "home": {
    "abbr": "PHI",
+   "form": "LWLLL",
+   "injuries": [
+    "LeBron James (F) – Out, Back",
+    "Joel Embiid (C) – Out, Ankle"
+   ],
    "name": "Philadelphia 76ers",
    "record": "19-10",
    "short": "76ers",
    "teamId": "20"
   },
   "id": "nba-401910179",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Ankle",
+     "player": "Jabari Smith Jr.",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Back",
+     "player": "LeBron James",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Joel Embiid",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Achilles",
+     "player": "Ariel Hukporti",
+     "pos": "C",
+     "stale": true,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910179",
+  "market": "Moneyline",
+  "news": [
+   "NBA owners unanimously approve Las Vegas expansion team",
+   "FAQ: Everything we know about Vegas and Seattle expansion, plus NBA's next steps",
+   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "-203",
+   "mlAwayOpen": "-180",
+   "mlHome": "+169",
+   "mlHomeOpen": "+151",
+   "provider": "DraftKings",
+   "spread": "HOU -5.5",
+   "spreadOpen": "HOU -4.5",
+   "total": "224.5",
+   "totalOpen": "226.5"
   },
-  "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "pick": "HOU ML (-203)",
+  "reason": "HOU are about 64% no-vig at -203; ESPN's model has 66%. For: last-5 scoring margin: PHI -15.0, HOU +4.4.",
   "risks": [],
+  "side": "away",
   "slug": "nba",
   "sport": "nba",
-  "stars": 1,
+  "stars": 2,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Xfinity Mobile Arena, Philadelphia"
  },
  "nba-401910180": {
@@ -1903,7 +2294,7 @@
   "stars": 1,
   "start": "2026-12-24T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "FedExForum, Memphis"
  },
  "nba-401910181": {
@@ -1938,7 +2329,7 @@
   "stars": 1,
   "start": "2026-12-24T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Fiserv Forum, Milwaukee"
  },
  "nba-401910182": {
@@ -1973,7 +2364,7 @@
   "stars": 1,
   "start": "2026-12-24T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "nba-401910183": {
@@ -2008,7 +2399,7 @@
   "stars": 1,
   "start": "2026-12-24T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Mortgage Matchup Center, Phoenix"
  },
  "nba-401910184": {
@@ -2043,7 +2434,7 @@
   "stars": 1,
   "start": "2026-12-24T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "crypto.com Arena, Los Angeles"
  },
  "nba-401910185": {
@@ -2078,7 +2469,7 @@
   "stars": 1,
   "start": "2026-12-24T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401910186": {
@@ -2113,75 +2504,15 @@
   "stars": 1,
   "start": "2026-12-24T03:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Intuit Dome, Inglewood"
- },
- "ncaaf-401874408": {
-  "_lastPick": "TXST ML (-535)",
-  "away": {
-   "abbr": "WMU",
-   "form": "LWWWL",
-   "name": "Western Michigan Broncos",
-   "record": "8-4",
-   "short": "W Michigan",
-   "teamId": "2711"
-  },
-  "confidence": 73,
-  "espnId": "401874408",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 30.2,
-   "home": 69.8
-  },
-  "home": {
-   "abbr": "TXST",
-   "form": "LWWWL",
-   "name": "Texas State Bobcats",
-   "record": "7-5",
-   "short": "Texas St",
-   "teamId": "326"
-  },
-  "id": "ncaaf-401874408",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401874408",
-  "market": "Moneyline",
-  "news": [
-   "Mario Cristobal expects Miami's Mark Fletcher Jr., Javian Mallory to play vs. Utah",
-   "Tracking the best available players planning to transfer",
-   "Wetzel: Does college sports need protecting? This year's CFP says otherwise"
-  ],
-  "odds": {
-   "mlAway": "+400",
-   "mlAwayOpen": "+245",
-   "mlHome": "-535",
-   "mlHomeOpen": "-305",
-   "provider": "DraftKings",
-   "spread": "TXST -14",
-   "spreadOpen": "TXST -7.5",
-   "total": "58.5",
-   "totalOpen": "55.5"
-  },
-  "pick": "TXST ML (-535)",
-  "reason": "TXST are about 81% no-vig at -535; ESPN's model has 70%. For: line moved toward TXST (-305 → -535).",
-  "risks": [
-   "ESPN model only 70% vs market 81%"
-  ],
-  "side": "home",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 2,
-  "start": "2026-12-21T19:30Z",
-  "state": "in",
-  "updatedAt": "2026-12-21T15:38:41Z",
-  "venue": "Albertsons Stadium, Boise"
  },
  "ncaaf-401874409": {
   "away": {
    "abbr": "DEL",
    "form": "LWWLW",
    "name": "Delaware Blue Hens",
-   "record": "6-6",
+   "record": "6-7",
    "short": "Delaware",
    "teamId": "48"
   },
@@ -2197,7 +2528,7 @@
    "abbr": "M-OH",
    "form": "WWWLW",
    "name": "Miami (OH) RedHawks",
-   "record": "8-4",
+   "record": "9-4",
    "short": "Miami OH",
    "teamId": "193"
   },
@@ -2230,7 +2561,7 @@
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-22T18:30Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-12-22T17:43:44Z",
   "venue": "Juan Ramón Loubriel Stadium, Bayamon"
  },
@@ -2290,7 +2621,7 @@
   "sport": "ncaaf",
   "stars": 2,
   "start": "2026-12-22T22:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-22T17:43:44Z",
   "venue": "Acrisure Bounce House, Orlando"
  },
@@ -2325,16 +2656,16 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874411",
   "market": "Moneyline",
   "news": [
-   "Missouri promotes QB coach Garrett Riley to offensive coordinator",
-   "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
-   "Memphis DL Xavier Miles dies after medical emergency at facility"
+   "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
+   "Who are the top players from every bowl game?",
+   "Delaware Blue Hens vs. Miami (OH) RedHawks: Full Highlights"
   ],
   "odds": {
    "mlAway": "+280",
    "mlAwayOpen": "+160",
    "mlHome": "-355",
    "mlHomeOpen": "-192",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "WASH -9.5",
    "spreadOpen": "WASH -4.5",
    "total": "47.5",
@@ -2351,7 +2682,7 @@
   "stars": 2,
   "start": "2026-12-23T01:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Independence Stadium, Shreveport"
  },
  "ncaaf-401874412": {
@@ -2383,19 +2714,19 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874412",
   "news": [
-   "Missouri promotes QB coach Garrett Riley to offensive coordinator",
-   "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
-   "Memphis DL Xavier Miles dies after medical emergency at facility"
+   "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
+   "Who are the top players from every bowl game?",
+   "Delaware Blue Hens vs. Miami (OH) RedHawks: Full Highlights"
   ],
   "odds": {
    "mlAway": "-162",
    "mlAwayOpen": "-105",
    "mlHome": "+136",
    "mlHomeOpen": "-115",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "UL -3",
    "spreadOpen": "JXST -1.5",
-   "total": "48.5",
+   "total": "49.5",
    "totalOpen": "51.5"
   },
   "pick": "Pass",
@@ -2408,7 +2739,7 @@
   "stars": 1,
   "start": "2026-12-23T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Caesars Superdome, New Orleans"
  },
  "ncaaf-401874413": {
@@ -2442,16 +2773,16 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874413",
   "market": "Moneyline",
   "news": [
-   "Missouri promotes QB coach Garrett Riley to offensive coordinator",
-   "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
-   "Memphis DL Xavier Miles dies after medical emergency at facility"
+   "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
+   "Who are the top players from every bowl game?",
+   "Delaware Blue Hens vs. Miami (OH) RedHawks: Full Highlights"
   ],
   "odds": {
    "mlAway": "+280",
    "mlAwayOpen": "+225",
    "mlHome": "-355",
    "mlHomeOpen": "-278",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "AF -10",
    "spreadOpen": "AFA -7.5",
    "total": "54.5",
@@ -2468,7 +2799,7 @@
   "stars": 2,
   "start": "2026-12-23T22:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Amon G. Carter Stadium, Fort Worth"
  },
  "ncaaf-401874414": {
@@ -2500,16 +2831,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874414",
   "news": [
-   "Missouri promotes QB coach Garrett Riley to offensive coordinator",
-   "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
-   "Memphis DL Xavier Miles dies after medical emergency at facility"
+   "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
+   "Who are the top players from every bowl game?",
+   "Delaware Blue Hens vs. Miami (OH) RedHawks: Full Highlights"
   ],
   "odds": {
    "mlAway": "-170",
    "mlAwayOpen": "-135",
    "mlHome": "+142",
    "mlHomeOpen": "+114",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "LIB -3.5",
    "spreadOpen": "LIB -2.5",
    "total": "43.5",
@@ -2525,7 +2856,7 @@
   "stars": 1,
   "start": "2026-12-24T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Ford Center At The Star, Frisco"
  },
  "ncaaf-401874415": {
@@ -2557,32 +2888,32 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874415",
   "news": [
-   "Missouri promotes QB coach Garrett Riley to offensive coordinator",
-   "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
-   "Memphis DL Xavier Miles dies after medical emergency at facility"
+   "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
+   "Who are the top players from every bowl game?",
+   "Delaware Blue Hens vs. Miami (OH) RedHawks: Full Highlights"
   ],
   "odds": {
-   "mlAway": "-125",
+   "mlAway": "-122",
    "mlAwayOpen": "-148",
-   "mlHome": "+105",
+   "mlHome": "+102",
    "mlHomeOpen": "+124",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "WYO -1.5",
    "spreadOpen": "WYO -2.5",
    "total": "46.5",
    "totalOpen": "45.5"
   },
   "pick": "Pass",
-  "reason": "WYO about 53% no-vig at -125; no edge worth a pick.",
+  "reason": "WYO about 53% no-vig at -122; no edge worth a pick.",
   "risks": [
-   "line drifted away (-148 → -125)"
+   "line drifted away (-148 → -122)"
   ],
   "slug": "college-football",
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-24T19:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "University Stadium (NM), Albuquerque"
  },
  "ncaaf-401874416": {
@@ -2614,19 +2945,19 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874416",
   "news": [
-   "Missouri promotes QB coach Garrett Riley to offensive coordinator",
-   "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
-   "Memphis DL Xavier Miles dies after medical emergency at facility"
+   "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
+   "Who are the top players from every bowl game?",
+   "Delaware Blue Hens vs. Miami (OH) RedHawks: Full Highlights"
   ],
   "odds": {
    "mlAway": "+120",
    "mlAwayOpen": "+114",
    "mlHome": "-142",
    "mlHomeOpen": "-135",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "UNLV -2.5",
    "spreadOpen": "UNLV -1.5",
-   "total": "51.5",
+   "total": "50.5",
    "totalOpen": "51.5"
   },
   "pick": "Pass",
@@ -2637,7 +2968,7 @@
   "stars": 1,
   "start": "2026-12-25T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Clarence T.C. Ching Athletics Complex, Honolulu"
  },
  "ncaaf-401915245": {
@@ -2649,7 +2980,7 @@
    "short": "Stanford",
    "teamId": "24"
   },
-  "confidence": 56,
+  "confidence": 55,
   "espnId": "401915245",
   "espnLeague": "college-football",
   "espnSport": "football",
@@ -2669,23 +3000,23 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401915245",
   "news": [
-   "Missouri promotes QB coach Garrett Riley to offensive coordinator",
-   "Texas A&M's Mario Craver latest Aggie to enter portal after 4-8 season",
-   "Memphis DL Xavier Miles dies after medical emergency at facility"
+   "Miami of Ohio uses potent running game to win Puerto Rico Bowl, 28-9 over Delaware",
+   "Who are the top players from every bowl game?",
+   "Delaware Blue Hens vs. Miami (OH) RedHawks: Full Highlights"
   ],
   "odds": {
-   "mlAway": "+105",
+   "mlAway": "-102",
    "mlAwayOpen": "+100",
-   "mlHome": "-125",
+   "mlHome": "-118",
    "mlHomeOpen": "-120",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "ORST -1.5",
    "spreadOpen": "ORST -1.5",
    "total": "64.5",
    "totalOpen": "65.5"
   },
   "pick": "Pass",
-  "reason": "ORST about 53% no-vig at -125; no edge worth a pick.",
+  "reason": "ORST about 52% no-vig at -118; no edge worth a pick.",
   "risks": [
    "opponent in better form (WWWLW)"
   ],
@@ -2694,7 +3025,7 @@
   "stars": 1,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Snapdragon Stadium, San Diego"
  },
  "nfl-401873139": {
@@ -2798,13 +3129,13 @@
   "venue": "Arrowhead Stadium, Kansas City"
  },
  "nfl-401873140": {
-  "_lastPick": "HOU ML (-354)",
+  "_lastPick": "HOU ML (-362)",
   "away": {
    "abbr": "HOU",
    "form": "LLLWW",
    "injuries": [
-    "Marlin Klein (TE) – Out, Concussion",
-    "Dominique Robinson (DE) – Injured Reserve, Knee"
+    "Dylan Horton (DE) – Injured Reserve, Achilles",
+    "Ed Ingram (G) – Doubtful, Ankle"
    ],
    "name": "Houston Texans",
    "record": "5-9",
@@ -2822,9 +3153,7 @@
   "home": {
    "abbr": "PHI",
    "form": "LLLWW",
-   "injuries": [
-    "Darius Cooper (WR) – Out, Knee"
-   ],
+   "injuries": [],
    "name": "Philadelphia Eagles",
    "record": "4-10",
    "short": "Eagles",
@@ -2834,51 +3163,43 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Concussion",
-     "player": "Marlin Klein",
-     "pos": "TE",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Dominique Robinson",
+     "detail": "Achilles",
+     "player": "Dylan Horton",
      "pos": "DE",
      "stale": false,
      "status": "Injured Reserve"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Ed Ingram",
+     "pos": "G",
+     "stale": false,
+     "status": "Doubtful"
     }
    ],
-   "home": [
-    {
-     "detail": "Knee",
-     "player": "Darius Cooper",
-     "pos": "WR",
-     "stale": false,
-     "status": "Out"
-    }
-   ]
+   "home": []
   },
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873140",
   "market": "Moneyline",
   "news": [
-   "Fantasy football rankings Week 16: PPR and superflex",
-   "Fantasy football consistency ratings: 2024 to 2026",
-   "Fantasy football consistency ratings for 2026"
+   "Titans induct Chris Johnson into Ring of Honor in private ceremony at his home",
+   "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
+   "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74"
   ],
   "odds": {
-   "mlAway": "-354",
+   "mlAway": "-362",
    "mlAwayOpen": "+114",
-   "mlHome": "+284",
+   "mlHome": "+289",
    "mlHomeOpen": "-135",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "HOU -7",
    "spreadOpen": "PHI -2.5",
    "total": "36.5",
    "totalOpen": "41.5"
   },
-  "pick": "HOU ML (-354)",
-  "reason": "HOU are about 75% no-vig at -354; ESPN's model has 74%. For: line moved toward HOU (+114 → -354); last-5 scoring margin: PHI -6.4, HOU +2.8.",
+  "pick": "HOU ML (-362)",
+  "reason": "HOU are about 75% no-vig at -362; ESPN's model has 74%. For: line moved toward HOU (+114 → -362); last-5 scoring margin: PHI -6.4, HOU +2.8.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2886,113 +3207,190 @@
   "stars": 3,
   "start": "2026-12-25T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T17:43:44Z",
+  "updatedAt": "2026-12-22T22:30:15Z",
   "venue": "Lincoln Financial Field, Philadelphia"
  },
- "soccer-401879202": {
+ "nfl-401873141": {
+  "_lastPick": "CHI ML (-184)",
   "away": {
-   "abbr": "AVL",
-   "form": "WDDWD",
-   "name": "Aston Villa",
-   "record": "6-7-3",
-   "short": "Aston Villa",
-   "teamId": "362"
+   "abbr": "GB",
+   "form": "WLWLL",
+   "injuries": [
+    "Brandon Cisse (CB) – Doubtful, Ankle"
+   ],
+   "name": "Green Bay Packers",
+   "record": "8-6",
+   "short": "Packers",
+   "teamId": "9"
   },
-  "confidence": 43,
-  "espnId": "401879202",
-  "espnLeague": "eng.1",
-  "espnSport": "soccer",
+  "confidence": 59,
+  "espnId": "401873141",
+  "espnLeague": "nfl",
+  "espnSport": "football",
+  "espnWinProb": {
+   "away": 39.1,
+   "home": 60.6
+  },
   "home": {
-   "abbr": "CHE",
-   "form": "DWWLL",
-   "name": "Chelsea",
-   "record": "7-2-7",
-   "short": "Chelsea",
-   "teamId": "363"
+   "abbr": "CHI",
+   "form": "LWWWW",
+   "injuries": [
+    "Zavier Scott (RB) – Injured Reserve, Wrist"
+   ],
+   "name": "Chicago Bears",
+   "record": "11-3",
+   "short": "Bears",
+   "teamId": "3"
   },
-  "id": "soccer-401879202",
-  "league": "Premier League",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401879202",
+  "id": "nfl-401873141",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Ankle",
+     "player": "Brandon Cisse",
+     "pos": "CB",
+     "stale": false,
+     "status": "Doubtful"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Wrist",
+     "player": "Zavier Scott",
+     "pos": "RB",
+     "stale": false,
+     "status": "Injured Reserve"
+    }
+   ]
+  },
+  "league": "NFL",
+  "link": "https://www.espn.com/nfl/game/_/gameId/401873141",
+  "market": "Moneyline",
   "news": [
-   "Man United's Arsenal loss leaves them bottom, but they can get out of this mess",
-   "Enzo Maresca insists Rayan Cherki and Enzo Fernández can play in same team",
-   "Liverpool's Milos Kerkez hits back at social media critics: 'I don't need that stuff'"
+   "Titans induct Chris Johnson into Ring of Honor in private ceremony at his home",
+   "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
+   "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74"
   ],
   "odds": {
-   "mlAway": "+240",
-   "mlAwayOpen": "+250",
-   "mlDraw": "+275",
-   "mlHome": "+105",
-   "mlHomeOpen": "-105",
+   "mlAway": "+154",
+   "mlAwayOpen": "-102",
+   "mlHome": "-184",
+   "mlHomeOpen": "-120",
    "provider": "DraftKings",
-   "spread": "CHE +105",
-   "spreadOpen": "CHE -0.5",
-   "total": "2.5",
-   "totalOpen": "3.5"
+   "spread": "CHI -3.5",
+   "spreadOpen": "CHI -1.5",
+   "total": "48.5",
+   "totalOpen": "47.5"
   },
-  "pick": "Pass",
-  "reason": "Chelsea about 47% no-vig at +105; no edge worth a pick.",
-  "risks": [
-   "history stats favor the opponent"
-  ],
-  "slug": "eng.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-12-21T20:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-21T15:38:41Z",
-  "venue": "Stamford Bridge, London"
+  "pick": "CHI ML (-184)",
+  "reason": "CHI are about 62% no-vig at -184; ESPN's model has 61%. For: line moved toward CHI (-120 → -184).",
+  "risks": [],
+  "side": "home",
+  "slug": "nfl",
+  "sport": "nfl",
+  "stars": 2,
+  "start": "2026-12-25T18:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-22T22:30:15Z",
+  "venue": "Soldier Field, Chicago"
  },
- "soccer-401882765": {
+ "nfl-401873142": {
+  "_lastPick": "BUF ML (-183)",
   "away": {
-   "abbr": "BET",
-   "form": "WDDWW",
-   "name": "Real Betis",
-   "record": "9-4-4",
-   "short": "Betis",
-   "teamId": "244"
+   "abbr": "BUF",
+   "form": "WWLWW",
+   "injuries": [
+    "Joshua Palmer (WR) – Injured Reserve, Hamstring",
+    "Dee Alford (CB) – Injured Reserve, Forearm"
+   ],
+   "name": "Buffalo Bills",
+   "record": "12-2",
+   "short": "Bills",
+   "teamId": "2"
   },
-  "confidence": 47,
-  "espnId": "401882765",
-  "espnLeague": "esp.1",
-  "espnSport": "soccer",
+  "confidence": 58,
+  "espnId": "401873142",
+  "espnLeague": "nfl",
+  "espnSport": "football",
+  "espnWinProb": {
+   "away": 59.4,
+   "home": 40.3
+  },
   "home": {
-   "abbr": "ATH",
-   "form": "WDWDW",
-   "name": "Athletic Club",
-   "record": "7-6-4",
-   "short": "Athletic",
-   "teamId": "93"
+   "abbr": "DEN",
+   "form": "WWWLW",
+   "injuries": [
+    "Caleb Lohner (TE) – Injured Reserve, Foot"
+   ],
+   "name": "Denver Broncos",
+   "record": "11-3",
+   "short": "Broncos",
+   "teamId": "7"
   },
-  "id": "soccer-401882765",
-  "league": "LaLiga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401882765",
+  "id": "nfl-401873142",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Hamstring",
+     "player": "Joshua Palmer",
+     "pos": "WR",
+     "stale": false,
+     "status": "Injured Reserve"
+    },
+    {
+     "detail": "Forearm",
+     "player": "Dee Alford",
+     "pos": "CB",
+     "stale": false,
+     "status": "Injured Reserve"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Foot",
+     "player": "Caleb Lohner",
+     "pos": "TE",
+     "stale": false,
+     "status": "Injured Reserve"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Sai'vion Jones",
+     "pos": "DE",
+     "stale": true,
+     "status": "Injured Reserve"
+    }
+   ]
+  },
+  "league": "NFL",
+  "link": "https://www.espn.com/nfl/game/_/gameId/401873142",
+  "market": "Moneyline",
   "news": [
-   "LaLiga 2026-27 midseason awards: José Mourinho, Lamine Yamal among winners",
-   "Mourinho defends Vini Jr. benching as Mbappé brace lifts Real Madrid",
-   "Mbappé scores twice as Real Madrid top Deportivo to keep pace with Barcelona"
+   "Titans induct Chris Johnson into Ring of Honor in private ceremony at his home",
+   "Taylor defends leaving Bengals starters in blowout despite RB Brown's injury",
+   "Annabel Bowlen, wife of late Broncos owner Pat, dies at 74"
   ],
   "odds": {
-   "mlAway": "+270",
-   "mlAwayOpen": "+235",
-   "mlDraw": "+285",
-   "mlHome": "-110",
+   "mlAway": "-183",
+   "mlAwayOpen": "-125",
+   "mlHome": "+153",
    "mlHomeOpen": "+105",
    "provider": "DraftKings",
-   "spread": "ATH -110",
-   "spreadOpen": "ATH -0.5",
-   "total": "3.5",
-   "totalOpen": "2.5"
+   "spread": "BUF -3",
+   "spreadOpen": "BUF -1.5",
+   "total": "52.5",
+   "totalOpen": "46.5"
   },
-  "pick": "Pass",
-  "reason": "Athletic about 50% no-vig at -110; no edge worth a pick.",
+  "pick": "BUF ML (-183)",
+  "reason": "BUF are about 62% no-vig at -183; ESPN's model has 59%. For: line moved toward BUF (-125 → -183).",
   "risks": [],
-  "slug": "esp.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-12-21T20:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-21T15:38:41Z",
-  "venue": "San Mamés, Bilbao"
+  "side": "away",
+  "slug": "nfl",
+  "sport": "nfl",
+  "stars": 2,
+  "start": "2026-12-25T21:30Z",
+  "state": "pre",
+  "updatedAt": "2026-12-22T22:30:15Z",
+  "venue": "Empower Field at Mile High, Denver"
  }
 }
