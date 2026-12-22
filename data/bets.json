@@ -13428,5 +13428,123 @@
   "status": "loss",
   "toReturn": 58.2,
   "week": "2026-12-21"
+ },
+ "b-20261222-1743-p3": {
+  "decimal": 2.045,
+  "kind": "parlay",
+  "label": "3-leg parlay +104",
+  "legs": [
+   {
+    "confidence": 73,
+    "gameId": "nfl-401873140",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "HOU @ PHI",
+    "pick": "HOU ML (-354)",
+    "price": "-354",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-25T01:15Z"
+   },
+   {
+    "confidence": 72,
+    "gameId": "ncaaf-401874410",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "TOL @ GASO",
+    "pick": "GASO ML (-410)",
+    "price": "-410",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-22T22:00Z"
+   },
+   {
+    "confidence": 67,
+    "gameId": "ncaaf-401874411",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "ASU @ WASH",
+    "pick": "WASH ML (-355)",
+    "price": "-355",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-23T01:30Z"
+   }
+  ],
+  "odds": "+104",
+  "placedAt": "2026-12-22T17:43:44Z",
+  "reason": "Legs: HOU ML (-354), GASO ML (-410), WASH ML (-355)",
+  "ref": "20261222-1743-3",
+  "size": 3,
+  "stake": 30,
+  "start": "2026-12-22T22:00Z",
+  "status": "open",
+  "toReturn": 61.35,
+  "week": "2026-12-21"
+ },
+ "b-20261222-1743-p4": {
+  "decimal": 2.621,
+  "kind": "parlay",
+  "label": "4-leg parlay +162",
+  "legs": [
+   {
+    "confidence": 73,
+    "gameId": "nfl-401873140",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "HOU @ PHI",
+    "pick": "HOU ML (-354)",
+    "price": "-354",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-25T01:15Z"
+   },
+   {
+    "confidence": 72,
+    "gameId": "ncaaf-401874410",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "TOL @ GASO",
+    "pick": "GASO ML (-410)",
+    "price": "-410",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-22T22:00Z"
+   },
+   {
+    "confidence": 67,
+    "gameId": "ncaaf-401874411",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "ASU @ WASH",
+    "pick": "WASH ML (-355)",
+    "price": "-355",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-23T01:30Z"
+   },
+   {
+    "confidence": 62,
+    "gameId": "ncaaf-401874413",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "UTSA @ AFA",
+    "pick": "AFA ML (-355)",
+    "price": "-355",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-23T22:30Z"
+   }
+  ],
+  "odds": "+162",
+  "placedAt": "2026-12-22T17:43:44Z",
+  "reason": "Legs: HOU ML (-354), GASO ML (-410), WASH ML (-355), AFA ML (-355)",
+  "ref": "20261222-1743-4",
+  "size": 4,
+  "stake": 20,
+  "start": "2026-12-22T22:00Z",
+  "status": "open",
+  "toReturn": 52.42,
+  "week": "2026-12-21"
  }
 }
