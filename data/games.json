@@ -1149,106 +1149,346 @@
  "nba-401910169": {
   "away": {
    "abbr": "TOR",
+   "form": "WWLLL",
+   "injuries": [
+    "Trayce Jackson-Davis (F) – Out, Ankle",
+    "Scottie Barnes (F) – Out, Knee",
+    "Kawhi Leonard (F) – Out, Knee"
+   ],
    "name": "Toronto Raptors",
    "record": "12-16",
    "short": "Raptors",
    "teamId": "28"
   },
+  "confidence": 48,
   "espnId": "401910169",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 49.8,
+   "home": 50.2
+  },
   "home": {
    "abbr": "WSH",
+   "form": "LWLLL",
+   "injuries": [
+    "Tristan Vukcevic (F) – Out, Hip"
+   ],
    "name": "Washington Wizards",
    "record": "10-19",
    "short": "Wizards",
    "teamId": "27"
   },
   "id": "nba-401910169",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Ankle",
+     "player": "Trayce Jackson-Davis",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Scottie Barnes",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Kawhi Leonard",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Hip",
+     "player": "Tristan Vukcevic",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Foot",
+     "player": "Justin Champagnie",
+     "pos": "F",
+     "stale": true,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Jamir Watkins",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910169",
+  "news": [
+   "Los Angeles plays Denver, looks for 6th straight win",
+   "Philadelphia faces Houston in non-conference matchup",
+   "Powell leads Chicago against Miami after 40-point showing"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "-105",
+   "mlAwayOpen": "-114",
+   "mlHome": "-112",
+   "mlHomeOpen": "-104",
+   "provider": "DraftKings",
+   "spread": "WSH -1.5",
+   "spreadOpen": "TOR -1.5",
+   "total": "221.5",
+   "totalOpen": "218.5"
   },
   "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "reason": "WSH about 51% no-vig at -112; no edge worth a pick.",
   "risks": [],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-23T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Capital One Arena, Washington"
  },
  "nba-401910170": {
   "away": {
    "abbr": "DET",
+   "form": "LWLLL",
+   "injuries": [
+    "Jalen Duren (C) – Out, Hamstring",
+    "Cade Cunningham (G) – Out, Knee"
+   ],
    "name": "Detroit Pistons",
    "record": "16-12",
    "short": "Pistons",
    "teamId": "8"
   },
+  "confidence": 52,
   "espnId": "401910170",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 48.2,
+   "home": 51.8
+  },
   "home": {
    "abbr": "OKC",
+   "form": "WLWWW",
+   "injuries": [
+    "Alex Caruso (G) – Out, Ankle",
+    "Ajay Mitchell (G) – Out, Knee"
+   ],
    "name": "Oklahoma City Thunder",
    "record": "15-13",
    "short": "Thunder",
    "teamId": "25"
   },
   "id": "nba-401910170",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Hamstring",
+     "player": "Jalen Duren",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Cade Cunningham",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Taurean Prince",
+     "pos": "F",
+     "stale": true,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Ankle",
+     "player": "Alex Caruso",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Ajay Mitchell",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Leg",
+     "player": "Jalen Williams",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Thomas Sorber",
+     "pos": "C",
+     "stale": true,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910170",
+  "news": [
+   "Los Angeles plays Denver, looks for 6th straight win",
+   "Philadelphia faces Houston in non-conference matchup",
+   "Powell leads Chicago against Miami after 40-point showing"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "+111",
+   "mlAwayOpen": "-140",
+   "mlHome": "-131",
+   "mlHomeOpen": "+118",
+   "provider": "DraftKings",
+   "spread": "OKC -2.5",
+   "spreadOpen": "DET -2.5",
+   "total": "218.5",
+   "totalOpen": "217.5"
   },
   "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "reason": "OKC about 54% no-vig at -131; no edge worth a pick.",
   "risks": [],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-23T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Paycom Center, Oklahoma City"
  },
  "nba-401910171": {
   "away": {
    "abbr": "DAL",
+   "form": "WLWWW",
+   "injuries": [
+    "Jett Howard (G) – Out, Knee",
+    "Sergio de Larrea (F) – Out, Knee",
+    "Tarik Biberovic (F) – Out, Heel",
+    "Kyrie Irving (G) – Out, Knee"
+   ],
    "name": "Dallas Mavericks",
    "record": "16-11",
    "short": "Mavericks",
    "teamId": "6"
   },
+  "confidence": 54,
   "espnId": "401910171",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 40.8,
+   "home": 59.2
+  },
   "home": {
    "abbr": "GS",
+   "form": "WLLLW",
+   "injuries": [
+    "De'Anthony Melton (G) – Out, Knee",
+    "Moses Moody (G) – Out, Knee"
+   ],
    "name": "Golden State Warriors",
    "record": "15-13",
    "short": "Warriors",
    "teamId": "9"
   },
   "id": "nba-401910171",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Knee",
+     "player": "Jett Howard",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Sergio de Larrea",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Heel",
+     "player": "Tarik Biberovic",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Kyrie Irving",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Knee",
+     "player": "De'Anthony Melton",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Moses Moody",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910171",
+  "news": [
+   "Los Angeles plays Denver, looks for 6th straight win",
+   "Philadelphia faces Houston in non-conference matchup",
+   "Powell leads Chicago against Miami after 40-point showing"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "+130",
+   "mlAwayOpen": "+123",
+   "mlHome": "-155",
+   "mlHomeOpen": "-146",
+   "provider": "DraftKings",
+   "spread": "GS -3.5",
+   "spreadOpen": "GS -3.5",
+   "total": "227.5",
+   "totalOpen": "225.5"
   },
   "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
-  "risks": [],
+  "reason": "GS about 58% no-vig at -155; no edge worth a pick.",
+  "risks": [
+   "opponent in better form (WLWWW)",
+   "history stats favor the opponent"
+  ],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-23T03:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Chase Center, San Francisco"
  },
  "nba-401910172": {
@@ -1283,7 +1523,7 @@
   "stars": 1,
   "start": "2026-12-24T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401910173": {
@@ -1318,7 +1558,7 @@
   "stars": 1,
   "start": "2026-12-24T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Kia Center, Orlando"
  },
  "nba-401910174": {
@@ -1353,7 +1593,7 @@
   "stars": 1,
   "start": "2026-12-24T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Capital One Arena, Washington"
  },
  "nba-401910175": {
@@ -1388,7 +1628,7 @@
   "stars": 1,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "TD Garden, Boston"
  },
  "nba-401910176": {
@@ -1423,7 +1663,7 @@
   "stars": 1,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Barclays Center, Brooklyn"
  },
  "nba-401910177": {
@@ -1458,7 +1698,7 @@
   "stars": 1,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Kaseya Center, Miami"
  },
  "nba-401910178": {
@@ -1493,7 +1733,7 @@
   "stars": 1,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Madison Square Garden, New York"
  },
  "nba-401910179": {
@@ -1528,7 +1768,7 @@
   "stars": 1,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Xfinity Mobile Arena, Philadelphia"
  },
  "nba-401910180": {
@@ -1563,14 +1803,14 @@
   "stars": 1,
   "start": "2026-12-24T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "FedExForum, Memphis"
  },
  "nba-401910181": {
   "away": {
    "abbr": "MIN",
    "name": "Minnesota Timberwolves",
-   "record": "20-9",
+   "record": "20-10",
    "short": "Timberwolves",
    "teamId": "16"
   },
@@ -1598,7 +1838,7 @@
   "stars": 1,
   "start": "2026-12-24T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Fiserv Forum, Milwaukee"
  },
  "nba-401910182": {
@@ -1633,14 +1873,14 @@
   "stars": 1,
   "start": "2026-12-24T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "nba-401910183": {
   "away": {
    "abbr": "IND",
    "name": "Indiana Pacers",
-   "record": "12-16",
+   "record": "12-17",
    "short": "Pacers",
    "teamId": "11"
   },
@@ -1650,7 +1890,7 @@
   "home": {
    "abbr": "PHX",
    "name": "Phoenix Suns",
-   "record": "14-14",
+   "record": "15-14",
    "short": "Suns",
    "teamId": "21"
   },
@@ -1668,14 +1908,14 @@
   "stars": 1,
   "start": "2026-12-24T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Mortgage Matchup Center, Phoenix"
  },
  "nba-401910184": {
   "away": {
    "abbr": "DEN",
    "name": "Denver Nuggets",
-   "record": "14-12",
+   "record": "15-12",
    "short": "Nuggets",
    "teamId": "7"
   },
@@ -1685,7 +1925,7 @@
   "home": {
    "abbr": "LAL",
    "name": "Los Angeles Lakers",
-   "record": "22-6",
+   "record": "23-6",
    "short": "Lakers",
    "teamId": "13"
   },
@@ -1703,7 +1943,7 @@
   "stars": 1,
   "start": "2026-12-24T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "crypto.com Arena, Los Angeles"
  },
  "nba-401910185": {
@@ -1738,7 +1978,7 @@
   "stars": 1,
   "start": "2026-12-24T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401910186": {
@@ -1755,7 +1995,7 @@
   "home": {
    "abbr": "LAC",
    "name": "LA Clippers",
-   "record": "5-22",
+   "record": "5-23",
    "short": "Clippers",
    "teamId": "12"
   },
@@ -1773,7 +2013,7 @@
   "stars": 1,
   "start": "2026-12-24T03:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Intuit Dome, Inglewood"
  },
  "ncaaf-401874407": {
@@ -1925,25 +2165,25 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874409",
   "news": [
+   "Sources: QB Kamden Lopati released from Michigan paperwork, will sign with Utah",
    "Six fits for Michigan QB Bryce Underwood in transfer portal",
-   "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "Burgess runs for 174 yards and 4 TDs as Texas State routs WMU 65-17 in Famous Idaho Potato Bowl"
+   "Texas State drops 65 points on Western Michigan in Potato Bowl rout"
   ],
   "odds": {
-   "mlAway": "-130",
+   "mlAway": "-135",
    "mlAwayOpen": "+105",
-   "mlHome": "+110",
+   "mlHome": "+114",
    "mlHomeOpen": "-125",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "DEL -2.5",
    "spreadOpen": "M-OH -2.5",
-   "total": "55.5",
+   "total": "56.5",
    "totalOpen": "55.5"
   },
   "pick": "Pass",
-  "reason": "DEL about 54% no-vig at -130; no edge worth a pick.",
+  "reason": "DEL about 55% no-vig at -135; no edge worth a pick.",
   "risks": [
-   "ESPN model only 45% vs market 54%",
+   "ESPN model only 45% vs market 55%",
    "history stats favor the opponent"
   ],
   "slug": "college-football",
@@ -1951,7 +2191,7 @@
   "stars": 1,
   "start": "2026-12-22T18:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Juan Ramón Loubriel Stadium, Bayamon"
  },
  "ncaaf-401874410": {
@@ -1969,8 +2209,8 @@
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 31.7,
-   "home": 68.3
+   "away": 30.8,
+   "home": 69.2
   },
   "home": {
    "abbr": "GASO",
@@ -1985,25 +2225,25 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874410",
   "market": "Moneyline",
   "news": [
+   "Sources: QB Kamden Lopati released from Michigan paperwork, will sign with Utah",
    "Six fits for Michigan QB Bryce Underwood in transfer portal",
-   "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "Burgess runs for 174 yards and 4 TDs as Texas State routs WMU 65-17 in Famous Idaho Potato Bowl"
+   "Texas State drops 65 points on Western Michigan in Potato Bowl rout"
   ],
   "odds": {
    "mlAway": "+320",
    "mlAwayOpen": "+225",
    "mlHome": "-410",
    "mlHomeOpen": "-278",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "GASO -10.5",
    "spreadOpen": "GASO -7.5",
    "total": "52.5",
    "totalOpen": "51.5"
   },
   "pick": "GASO ML (-410)",
-  "reason": "GASO are about 77% no-vig at -410; ESPN's model has 68%. For: line moved toward GASO (-278 → -410); last-5 scoring margin: GASO +29.2, TOL +11.8.",
+  "reason": "GASO are about 77% no-vig at -410; ESPN's model has 69%. For: line moved toward GASO (-278 → -410); last-5 scoring margin: GASO +29.2, TOL +11.8.",
   "risks": [
-   "ESPN model only 68% vs market 77%"
+   "ESPN model only 69% vs market 77%"
   ],
   "side": "home",
   "slug": "college-football",
@@ -2011,7 +2251,7 @@
   "stars": 2,
   "start": "2026-12-22T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Acrisure Bounce House, Orlando"
  },
  "ncaaf-401874411": {
@@ -2029,8 +2269,8 @@
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 38.0,
-   "home": 62.0
+   "away": 37.9,
+   "home": 62.1
   },
   "home": {
    "abbr": "WASH",
@@ -2045,16 +2285,16 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874411",
   "market": "Moneyline",
   "news": [
+   "Sources: QB Kamden Lopati released from Michigan paperwork, will sign with Utah",
    "Six fits for Michigan QB Bryce Underwood in transfer portal",
-   "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "Burgess runs for 174 yards and 4 TDs as Texas State routs WMU 65-17 in Famous Idaho Potato Bowl"
+   "Texas State drops 65 points on Western Michigan in Potato Bowl rout"
   ],
   "odds": {
    "mlAway": "+280",
    "mlAwayOpen": "+160",
    "mlHome": "-355",
    "mlHomeOpen": "-192",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "WASH -9.5",
    "spreadOpen": "WASH -4.5",
    "total": "49.5",
@@ -2071,7 +2311,7 @@
   "stars": 2,
   "start": "2026-12-23T01:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Independence Stadium, Shreveport"
  },
  "ncaaf-401874412": {
@@ -2083,13 +2323,13 @@
    "short": "Louisiana",
    "teamId": "309"
   },
-  "confidence": 53,
+  "confidence": 54,
   "espnId": "401874412",
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 51.9,
-   "home": 48.1
+   "away": 52.8,
+   "home": 47.2
   },
   "home": {
    "abbr": "JXST",
@@ -2103,16 +2343,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874412",
   "news": [
+   "Sources: QB Kamden Lopati released from Michigan paperwork, will sign with Utah",
    "Six fits for Michigan QB Bryce Underwood in transfer portal",
-   "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "Burgess runs for 174 yards and 4 TDs as Texas State routs WMU 65-17 in Famous Idaho Potato Bowl"
+   "Texas State drops 65 points on Western Michigan in Potato Bowl rout"
   ],
   "odds": {
    "mlAway": "-162",
    "mlAwayOpen": "-105",
    "mlHome": "+136",
    "mlHomeOpen": "-115",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "UL -3",
    "spreadOpen": "JXST -1.5",
    "total": "49.5",
@@ -2121,14 +2361,14 @@
   "pick": "Pass",
   "reason": "UL about 59% no-vig at -162; no edge worth a pick.",
   "risks": [
-   "ESPN model only 52% vs market 59%"
+   "ESPN model only 53% vs market 59%"
   ],
   "slug": "college-football",
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-23T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Caesars Superdome, New Orleans"
  },
  "ncaaf-401874413": {
@@ -2146,8 +2386,8 @@
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 49.4,
-   "home": 50.6
+   "away": 50.0,
+   "home": 50.0
   },
   "home": {
    "abbr": "AFA",
@@ -2162,25 +2402,25 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874413",
   "market": "Moneyline",
   "news": [
+   "Sources: QB Kamden Lopati released from Michigan paperwork, will sign with Utah",
    "Six fits for Michigan QB Bryce Underwood in transfer portal",
-   "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "Burgess runs for 174 yards and 4 TDs as Texas State routs WMU 65-17 in Famous Idaho Potato Bowl"
+   "Texas State drops 65 points on Western Michigan in Potato Bowl rout"
   ],
   "odds": {
    "mlAway": "+280",
    "mlAwayOpen": "+225",
    "mlHome": "-355",
    "mlHomeOpen": "-278",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "AF -10",
    "spreadOpen": "AFA -7.5",
    "total": "54.5",
    "totalOpen": "53.5"
   },
   "pick": "AFA ML (-355)",
-  "reason": "AFA are about 75% no-vig at -355; ESPN's model has 51%. For: line moved toward AFA (-278 → -355).",
+  "reason": "AFA are about 75% no-vig at -355; ESPN's model has 50%. For: line moved toward AFA (-278 → -355).",
   "risks": [
-   "ESPN model only 51% vs market 75%"
+   "ESPN model only 50% vs market 75%"
   ],
   "side": "home",
   "slug": "college-football",
@@ -2188,7 +2428,7 @@
   "stars": 2,
   "start": "2026-12-23T22:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Amon G. Carter Stadium, Fort Worth"
  },
  "ncaaf-401874414": {
@@ -2205,8 +2445,8 @@
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 42.3,
-   "home": 57.7
+   "away": 41.9,
+   "home": 58.1
   },
   "home": {
    "abbr": "UNM",
@@ -2220,16 +2460,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874414",
   "news": [
+   "Sources: QB Kamden Lopati released from Michigan paperwork, will sign with Utah",
    "Six fits for Michigan QB Bryce Underwood in transfer portal",
-   "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "Burgess runs for 174 yards and 4 TDs as Texas State routs WMU 65-17 in Famous Idaho Potato Bowl"
+   "Texas State drops 65 points on Western Michigan in Potato Bowl rout"
   ],
   "odds": {
    "mlAway": "-170",
    "mlAwayOpen": "-135",
    "mlHome": "+142",
    "mlHomeOpen": "+114",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "LIB -3.5",
    "spreadOpen": "LIB -2.5",
    "total": "43.5",
@@ -2245,7 +2485,7 @@
   "stars": 1,
   "start": "2026-12-24T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Ford Center At The Star, Frisco"
  },
  "ncaaf-401874415": {
@@ -2262,8 +2502,8 @@
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 48.5,
-   "home": 51.5
+   "away": 48.4,
+   "home": 51.6
   },
   "home": {
    "abbr": "TULN",
@@ -2277,16 +2517,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874415",
   "news": [
+   "Sources: QB Kamden Lopati released from Michigan paperwork, will sign with Utah",
    "Six fits for Michigan QB Bryce Underwood in transfer portal",
-   "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "Burgess runs for 174 yards and 4 TDs as Texas State routs WMU 65-17 in Famous Idaho Potato Bowl"
+   "Texas State drops 65 points on Western Michigan in Potato Bowl rout"
   ],
   "odds": {
    "mlAway": "-125",
    "mlAwayOpen": "-148",
    "mlHome": "+105",
    "mlHomeOpen": "+124",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "WYO -1.5",
    "spreadOpen": "WYO -2.5",
    "total": "46.5",
@@ -2302,7 +2542,7 @@
   "stars": 1,
   "start": "2026-12-24T19:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "University Stadium (NM), Albuquerque"
  },
  "ncaaf-401874416": {
@@ -2319,8 +2559,8 @@
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 43.6,
-   "home": 56.4
+   "away": 44.4,
+   "home": 55.6
   },
   "home": {
    "abbr": "UNLV",
@@ -2334,30 +2574,30 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874416",
   "news": [
+   "Sources: QB Kamden Lopati released from Michigan paperwork, will sign with Utah",
    "Six fits for Michigan QB Bryce Underwood in transfer portal",
-   "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "Burgess runs for 174 yards and 4 TDs as Texas State routs WMU 65-17 in Famous Idaho Potato Bowl"
+   "Texas State drops 65 points on Western Michigan in Potato Bowl rout"
   ],
   "odds": {
-   "mlAway": "+114",
+   "mlAway": "+120",
    "mlAwayOpen": "+114",
-   "mlHome": "-135",
+   "mlHome": "-142",
    "mlHomeOpen": "-135",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "UNLV -2.5",
    "spreadOpen": "UNLV -1.5",
-   "total": "50.5",
+   "total": "51.5",
    "totalOpen": "51.5"
   },
   "pick": "Pass",
-  "reason": "UNLV about 55% no-vig at -135; no edge worth a pick.",
+  "reason": "UNLV about 56% no-vig at -142; no edge worth a pick.",
   "risks": [],
   "slug": "college-football",
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-25T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Clarence T.C. Ching Athletics Complex, Honolulu"
  },
  "ncaaf-401915245": {
@@ -2374,8 +2614,8 @@
   "espnLeague": "college-football",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 30.9,
-   "home": 69.0
+   "away": 30.3,
+   "home": 69.7
   },
   "home": {
    "abbr": "ORST",
@@ -2389,16 +2629,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401915245",
   "news": [
+   "Sources: QB Kamden Lopati released from Michigan paperwork, will sign with Utah",
    "Six fits for Michigan QB Bryce Underwood in transfer portal",
-   "Texas State drops 65 points on Western Michigan in Potato Bowl rout",
-   "Burgess runs for 174 yards and 4 TDs as Texas State routs WMU 65-17 in Famous Idaho Potato Bowl"
+   "Texas State drops 65 points on Western Michigan in Potato Bowl rout"
   ],
   "odds": {
    "mlAway": "+105",
    "mlAwayOpen": "+100",
    "mlHome": "-125",
    "mlHomeOpen": "-120",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "ORST -1.5",
    "spreadOpen": "ORST -1.5",
    "total": "64.5",
@@ -2414,417 +2654,8 @@
   "stars": 1,
   "start": "2026-12-24T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Snapdragon Stadium, San Diego"
- },
- "nfl-401873135": {
-  "_lastPick": "NYJ ML (-219)",
-  "away": {
-   "abbr": "NYJ",
-   "form": "LWWLL",
-   "injuries": [
-    "Tyler Baron (DE) – Out, Knee",
-    "Blake Freeland (OT) – Injured Reserve, Back",
-    "Anez Cooper (G) – Injured Reserve, Shoulder"
-   ],
-   "name": "New York Jets",
-   "record": "5-9",
-   "short": "Jets",
-   "teamId": "20"
-  },
-  "confidence": 62,
-  "espnId": "401873135",
-  "espnLeague": "nfl",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 60.7,
-   "home": 39.0
-  },
-  "home": {
-   "abbr": "ARI",
-   "form": "WLLLL",
-   "injuries": [
-    "Jeremiyah Love (RB) – Injured Reserve, Ankle"
-   ],
-   "name": "Arizona Cardinals",
-   "record": "4-10",
-   "short": "Cardinals",
-   "teamId": "22"
-  },
-  "id": "nfl-401873135",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Knee",
-     "player": "Tyler Baron",
-     "pos": "DE",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Back",
-     "player": "Blake Freeland",
-     "pos": "OT",
-     "stale": false,
-     "status": "Injured Reserve"
-    },
-    {
-     "detail": "Shoulder",
-     "player": "Anez Cooper",
-     "pos": "G",
-     "stale": false,
-     "status": "Injured Reserve"
-    }
-   ],
-   "home": [
-    {
-     "detail": "Ankle",
-     "player": "Jeremiyah Love",
-     "pos": "RB",
-     "stale": false,
-     "status": "Injured Reserve"
-    },
-    {
-     "detail": "Foot",
-     "player": "James Conner",
-     "pos": "RB",
-     "stale": true,
-     "status": "Injured Reserve"
-    }
-   ]
-  },
-  "league": "NFL",
-  "link": "https://www.espn.com/nfl/game/_/gameId/401873135",
-  "market": "Moneyline",
-  "news": [
-   "A must-listen: KC Concepcion's powerful message on stuttering",
-   "NFL odds for every game: Vikings, Bills are small home favorites in big matchups",
-   "Week 15 NFL highlights: Best plays, moments, touchdowns, more"
-  ],
-  "odds": {
-   "mlAway": "-219",
-   "mlAwayOpen": "-120",
-   "mlHome": "+182",
-   "mlHomeOpen": "+100",
-   "provider": "DraftKings",
-   "spread": "NYJ -4.5",
-   "spreadOpen": "NYJ -1.5",
-   "total": "42.5",
-   "totalOpen": "41.5"
-  },
-  "pick": "NYJ ML (-219)",
-  "reason": "NYJ are about 66% no-vig at -219; ESPN's model has 61%. For: line moved toward NYJ (-120 → -219); last-5 scoring margin: ARI -16.0, NYJ -1.8.",
-  "risks": [
-   "ESPN model only 61% vs market 66%"
-  ],
-  "side": "away",
-  "slug": "nfl",
-  "sport": "nfl",
-  "stars": 2,
-  "start": "2026-12-20T21:05Z",
-  "state": "post",
-  "updatedAt": "2026-12-20T17:58:49Z",
-  "venue": "State Farm Stadium, Glendale"
- },
- "nfl-401873136": {
-  "_lastPick": "LAR ML (-226)",
-  "away": {
-   "abbr": "DAL",
-   "form": "LLWLW",
-   "injuries": [
-    "Elijah Klein (G) – Out, Coach's Decision",
-    "Camden Brown (WR) – Out, Coach's Decision",
-    "Alijah Clark (S) – Out, Coach's Decision",
-    "Justin Barron (LB) – Out, Coach's Decision",
-    "Jake Ferguson (TE) – Out, Knee - MCL"
-   ],
-   "name": "Dallas Cowboys",
-   "record": "5-9",
-   "short": "Cowboys",
-   "teamId": "6"
-  },
-  "confidence": 60,
-  "espnId": "401873136",
-  "espnLeague": "nfl",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 31.0,
-   "home": 68.8
-  },
-  "home": {
-   "abbr": "LAR",
-   "form": "LLWWW",
-   "injuries": [
-    "Ty Simpson (QB) – Out, Coach's Decision",
-    "Omar Speights (LB) – Out, Knee - MCL",
-    "Josh Wallace (CB) – Out, Hamstring",
-    "Brennan Presley (WR) – Out, Coach's Decision",
-    "Maximus Pulley (S) – Out, Coach's Decision"
-   ],
-   "name": "Los Angeles Rams",
-   "record": "8-6",
-   "short": "Rams",
-   "teamId": "14"
-  },
-  "id": "nfl-401873136",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Coach's Decision",
-     "player": "Elijah Klein",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Coach's Decision",
-     "player": "Camden Brown",
-     "pos": "WR",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Coach's Decision",
-     "player": "Alijah Clark",
-     "pos": "S",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Coach's Decision",
-     "player": "Justin Barron",
-     "pos": "LB",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee - MCL",
-     "player": "Jake Ferguson",
-     "pos": "TE",
-     "stale": false,
-     "status": "Out"
-    }
-   ],
-   "home": [
-    {
-     "detail": "Coach's Decision",
-     "player": "Ty Simpson",
-     "pos": "QB",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee - MCL",
-     "player": "Omar Speights",
-     "pos": "LB",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Hamstring",
-     "player": "Josh Wallace",
-     "pos": "CB",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Coach's Decision",
-     "player": "Brennan Presley",
-     "pos": "WR",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Coach's Decision",
-     "player": "Maximus Pulley",
-     "pos": "S",
-     "stale": false,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NFL",
-  "link": "https://www.espn.com/nfl/game/_/gameId/401873136",
-  "market": "Moneyline",
-  "news": [
-   "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
-   "Abdul Carter and Malik Nabers take over as the Giants rally to beat the Browns 21-13",
-   "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7"
-  ],
-  "odds": {
-   "mlAway": "+188",
-   "mlAwayOpen": "+195",
-   "mlHome": "-226",
-   "mlHomeOpen": "-238",
-   "provider": "DraftKings",
-   "spread": "LAR -4.5",
-   "spreadOpen": "LAR -5.5",
-   "total": "51.5",
-   "totalOpen": "52.5"
-  },
-  "pick": "LAR ML (-226)",
-  "reason": "LAR are about 67% no-vig at -226; ESPN's model has 69%. For: last-5 scoring margin: LAR +4.8, DAL -3.0.",
-  "risks": [
-   "LAR QB Ty Simpson out"
-  ],
-  "side": "home",
-  "slug": "nfl",
-  "sport": "nfl",
-  "stars": 2,
-  "start": "2026-12-20T21:25Z",
-  "state": "post",
-  "updatedAt": "2026-12-20T21:20:46Z",
-  "venue": "SoFi Stadium, Inglewood"
- },
- "nfl-401873137": {
-  "_lastPick": "DEN ML (-285)",
-  "away": {
-   "abbr": "DEN",
-   "form": "WWLWW",
-   "injuries": [
-    "Lil'Jordan Humphrey (WR) – Out, Coach's Decision",
-    "Sam Ehlinger (QB) – Out, Coach's Decision",
-    "Taylor Rapp (S) – Out, Coach's Decision",
-    "Kage Casey (OT) – Out, Coach's Decision",
-    "Jonathon Cooper (LB) – Out, Ankle"
-   ],
-   "name": "Denver Broncos",
-   "record": "11-3",
-   "short": "Broncos",
-   "teamId": "7"
-  },
-  "confidence": 70,
-  "espnId": "401873137",
-  "espnLeague": "nfl",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 82.7,
-   "home": 17.2
-  },
-  "home": {
-   "abbr": "LV",
-   "form": "LWLLL",
-   "injuries": [
-    "JJ Pegues (DT) – Out, Elbow",
-    "Darrell Luter Jr. (CB) – Out, Hamstring",
-    "Jack Bech (WR) – Out, Concussion",
-    "Dont'e Thornton Jr. (WR) – Out, Coach's Decision",
-    "Carter Runyon (TE) – Out, Coach's Decision"
-   ],
-   "name": "Las Vegas Raiders",
-   "record": "5-9",
-   "short": "Raiders",
-   "teamId": "13"
-  },
-  "id": "nfl-401873137",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Coach's Decision",
-     "player": "Lil'Jordan Humphrey",
-     "pos": "WR",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Coach's Decision",
-     "player": "Sam Ehlinger",
-     "pos": "QB",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Coach's Decision",
-     "player": "Taylor Rapp",
-     "pos": "S",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Coach's Decision",
-     "player": "Kage Casey",
-     "pos": "OT",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Ankle",
-     "player": "Jonathon Cooper",
-     "pos": "LB",
-     "stale": false,
-     "status": "Out"
-    }
-   ],
-   "home": [
-    {
-     "detail": "Elbow",
-     "player": "JJ Pegues",
-     "pos": "DT",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Hamstring",
-     "player": "Darrell Luter Jr.",
-     "pos": "CB",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Concussion",
-     "player": "Jack Bech",
-     "pos": "WR",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Coach's Decision",
-     "player": "Dont'e Thornton Jr.",
-     "pos": "WR",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Coach's Decision",
-     "player": "Carter Runyon",
-     "pos": "TE",
-     "stale": false,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NFL",
-  "link": "https://www.espn.com/nfl/game/_/gameId/401873137",
-  "market": "Moneyline",
-  "news": [
-   "NFL Week 15: Big takeaways, questions and fantasy spin from every weekend game",
-   "Abdul Carter and Malik Nabers take over as the Giants rally to beat the Browns 21-13",
-   "Jordan Love accounts for 3 TDs as the Packers beat the Dolphins 28-7"
-  ],
-  "odds": {
-   "mlAway": "-285",
-   "mlAwayOpen": "-218",
-   "mlHome": "+233",
-   "mlHomeOpen": "+180",
-   "provider": "DraftKings",
-   "spread": "DEN -6.5",
-   "spreadOpen": "DEN -4.5",
-   "total": "44.5",
-   "totalOpen": "41.5"
-  },
-  "pick": "DEN ML (-285)",
-  "reason": "DEN are about 71% no-vig at -285; ESPN's model has 83%. For: ESPN model 83% vs market 71%; line moved toward DEN (-218 → -285); form WWLWW vs LWLLL; last-5 scoring margin: LV -10.5, DEN +6.2.",
-  "risks": [
-   "DEN QB Sam Ehlinger out"
-  ],
-  "side": "away",
-  "slug": "nfl",
-  "sport": "nfl",
-  "stars": 5,
-  "start": "2026-12-20T21:25Z",
-  "state": "post",
-  "updatedAt": "2026-12-20T21:20:46Z",
-  "venue": "Allegiant Stadium, Las Vegas"
  },
  "nfl-401873139": {
   "_lastPick": "KC ML (-620)",
@@ -2927,7 +2758,7 @@
   "venue": "Arrowhead Stadium, Kansas City"
  },
  "nfl-401873140": {
-  "_lastPick": "HOU ML (-360)",
+  "_lastPick": "HOU ML (-353)",
   "away": {
    "abbr": "HOU",
    "form": "LLLWW",
@@ -2945,8 +2776,8 @@
   "espnLeague": "nfl",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 74.8,
-   "home": 25.0
+   "away": 74.3,
+   "home": 25.5
   },
   "home": {
    "abbr": "PHI",
@@ -2991,23 +2822,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873140",
   "market": "Moneyline",
   "news": [
-   "Denim and Santa suits: Kelce brothers headline NFL Week 15 arrivals",
-   "Cardinals to start Carson Beck at QB for Saints game",
-   "Sources: Lions WR St. Brown gets good news on injury, has chance to face Giants"
+   "Patriots control playoff hopes after Tommy DeVito wins 'street fight' on MNF",
+   "DeVito, Pats storm back to stun Chiefs and stay in AFC playoff race",
+   "Patriots beat the Chiefs 23-20 on DeVito-to-Henry TD pass with 8 seconds left in wild comeback"
   ],
   "odds": {
-   "mlAway": "-360",
+   "mlAway": "-353",
    "mlAwayOpen": "+114",
-   "mlHome": "+288",
+   "mlHome": "+283",
    "mlHomeOpen": "-135",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "HOU -7",
    "spreadOpen": "PHI -2.5",
    "total": "36.5",
    "totalOpen": "41.5"
   },
-  "pick": "HOU ML (-360)",
-  "reason": "HOU are about 75% no-vig at -360; ESPN's model has 75%. For: line moved toward HOU (+114 → -360); last-5 scoring margin: PHI -6.4, HOU +2.8.",
+  "pick": "HOU ML (-353)",
+  "reason": "HOU are about 75% no-vig at -353; ESPN's model has 74%. For: line moved toward HOU (+114 → -353); last-5 scoring margin: PHI -6.4, HOU +2.8.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -3015,7 +2846,7 @@
   "stars": 3,
   "start": "2026-12-25T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-22T03:33:43Z",
+  "updatedAt": "2026-12-22T10:44:04Z",
   "venue": "Lincoln Financial Field, Philadelphia"
  },
  "soccer-401879202": {
@@ -3071,61 +2902,6 @@
   "state": "post",
   "updatedAt": "2026-12-21T15:38:41Z",
   "venue": "Stamford Bridge, London"
- },
- "soccer-401882763": {
-  "_lastPick": "Real Madrid ML (-500)",
-  "away": {
-   "abbr": "RMA",
-   "form": "WWWDW",
-   "name": "Real Madrid",
-   "record": "14-1-3",
-   "short": "Real Madrid",
-   "teamId": "86"
-  },
-  "confidence": 78,
-  "espnId": "401882763",
-  "espnLeague": "esp.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "DEP",
-   "form": "WDWWL",
-   "name": "Deportivo",
-   "record": "4-7-6",
-   "short": "Deportivo",
-   "teamId": "90"
-  },
-  "id": "soccer-401882763",
-  "league": "LaLiga",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401882763",
-  "market": "Moneyline",
-  "news": [
-   "Celta Vigo vs. Atletico Madrid - Game Highlights",
-   "Rayo Vallecano vs. Málaga - Game Highlights",
-   "Barcelona keeper Joan García suffers broken nose after collision with Cubarsí"
-  ],
-  "odds": {
-   "mlAway": "-525",
-   "mlAwayOpen": "-285",
-   "mlDraw": "+650",
-   "mlHome": "+1200",
-   "mlHomeOpen": "+600",
-   "provider": "DraftKings",
-   "spread": "RMA -525",
-   "spreadOpen": "RMA -1.5",
-   "total": "3.5",
-   "totalOpen": "3.5"
-  },
-  "pick": "Real Madrid ML (-500)",
-  "reason": "Real Madrid are about 80% no-vig at -500. For: line moved toward Real Madrid (-285 → -500); last-5 shots-on-target margin: DEP -4.2, RMA +4.4.",
-  "risks": [],
-  "side": "away",
-  "slug": "esp.1",
-  "sport": "soccer",
-  "stars": 3,
-  "start": "2026-12-20T20:00Z",
-  "state": "post",
-  "updatedAt": "2026-12-20T17:58:49Z",
-  "venue": "Riazor, La Coruña"
  },
  "soccer-401882765": {
   "away": {
