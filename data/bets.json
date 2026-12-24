@@ -13680,5 +13680,123 @@
   "status": "open",
   "toReturn": 61.52,
   "week": "2026-12-21"
+ },
+ "b-20261224-1554-p3": {
+  "decimal": 2.146,
+  "kind": "parlay",
+  "label": "3-leg parlay +115",
+  "legs": [
+   {
+    "confidence": 72,
+    "gameId": "nfl-401873140",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "HOU @ PHI",
+    "pick": "HOU ML (-325)",
+    "price": "-325",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-25T01:15Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873147",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "WSH @ MIN",
+    "pick": "MIN ML (-329)",
+    "price": "-329",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-27T01:00Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873145",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "CIN @ IND",
+    "pick": "CIN ML (-387)",
+    "price": "-387",
+    "sport": "nfl",
+    "stars": 2,
+    "start": "2026-12-26T21:30Z"
+   }
+  ],
+  "odds": "+115",
+  "placedAt": "2026-12-24T15:54:35Z",
+  "reason": "Legs: HOU ML (-325), MIN ML (-329), CIN ML (-387)",
+  "ref": "20261224-1554-3",
+  "size": 3,
+  "stake": 60,
+  "start": "2026-12-25T01:15Z",
+  "status": "open",
+  "toReturn": 128.76,
+  "week": "2026-12-21"
+ },
+ "b-20261224-1554-p4": {
+  "decimal": 3.004,
+  "kind": "parlay",
+  "label": "4-leg parlay +200",
+  "legs": [
+   {
+    "confidence": 72,
+    "gameId": "nfl-401873140",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "HOU @ PHI",
+    "pick": "HOU ML (-325)",
+    "price": "-325",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-25T01:15Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873147",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "WSH @ MIN",
+    "pick": "MIN ML (-329)",
+    "price": "-329",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-27T01:00Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873145",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "CIN @ IND",
+    "pick": "CIN ML (-387)",
+    "price": "-387",
+    "sport": "nfl",
+    "stars": 2,
+    "start": "2026-12-26T21:30Z"
+   },
+   {
+    "confidence": 62,
+    "gameId": "ncaaf-401874419",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "ILL @ UNC",
+    "pick": "UNC ML (-250)",
+    "price": "-250",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-26T20:30Z"
+   }
+  ],
+  "odds": "+200",
+  "placedAt": "2026-12-24T15:54:35Z",
+  "reason": "Legs: HOU ML (-325), MIN ML (-329), CIN ML (-387), UNC ML (-250)",
+  "ref": "20261224-1554-4",
+  "size": 4,
+  "stake": 20,
+  "start": "2026-12-25T01:15Z",
+  "status": "open",
+  "toReturn": 60.08,
+  "week": "2026-12-21"
  }
 }
