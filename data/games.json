@@ -10,7 +10,7 @@
     "Keldon Johnson (F) – Out, Hamstring"
    ],
    "name": "San Antonio Spurs",
-   "record": "26-6",
+   "record": "27-6",
    "short": "Spurs",
    "teamId": "24"
   },
@@ -31,7 +31,7 @@
     "Mohamed Diawara (F) – Out, Calf"
    ],
    "name": "New York Knicks",
-   "record": "15-15",
+   "record": "15-16",
    "short": "Knicks",
    "teamId": "18"
   },
@@ -111,7 +111,7 @@
   "sport": "nba",
   "stars": 2,
   "start": "2026-12-25T17:00Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-12-25T15:14:59Z",
   "venue": "Madison Square Garden, New York"
  },
@@ -185,7 +185,7 @@
   "sport": "nba",
   "stars": 2,
   "start": "2026-12-25T19:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-25T15:14:59Z",
   "venue": "TD Garden, Boston"
  },
@@ -202,7 +202,7 @@
    "short": "76ers",
    "teamId": "20"
   },
-  "confidence": 45,
+  "confidence": 50,
   "espnId": "401909099",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -253,34 +253,31 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401909099",
   "market": null,
   "news": [
-   "How sustainable is Lakers' early-season success?",
-   "Why did KAT's Knicks extension come together now?",
-   "NBA awards watch: The latest on the MVP, Rookie of the Year and other races"
+   "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+   "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
+   "Wemby gets a 41-point double-double on Christmas vs. the Knicks"
   ],
   "odds": {
-   "mlAway": "-114",
+   "mlAway": "-101",
    "mlAwayOpen": "+100",
-   "mlHome": "-104",
+   "mlHome": "-117",
    "mlHomeOpen": "-120",
    "provider": "Draft Kings",
-   "spread": "PHI -1.5",
+   "spread": "LAL -1.5",
    "spreadOpen": "LAL -1.5",
    "total": "219.5",
    "totalOpen": "234.5"
   },
   "pick": "Pass",
-  "reason": "PHI about 51% no-vig at -114; no edge worth a pick.",
-  "risks": [
-   "opponent in better form (LWWWW)",
-   "history stats favor the opponent"
-  ],
+  "reason": "LAL about 52% no-vig at -117; no edge worth a pick.",
+  "risks": [],
   "side": null,
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-25T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "crypto.com Arena, Los Angeles"
  },
  "nba-401909100": {
@@ -309,6 +306,7 @@
    "abbr": "MIN",
    "form": "WLLLW",
    "injuries": [
+    "Jonathan Kuminga (F) – Out, Foot",
     "Donte DiVincenzo (G) – Out, Achilles",
     "Terrence Shannon Jr. (G) – Out, Wrist",
     "Bones Hyland (G) – Out, Ankle",
@@ -360,6 +358,13 @@
    ],
    "home": [
     {
+     "detail": "Foot",
+     "player": "Jonathan Kuminga",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
      "detail": "Achilles",
      "player": "Donte DiVincenzo",
      "pos": "G",
@@ -393,9 +398,9 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401909100",
   "market": "Moneyline",
   "news": [
-   "How sustainable is Lakers' early-season success?",
-   "Why did KAT's Knicks extension come together now?",
-   "NBA awards watch: The latest on the MVP, Rookie of the Year and other races"
+   "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
+   "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
+   "Wemby gets a 41-point double-double on Christmas vs. the Knicks"
   ],
   "odds": {
    "mlAway": "+155",
@@ -417,11 +422,11 @@
   "stars": 2,
   "start": "2026-12-26T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Target Center, Minneapolis"
  },
  "nba-401909101": {
-  "_lastPick": "DEN ML (-191)",
+  "_lastPick": "DEN ML (-185)",
   "away": {
    "abbr": "DEN",
    "form": "WWLLW",
@@ -435,7 +440,7 @@
    "short": "Nuggets",
    "teamId": "7"
   },
-  "confidence": 60,
+  "confidence": 59,
   "espnId": "401909101",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -517,23 +522,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401909101",
   "market": "Moneyline",
   "news": [
-   "How sustainable is Lakers' early-season success?",
-   "Why did KAT's Knicks extension come together now?",
-   "NBA awards watch: The latest on the MVP, Rookie of the Year and other races"
+   "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
+   "Wemby gets a 41-point double-double on Christmas vs. the Knicks",
+   "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals"
   ],
   "odds": {
-   "mlAway": "-191",
+   "mlAway": "-185",
    "mlAwayOpen": "-135",
-   "mlHome": "+160",
+   "mlHome": "+155",
    "mlHomeOpen": "+114",
    "provider": "Draft Kings",
    "spread": "DEN -4.5",
    "spreadOpen": "DEN -2.5",
-   "total": "234.5",
+   "total": "235.5",
    "totalOpen": "233.5"
   },
-  "pick": "DEN ML (-191)",
-  "reason": "DEN are about 63% no-vig at -191; ESPN's model has 60%. For: line moved toward DEN (-135 → -191); last-5 scoring margin: GS -5.2, DEN +10.8.",
+  "pick": "DEN ML (-185)",
+  "reason": "DEN are about 62% no-vig at -185; ESPN's model has 60%. For: line moved toward DEN (-135 → -185); last-5 scoring margin: GS -5.2, DEN +10.8.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -541,7 +546,7 @@
   "stars": 2,
   "start": "2026-12-26T03:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Chase Center, San Francisco"
  },
  "nba-401910187": {
@@ -576,7 +581,7 @@
   "stars": 1,
   "start": "2026-12-26T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Capital One Arena, Washington"
  },
  "nba-401910188": {
@@ -611,7 +616,7 @@
   "stars": 1,
   "start": "2026-12-26T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401910189": {
@@ -646,7 +651,7 @@
   "stars": 1,
   "start": "2026-12-26T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Delta Center, Salt Lake City"
  },
  "nba-401910190": {
@@ -681,7 +686,7 @@
   "stars": 1,
   "start": "2026-12-26T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Barclays Center, Brooklyn"
  },
  "nba-401910191": {
@@ -716,7 +721,7 @@
   "stars": 1,
   "start": "2026-12-27T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Kia Center, Orlando"
  },
  "nba-401910192": {
@@ -751,7 +756,7 @@
   "stars": 1,
   "start": "2026-12-27T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "United Center, Chicago"
  },
  "nba-401910193": {
@@ -786,7 +791,7 @@
   "stars": 1,
   "start": "2026-12-27T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "American Airlines Center, Dallas"
  },
  "nba-401910194": {
@@ -821,7 +826,7 @@
   "stars": 1,
   "start": "2026-12-27T03:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Intuit Dome, Inglewood"
  },
  "nba-401910195": {
@@ -856,7 +861,7 @@
   "stars": 1,
   "start": "2026-12-27T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Toyota Center (Houston), Houston"
  },
  "nba-401910196": {
@@ -891,7 +896,7 @@
   "stars": 1,
   "start": "2026-12-27T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401910197": {
@@ -926,7 +931,7 @@
   "stars": 1,
   "start": "2026-12-27T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Kaseya Center, Miami"
  },
  "nba-401910198": {
@@ -943,7 +948,7 @@
   "home": {
    "abbr": "NY",
    "name": "New York Knicks",
-   "record": "15-15",
+   "record": "15-16",
    "short": "Knicks",
    "teamId": "18"
   },
@@ -961,7 +966,7 @@
   "stars": 1,
   "start": "2026-12-27T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Madison Square Garden, New York"
  },
  "nba-401910199": {
@@ -996,7 +1001,7 @@
   "stars": 1,
   "start": "2026-12-27T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Kia Center, Orlando"
  },
  "nba-401910200": {
@@ -1031,7 +1036,7 @@
   "stars": 1,
   "start": "2026-12-27T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401910201": {
@@ -1066,7 +1071,7 @@
   "stars": 1,
   "start": "2026-12-28T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401910202": {
@@ -1083,7 +1088,7 @@
   "home": {
    "abbr": "SA",
    "name": "San Antonio Spurs",
-   "record": "26-6",
+   "record": "27-6",
    "short": "Spurs",
    "teamId": "24"
   },
@@ -1101,7 +1106,7 @@
   "stars": 1,
   "start": "2026-12-28T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Frost Bank Center, San Antonio"
  },
  "nba-401910203": {
@@ -1136,7 +1141,7 @@
   "stars": 1,
   "start": "2026-12-28T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Ball Arena, Denver"
  },
  "nba-401910204": {
@@ -1171,7 +1176,7 @@
   "stars": 1,
   "start": "2026-12-28T01:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Chase Center, San Francisco"
  },
  "nba-401910205": {
@@ -1206,7 +1211,7 @@
   "stars": 1,
   "start": "2026-12-28T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Intuit Dome, Inglewood"
  },
  "nba-401910206": {
@@ -1241,7 +1246,7 @@
   "stars": 1,
   "start": "2026-12-28T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "crypto.com Arena, Los Angeles"
  },
  "ncaaf-401874413": {
@@ -1303,63 +1308,6 @@
   "state": "post",
   "updatedAt": "2026-12-23T21:47:51Z",
   "venue": "Amon G. Carter Stadium, Fort Worth"
- },
- "ncaaf-401874415": {
-  "away": {
-   "abbr": "WYO",
-   "form": "LLWWW",
-   "name": "Wyoming Cowboys",
-   "record": "8-5",
-   "short": "Wyoming",
-   "teamId": "2751"
-  },
-  "confidence": 45,
-  "espnId": "401874415",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 49.3,
-   "home": 50.7
-  },
-  "home": {
-   "abbr": "TULN",
-   "form": "LWWLW",
-   "name": "Tulane Green Wave",
-   "record": "6-7",
-   "short": "Tulane",
-   "teamId": "2655"
-  },
-  "id": "ncaaf-401874415",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401874415",
-  "news": [
-   "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-   "College football betting: One bet to make for every bowl game",
-   "Connelly: Pros and cons of the Protect College Sports Act"
-  ],
-  "odds": {
-   "mlAway": "-112",
-   "mlAwayOpen": "-148",
-   "mlHome": "-108",
-   "mlHomeOpen": "+124",
-   "provider": "DraftKings",
-   "spread": "WYO -1.5",
-   "spreadOpen": "WYO -2.5",
-   "total": "46.5",
-   "totalOpen": "45.5"
-  },
-  "pick": "Pass",
-  "reason": "WYO about 50% no-vig at -112; no edge worth a pick.",
-  "risks": [
-   "line drifted away (-148 → -112)"
-  ],
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 1,
-  "start": "2026-12-24T19:30Z",
-  "state": "post",
-  "updatedAt": "2026-12-24T15:54:35Z",
-  "venue": "University Stadium (NM), Albuquerque"
  },
  "ncaaf-401874416": {
   "_lastPick": "UNLV ML (-218)",
@@ -1430,7 +1378,7 @@
    "short": "Virginia",
    "teamId": "258"
   },
-  "confidence": 53,
+  "confidence": 54,
   "espnId": "401874417",
   "espnLeague": "college-football",
   "espnSport": "football",
@@ -1450,14 +1398,14 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874417",
   "news": [
+   "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
    "The burning question at the Duke's Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
-   "2026 CFP, bowl game picks: We predicted the score of every game",
-   "2026 College Football Playoff and bowl game schedule: When and where to watch"
+   "2026 CFP, bowl game picks: We predicted the score of every game"
   ],
   "odds": {
-   "mlAway": "+114",
+   "mlAway": "+120",
    "mlAwayOpen": "-110",
-   "mlHome": "-135",
+   "mlHome": "-142",
    "mlHomeOpen": "-110",
    "provider": "Draft Kings",
    "spread": "NU -2.5",
@@ -1466,7 +1414,7 @@
    "totalOpen": "42.5"
   },
   "pick": "Pass",
-  "reason": "NU about 55% no-vig at -135; no edge worth a pick.",
+  "reason": "NU about 56% no-vig at -142; no edge worth a pick.",
   "risks": [
    "opponent in better form (WWWLL)",
    "history stats favor the opponent"
@@ -1476,11 +1424,11 @@
   "stars": 1,
   "start": "2026-12-26T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Yankee Stadium, Bronx"
  },
  "ncaaf-401874418": {
-  "_lastPick": "JMU ML (-218)",
+  "_lastPick": "JMU ML (-225)",
   "away": {
    "abbr": "JMU",
    "form": "WLWLL",
@@ -1510,14 +1458,14 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874418",
   "market": "Moneyline",
   "news": [
+   "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
    "The burning question at the Duke's Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
-   "2026 CFP, bowl game picks: We predicted the score of every game",
-   "2026 College Football Playoff and bowl game schedule: When and where to watch"
+   "2026 CFP, bowl game picks: We predicted the score of every game"
   ],
   "odds": {
-   "mlAway": "-218",
+   "mlAway": "-225",
    "mlAwayOpen": "-135",
-   "mlHome": "+180",
+   "mlHome": "+185",
    "mlHomeOpen": "+114",
    "provider": "Draft Kings",
    "spread": "JMU -5.5",
@@ -1525,8 +1473,8 @@
    "total": "50.5",
    "totalOpen": "53.5"
   },
-  "pick": "JMU ML (-218)",
-  "reason": "JMU are about 66% no-vig at -218; ESPN's model has 56%. For: line moved toward JMU (-135 → -218).",
+  "pick": "JMU ML (-225)",
+  "reason": "JMU are about 66% no-vig at -225; ESPN's model has 56%. For: line moved toward JMU (-135 → -225).",
   "risks": [
    "ESPN model only 56% vs market 66%"
   ],
@@ -1536,11 +1484,11 @@
   "stars": 2,
   "start": "2026-12-26T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Fenway Park, Boston"
  },
  "ncaaf-401874419": {
-  "_lastPick": "UNC ML (-258)",
+  "_lastPick": "UNC ML (-270)",
   "away": {
    "abbr": "ILL",
    "form": "LLLWW",
@@ -1570,14 +1518,14 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874419",
   "market": "Moneyline",
   "news": [
+   "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
    "The burning question at the Duke's Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
-   "2026 CFP, bowl game picks: We predicted the score of every game",
-   "2026 College Football Playoff and bowl game schedule: When and where to watch"
+   "2026 CFP, bowl game picks: We predicted the score of every game"
   ],
   "odds": {
-   "mlAway": "+210",
+   "mlAway": "+220",
    "mlAwayOpen": "+154",
-   "mlHome": "-258",
+   "mlHome": "-270",
    "mlHomeOpen": "-185",
    "provider": "Draft Kings",
    "spread": "UNC -7",
@@ -1585,10 +1533,10 @@
    "total": "47.5",
    "totalOpen": "48.5"
   },
-  "pick": "UNC ML (-258)",
-  "reason": "UNC are about 69% no-vig at -258; ESPN's model has 58%. For: line moved toward UNC (-185 → -258); last-5 scoring margin: UNC +3.3, ILL -13.0.",
+  "pick": "UNC ML (-270)",
+  "reason": "UNC are about 70% no-vig at -270; ESPN's model has 58%. For: line moved toward UNC (-185 → -270); last-5 scoring margin: UNC +3.3, ILL -13.0.",
   "risks": [
-   "ESPN model only 58% vs market 69%"
+   "ESPN model only 58% vs market 70%"
   ],
   "side": "home",
   "slug": "college-football",
@@ -1596,7 +1544,7 @@
   "stars": 2,
   "start": "2026-12-26T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Bank of America Stadium, Charlotte"
  },
  "ncaaf-401874420": {
@@ -1628,9 +1576,9 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874420",
   "news": [
+   "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
    "The burning question at the Duke's Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
-   "2026 CFP, bowl game picks: We predicted the score of every game",
-   "2026 College Football Playoff and bowl game schedule: When and where to watch"
+   "2026 CFP, bowl game picks: We predicted the score of every game"
   ],
   "odds": {
    "mlAway": "-175",
@@ -1640,7 +1588,7 @@
    "provider": "Draft Kings",
    "spread": "MRSH -3.5",
    "spreadOpen": "MRSH -2.5",
-   "total": "45.5",
+   "total": "44.5",
    "totalOpen": "49.5"
   },
   "pick": "Pass",
@@ -1653,7 +1601,7 @@
   "stars": 1,
   "start": "2026-12-26T22:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Hancock Whitney Stadium, Mobile"
  },
  "ncaaf-401874422": {
@@ -1685,9 +1633,9 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874422",
   "news": [
+   "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
    "The burning question at the Duke's Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
-   "2026 CFP, bowl game picks: We predicted the score of every game",
-   "2026 College Football Playoff and bowl game schedule: When and where to watch"
+   "2026 CFP, bowl game picks: We predicted the score of every game"
   ],
   "odds": {
    "mlAway": "+142",
@@ -1710,8 +1658,66 @@
   "stars": 1,
   "start": "2026-12-27T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Mountain America Stadium, Tempe"
+ },
+ "ncaaf-401874423": {
+  "away": {
+   "abbr": "ARMY",
+   "form": "WWLLL",
+   "name": "Army Black Knights",
+   "record": "7-5",
+   "short": "Army",
+   "teamId": "349"
+  },
+  "confidence": 50,
+  "espnId": "401874423",
+  "espnLeague": "college-football",
+  "espnSport": "football",
+  "espnWinProb": {
+   "away": 40.7,
+   "home": 59.3
+  },
+  "home": {
+   "abbr": "VT",
+   "form": "LLLLW",
+   "name": "Virginia Tech Hokies",
+   "record": "6-6",
+   "short": "Virginia Tech",
+   "teamId": "259"
+  },
+  "id": "ncaaf-401874423",
+  "league": "College Football",
+  "link": "https://www.espn.com/college-football/game/_/gameId/401874423",
+  "news": [
+   "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
+   "The burning question at the Duke's Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
+   "2026 CFP, bowl game picks: We predicted the score of every game"
+  ],
+  "odds": {
+   "mlAway": "+110",
+   "mlAwayOpen": "+130",
+   "mlHome": "-130",
+   "mlHomeOpen": "-155",
+   "provider": "Draft Kings",
+   "spread": "VT -1.5",
+   "spreadOpen": "VT -3.5",
+   "total": "48.5",
+   "totalOpen": "50.5"
+  },
+  "pick": "Pass",
+  "reason": "VT about 54% no-vig at -130; no edge worth a pick.",
+  "risks": [
+   "line drifted away (-155 → -130)",
+   "history stats favor the opponent"
+  ],
+  "slug": "college-football",
+  "sport": "ncaaf",
+  "stars": 1,
+  "start": "2026-12-28T19:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-25T20:36:20Z",
+  "venue": "Navy-Marine Corps Memorial Stadium, Annapolis"
  },
  "nfl-401873140": {
   "_lastPick": "HOU ML (-287)",
@@ -1997,27 +2003,28 @@
   "sport": "nfl",
   "stars": 2,
   "start": "2026-12-25T18:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-25T15:14:59Z",
   "venue": "Soldier Field, Chicago"
  },
  "nfl-401873142": {
-  "_lastPick": "BUF ML (-181)",
+  "_lastPick": "BUF ML (-167)",
   "away": {
    "abbr": "BUF",
    "form": "WWLWW",
    "injuries": [
-    "Zane Durant (DT) – Injured Reserve, Neck",
-    "Landon Jackson (DE) – Out, Concussion",
-    "Greg Gaines (DT) – Injured Reserve, Ankle",
-    "Keleki Latu (TE) – Out, Thumb"
+    "Jalon Kilgore (S) – Out, Coach's Decision",
+    "Jude Bowry (OT) – Out, Coach's Decision",
+    "Mike Danna (DE) – Out, Coach's Decision",
+    "Skyler Bell (WR) – Out, Coach's Decision",
+    "Zane Durant (DT) – Injured Reserve, Neck"
    ],
    "name": "Buffalo Bills",
    "record": "12-2",
    "short": "Bills",
    "teamId": "2"
   },
-  "confidence": 58,
+  "confidence": 59,
   "espnId": "401873142",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2029,9 +2036,11 @@
    "abbr": "DEN",
    "form": "WWWLW",
    "injuries": [
-    "Jonathon Cooper (LB) – Out, Ankle",
+    "Sam Ehlinger (QB) – Out, Coach's Decision",
+    "Tyler Onyedim (DT) – Out, Coach's Decision",
+    "Taylor Rapp (S) – Out, Coach's Decision",
     "Alex Singleton (LB) – Out, Ankle",
-    "Caleb Lohner (TE) – Injured Reserve, Foot"
+    "Dallen Bentley (TE) – Out, Coach's Decision"
    ],
    "name": "Denver Broncos",
    "record": "11-3",
@@ -2042,39 +2051,60 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Neck",
-     "player": "Zane Durant",
-     "pos": "DT",
+     "detail": "Coach's Decision",
+     "player": "Jalon Kilgore",
+     "pos": "S",
      "stale": false,
-     "status": "Injured Reserve"
+     "status": "Out"
     },
     {
-     "detail": "Concussion",
-     "player": "Landon Jackson",
+     "detail": "Coach's Decision",
+     "player": "Jude Bowry",
+     "pos": "OT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Coach's Decision",
+     "player": "Mike Danna",
      "pos": "DE",
      "stale": false,
      "status": "Out"
     },
     {
-     "detail": "Ankle",
-     "player": "Greg Gaines",
+     "detail": "Coach's Decision",
+     "player": "Skyler Bell",
+     "pos": "WR",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Neck",
+     "player": "Zane Durant",
      "pos": "DT",
      "stale": false,
      "status": "Injured Reserve"
-    },
-    {
-     "detail": "Thumb",
-     "player": "Keleki Latu",
-     "pos": "TE",
-     "stale": false,
-     "status": "Out"
     }
    ],
    "home": [
     {
-     "detail": "Ankle",
-     "player": "Jonathon Cooper",
-     "pos": "LB",
+     "detail": "Coach's Decision",
+     "player": "Sam Ehlinger",
+     "pos": "QB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Coach's Decision",
+     "player": "Tyler Onyedim",
+     "pos": "DT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Coach's Decision",
+     "player": "Taylor Rapp",
+     "pos": "S",
      "stale": false,
      "status": "Out"
     },
@@ -2086,11 +2116,11 @@
      "status": "Out"
     },
     {
-     "detail": "Foot",
-     "player": "Caleb Lohner",
+     "detail": "Coach's Decision",
+     "player": "Dallen Bentley",
      "pos": "TE",
      "stale": false,
-     "status": "Injured Reserve"
+     "status": "Out"
     }
    ]
   },
@@ -2098,23 +2128,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873142",
   "market": "Moneyline",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
-   "mlAway": "-181",
+   "mlAway": "-167",
    "mlAwayOpen": "-125",
-   "mlHome": "+152",
+   "mlHome": "+141",
    "mlHomeOpen": "+105",
    "provider": "Draft Kings",
    "spread": "BUF -3",
    "spreadOpen": "BUF -1.5",
-   "total": "52.5",
+   "total": "53.5",
    "totalOpen": "46.5"
   },
-  "pick": "BUF ML (-181)",
-  "reason": "BUF are about 62% no-vig at -181; ESPN's model has 59%. For: line moved toward BUF (-125 → -181).",
+  "pick": "BUF ML (-167)",
+  "reason": "BUF are about 60% no-vig at -167; ESPN's model has 59%. For: line moved toward BUF (-125 → -167); DEN QB Sam Ehlinger out.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2122,11 +2152,11 @@
   "stars": 2,
   "start": "2026-12-25T21:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Empower Field at Mile High, Denver"
  },
  "nfl-401873143": {
-  "_lastPick": "SEA ML (-202)",
+  "_lastPick": "SEA ML (-196)",
   "away": {
    "abbr": "LAR",
    "form": "WLLWW",
@@ -2230,14 +2260,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873143",
   "market": "Moneyline",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
-   "mlAway": "+169",
+   "mlAway": "+164",
    "mlAwayOpen": "+100",
-   "mlHome": "-202",
+   "mlHome": "-196",
    "mlHomeOpen": "-120",
    "provider": "Draft Kings",
    "spread": "SEA -3.5",
@@ -2245,8 +2275,8 @@
    "total": "38.5",
    "totalOpen": "47.5"
   },
-  "pick": "SEA ML (-202)",
-  "reason": "SEA are about 64% no-vig at -202; ESPN's model has 55%. For: line moved toward SEA (-120 → -202); last-5 scoring margin: SEA +13.4, LAR +5.2.",
+  "pick": "SEA ML (-196)",
+  "reason": "SEA are about 64% no-vig at -196; ESPN's model has 55%. For: line moved toward SEA (-120 → -196); last-5 scoring margin: SEA +13.4, LAR +5.2.",
   "risks": [
    "ESPN model only 55% vs market 64%"
   ],
@@ -2256,7 +2286,7 @@
   "stars": 2,
   "start": "2026-12-26T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Lumen Field, Seattle"
  },
  "nfl-401873144": {
@@ -2332,14 +2362,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873144",
   "market": "Moneyline",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
    "mlAway": "-150",
    "mlAwayOpen": "+160",
-   "mlHome": "+126",
+   "mlHome": "+127",
    "mlHomeOpen": "-192",
    "provider": "Draft Kings",
    "spread": "CAR -3",
@@ -2356,11 +2386,11 @@
   "stars": 2,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Acrisure Stadium, Pittsburgh"
  },
  "nfl-401873145": {
-  "_lastPick": "CIN ML (-399)",
+  "_lastPick": "CIN ML (-404)",
   "away": {
    "abbr": "CIN",
    "form": "LWLWL",
@@ -2456,14 +2486,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873145",
   "market": "Moneyline",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
-   "mlAway": "-399",
+   "mlAway": "-404",
    "mlAwayOpen": "-125",
-   "mlHome": "+315",
+   "mlHome": "+319",
    "mlHomeOpen": "+105",
    "provider": "Draft Kings",
    "spread": "CIN -8.5",
@@ -2471,8 +2501,8 @@
    "total": "53.5",
    "totalOpen": "52.5"
   },
-  "pick": "CIN ML (-399)",
-  "reason": "CIN are about 77% no-vig at -399; ESPN's model has 67%. For: line moved toward CIN (-125 → -399).",
+  "pick": "CIN ML (-404)",
+  "reason": "CIN are about 77% no-vig at -404; ESPN's model has 67%. For: line moved toward CIN (-125 → -404).",
   "risks": [
    "ESPN model only 67% vs market 77%"
   ],
@@ -2482,11 +2512,11 @@
   "stars": 2,
   "start": "2026-12-26T21:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Lucas Oil Stadium, Indianapolis"
  },
  "nfl-401873146": {
-  "_lastPick": "TB ML (-152)",
+  "_lastPick": "TB ML (-153)",
   "away": {
    "abbr": "TB",
    "form": "LWWLL",
@@ -2548,12 +2578,12 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873146",
   "market": "Moneyline",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
-   "mlAway": "-152",
+   "mlAway": "-153",
    "mlAwayOpen": "-125",
    "mlHome": "+129",
    "mlHomeOpen": "+105",
@@ -2563,8 +2593,8 @@
    "total": "42.5",
    "totalOpen": "45.5"
   },
-  "pick": "TB ML (-152)",
-  "reason": "TB are about 58% no-vig at -152; ESPN's model has 75%. For: ESPN model 75% vs market 58%; line moved toward TB (-125 → -152).",
+  "pick": "TB ML (-153)",
+  "reason": "TB are about 58% no-vig at -153; ESPN's model has 75%. For: ESPN model 75% vs market 58%; line moved toward TB (-125 → -153).",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2572,7 +2602,7 @@
   "stars": 2,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Mercedes-Benz Stadium, Atlanta"
  },
  "nfl-401873147": {
@@ -2680,9 +2710,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873147",
   "market": "Moneyline",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
    "mlAway": "+265",
@@ -2704,25 +2734,26 @@
   "stars": 2,
   "start": "2026-12-27T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "U.S. Bank Stadium, Minneapolis"
  },
  "nfl-401873148": {
-  "_lastPick": "NO ML (-285)",
+  "_lastPick": "NO ML (-271)",
   "away": {
    "abbr": "ARI",
    "form": "LWLLL",
    "injuries": [
+    "Karson Sharar (LB) – Out, Concussion",
+    "Kedon Slovis (QB) – Out, Abdomen",
     "Jayden Williams (OT) – Injured Reserve, Knee",
-    "L.J. Collier (DE) – Injured Reserve, Knee",
-    "Hjalte Froholdt (C) – Injured Reserve, Knee"
+    "L.J. Collier (DE) – Injured Reserve, Knee"
    ],
    "name": "Arizona Cardinals",
    "record": "4-10",
    "short": "Cardinals",
    "teamId": "22"
   },
-  "confidence": 71,
+  "confidence": 73,
   "espnId": "401873148",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2745,6 +2776,20 @@
   "injuriesRaw": {
    "away": [
     {
+     "detail": "Concussion",
+     "player": "Karson Sharar",
+     "pos": "LB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Abdomen",
+     "player": "Kedon Slovis",
+     "pos": "QB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
      "detail": "Knee",
      "player": "Jayden Williams",
      "pos": "OT",
@@ -2755,13 +2800,6 @@
      "detail": "Knee",
      "player": "L.J. Collier",
      "pos": "DE",
-     "stale": false,
-     "status": "Injured Reserve"
-    },
-    {
-     "detail": "Knee",
-     "player": "Hjalte Froholdt",
-     "pos": "C",
      "stale": false,
      "status": "Injured Reserve"
     }
@@ -2780,14 +2818,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873148",
   "market": "Moneyline",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
-   "mlAway": "+233",
+   "mlAway": "+222",
    "mlAwayOpen": "+205",
-   "mlHome": "-285",
+   "mlHome": "-271",
    "mlHomeOpen": "-250",
    "provider": "Draft Kings",
    "spread": "NO -6.5",
@@ -2795,22 +2833,27 @@
    "total": "44.5",
    "totalOpen": "44.5"
   },
-  "pick": "NO ML (-285)",
-  "reason": "NO are about 71% no-vig at -285; ESPN's model has 76%. For: last-5 scoring margin: NO -7.2, ARI -17.0.",
+  "pick": "NO ML (-271)",
+  "reason": "NO are about 70% no-vig at -271; ESPN's model has 76%. For: ESPN model 76% vs market 70%; ARI QB Kedon Slovis out; last-5 scoring margin: NO -7.2, ARI -17.0.",
   "risks": [],
   "side": "home",
   "slug": "nfl",
   "sport": "nfl",
-  "stars": 3,
+  "stars": 4,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Caesars Superdome, New Orleans"
  },
  "nfl-401873149": {
   "away": {
    "abbr": "CLE",
    "form": "LWWLW",
+   "injuries": [
+    "Mike Hall Jr. (DT) – Out, Concussion",
+    "Tyson Campbell (CB) – Out, Knee",
+    "Carson Schwesinger (LB) – Injured Reserve, Lower Leg"
+   ],
    "name": "Cleveland Browns",
    "record": "8-6",
    "short": "Browns",
@@ -2827,23 +2870,68 @@
   "home": {
    "abbr": "BAL",
    "form": "TLLLL",
+   "injuries": [
+    "Nate Wiggins (CB) – Doubtful, Concussion",
+    "Mike Green (LB) – Out, Foot"
+   ],
    "name": "Baltimore Ravens",
    "record": "4-9-1",
    "short": "Ravens",
    "teamId": "33"
   },
   "id": "nfl-401873149",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Concussion",
+     "player": "Mike Hall Jr.",
+     "pos": "DT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Tyson Campbell",
+     "pos": "CB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Lower Leg",
+     "player": "Carson Schwesinger",
+     "pos": "LB",
+     "stale": false,
+     "status": "Injured Reserve"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Concussion",
+     "player": "Nate Wiggins",
+     "pos": "CB",
+     "stale": false,
+     "status": "Doubtful"
+    },
+    {
+     "detail": "Foot",
+     "player": "Mike Green",
+     "pos": "LB",
+     "stale": false,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873149",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
-   "mlAway": "+135",
+   "mlAway": "+136",
    "mlAwayOpen": "+340",
-   "mlHome": "-160",
+   "mlHome": "-162",
    "mlHomeOpen": "-440",
    "provider": "Draft Kings",
    "spread": "BAL -3",
@@ -2852,9 +2940,9 @@
    "totalOpen": "43.5"
   },
   "pick": "Pass",
-  "reason": "BAL about 59% no-vig at -160; no edge worth a pick.",
+  "reason": "BAL about 59% no-vig at -162; no edge worth a pick.",
   "risks": [
-   "line drifted away (-440 → -160)",
+   "line drifted away (-440 → -162)",
    "opponent in better form (LWWLW)"
   ],
   "slug": "nfl",
@@ -2862,7 +2950,7 @@
   "stars": 1,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "M&T Bank Stadium, Baltimore"
  },
  "nfl-401873150": {
@@ -2922,9 +3010,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873150",
   "market": "Moneyline",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
    "mlAway": "-209",
@@ -2949,7 +3037,7 @@
   "stars": 2,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Hard Rock Stadium, Miami Gardens"
  },
  "nfl-401873151": {
@@ -2957,15 +3045,15 @@
    "abbr": "NE",
    "form": "WLWWL",
    "injuries": [
-    "TreVeyon Henderson (RB) – Injured Reserve, Illness",
-    "Reggie Gilliam (FB) – Doubtful, Wrist"
+    "Drake Maye (QB) – Out, Lower Leg",
+    "TreVeyon Henderson (RB) – Injured Reserve, Illness"
    ],
    "name": "New England Patriots",
    "record": "8-6",
    "short": "Patriots",
    "teamId": "17"
   },
-  "confidence": 50,
+  "confidence": 52,
   "espnId": "401873151",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2989,18 +3077,18 @@
   "injuriesRaw": {
    "away": [
     {
+     "detail": "Lower Leg",
+     "player": "Drake Maye",
+     "pos": "QB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
      "detail": "Illness",
      "player": "TreVeyon Henderson",
      "pos": "RB",
      "stale": false,
      "status": "Injured Reserve"
-    },
-    {
-     "detail": "Wrist",
-     "player": "Reggie Gilliam",
-     "pos": "FB",
-     "stale": false,
-     "status": "Doubtful"
     }
    ],
    "home": [
@@ -3023,14 +3111,14 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873151",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
-   "mlAway": "+126",
+   "mlAway": "+128",
    "mlAwayOpen": "-285",
-   "mlHome": "-149",
+   "mlHome": "-152",
    "mlHomeOpen": "+230",
    "provider": "Draft Kings",
    "spread": "NYJ -3",
@@ -3039,16 +3127,16 @@
    "totalOpen": "41.5"
   },
   "pick": "Pass",
-  "reason": "NYJ about 57% no-vig at -149; no edge worth a pick.",
+  "reason": "NYJ about 58% no-vig at -152; no edge worth a pick.",
   "risks": [
-   "ESPN model only 46% vs market 57%"
+   "ESPN model only 46% vs market 58%"
   ],
   "slug": "nfl",
   "sport": "nfl",
   "stars": 1,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "MetLife Stadium, East Rutherford"
  },
  "nfl-401873152": {
@@ -3056,6 +3144,8 @@
    "abbr": "TEN",
    "form": "WLWLL",
    "injuries": [
+    "John Franklin-Myers (DE) – Out, Concussion",
+    "Carnell Tate (WR) – Out, Ankle",
     "Jackson Slater (G) – Injured Reserve, Foot",
     "Wan'Dale Robinson (WR) – Injured Reserve, Ankle"
    ],
@@ -3085,6 +3175,20 @@
   "injuriesRaw": {
    "away": [
     {
+     "detail": "Concussion",
+     "player": "John Franklin-Myers",
+     "pos": "DE",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Carnell Tate",
+     "pos": "WR",
+     "stale": false,
+     "status": "Out"
+    },
+    {
      "detail": "Foot",
      "player": "Jackson Slater",
      "pos": "G",
@@ -3104,9 +3208,9 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873152",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
    "mlAway": "+130",
@@ -3129,7 +3233,7 @@
   "stars": 1,
   "start": "2026-12-27T21:05Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Allegiant Stadium, Las Vegas"
  },
  "nfl-401873153": {
@@ -3187,9 +3291,9 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873153",
   "market": "Moneyline",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
    "mlAway": "-177",
@@ -3211,7 +3315,7 @@
   "stars": 2,
   "start": "2026-12-27T21:25Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Arrowhead Stadium, Kansas City"
  },
  "nfl-401873154": {
@@ -3277,23 +3381,23 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873154",
   "news": [
-   "Why Tannenbaum, Whitner expect Chiefs to be one-and-done in playoffs",
-   "Fantasy football flex and superflex rankings for Week 16",
-   "Fantasy football rankings for Week 16: Wide receiver"
+   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
+   "Bears center Jones replaces Bradbury, makes first NFL start",
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
   ],
   "odds": {
-   "mlAway": "-204",
+   "mlAway": "-206",
    "mlAwayOpen": "+120",
-   "mlHome": "+171",
+   "mlHome": "+172",
    "mlHomeOpen": "-142",
    "provider": "Draft Kings",
    "spread": "JAX -3.5",
    "spreadOpen": "DAL -2.5",
-   "total": "54.5",
+   "total": "55.5",
    "totalOpen": "51.5"
   },
   "pick": "Pass",
-  "reason": "JAX about 65% no-vig at -204; no edge worth a pick.",
+  "reason": "JAX about 65% no-vig at -206; no edge worth a pick.",
   "risks": [
    "ESPN model only 52% vs market 65%"
   ],
@@ -3302,7 +3406,7 @@
   "stars": 1,
   "start": "2026-12-28T01:20Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "AT&T Stadium, Arlington"
  },
  "soccer-401878731": {
@@ -3354,7 +3458,7 @@
   "stars": 1,
   "start": "2026-12-26T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Tottenham Hotspur Stadium, London"
  },
  "soccer-401878732": {
@@ -3408,11 +3512,11 @@
   "stars": 1,
   "start": "2026-12-26T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "St. James' Park, Newcastle-upon-Tyne"
  },
  "soccer-401878733": {
-  "_lastPick": "Liverpool ML (-190)",
+  "_lastPick": "Liverpool ML (-205)",
   "away": {
    "abbr": "LIV",
    "form": "WWDLL",
@@ -3421,7 +3525,7 @@
    "short": "Liverpool",
    "teamId": "364"
   },
-  "confidence": 60,
+  "confidence": 62,
   "espnId": "401878733",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3443,19 +3547,19 @@
    "Which Premier League players are banned for Boxing Day?"
   ],
   "odds": {
-   "mlAway": "-190",
+   "mlAway": "-205",
    "mlAwayOpen": "-205",
-   "mlDraw": "+350",
-   "mlHome": "+475",
+   "mlDraw": "+370",
+   "mlHome": "+500",
    "mlHomeOpen": "+475",
    "provider": "DraftKings",
-   "spread": "LIV -190",
+   "spread": "LIV -205",
    "spreadOpen": "LIV -1.5",
-   "total": "2.5",
+   "total": "3.5",
    "totalOpen": "2.5"
   },
-  "pick": "Liverpool ML (-190)",
-  "reason": "Liverpool are about 62% no-vig at -190. For: last-5 shots-on-target margin: HUL -0.6, LIV +1.4.",
+  "pick": "Liverpool ML (-205)",
+  "reason": "Liverpool are about 64% no-vig at -205. For: last-5 shots-on-target margin: HUL -0.6, LIV +1.4.",
   "risks": [],
   "side": "away",
   "slug": "eng.1",
@@ -3463,7 +3567,7 @@
   "stars": 2,
   "start": "2026-12-26T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "The MKM Stadium, Hull"
  },
  "soccer-401878734": {
@@ -3475,7 +3579,7 @@
    "short": "Brighton",
    "teamId": "331"
   },
-  "confidence": 48,
+  "confidence": 49,
   "espnId": "401878734",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3496,26 +3600,26 @@
    "Which Premier League players are banned for Boxing Day?"
   ],
   "odds": {
-   "mlAway": "-110",
+   "mlAway": "-115",
    "mlAwayOpen": "-105",
-   "mlDraw": "+270",
-   "mlHome": "+300",
+   "mlDraw": "+275",
+   "mlHome": "+320",
    "mlHomeOpen": "+265",
    "provider": "DraftKings",
-   "spread": "BHA -110",
+   "spread": "BHA -115",
    "spreadOpen": "BHA -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Brighton about 50% no-vig at -110; no edge worth a pick.",
+  "reason": "Brighton about 51% no-vig at -115; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-26T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Craven Cottage, London"
  },
  "soccer-401878735": {
@@ -3570,7 +3674,7 @@
   "stars": 3,
   "start": "2026-12-27T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Selhurst Park, London"
  },
  "soccer-401878736": {
@@ -3622,7 +3726,7 @@
   "stars": 1,
   "start": "2026-12-27T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Coventry Building Society Arena, Coventry"
  },
  "soccer-401878737": {
@@ -3634,7 +3738,7 @@
    "short": "Leeds",
    "teamId": "357"
   },
-  "confidence": 41,
+  "confidence": 42,
   "espnId": "401878737",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3655,26 +3759,26 @@
    "Which Premier League players are banned for Boxing Day?"
   ],
   "odds": {
-   "mlAway": "+225",
+   "mlAway": "+235",
    "mlAwayOpen": "+200",
    "mlDraw": "+250",
-   "mlHome": "+120",
+   "mlHome": "+115",
    "mlHomeOpen": "+125",
    "provider": "DraftKings",
-   "spread": "AVL +120",
+   "spread": "AVL +115",
    "spreadOpen": "AVL -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Aston Villa about 43% no-vig at +120; no edge worth a pick.",
+  "reason": "Aston Villa about 44% no-vig at +115; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-26T12:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Villa Park, Birmingham"
  },
  "soccer-401879195": {
@@ -3726,7 +3830,7 @@
   "stars": 1,
   "start": "2026-12-27T16:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Old Trafford, Manchester"
  },
  "soccer-401879196": {
@@ -3759,26 +3863,26 @@
    "Which Premier League players are banned for Boxing Day?"
   ],
   "odds": {
-   "mlAway": "-145",
+   "mlAway": "-150",
    "mlAwayOpen": "-125",
-   "mlDraw": "+320",
-   "mlHome": "+360",
+   "mlDraw": "+330",
+   "mlHome": "+370",
    "mlHomeOpen": "+285",
    "provider": "DraftKings",
-   "spread": "BRE -145",
+   "spread": "BRE -150",
    "spreadOpen": "BRE -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Brentford about 57% no-vig at -145; no edge worth a pick.",
+  "reason": "Brentford about 57% no-vig at -150; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-26T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Portman Road, Ipswich"
  },
  "soccer-401879197": {
@@ -3790,7 +3894,7 @@
    "short": "Sunderland",
    "teamId": "366"
   },
-  "confidence": 48,
+  "confidence": 47,
   "espnId": "401879197",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3811,26 +3915,26 @@
    "Which Premier League players are banned for Boxing Day?"
   ],
   "odds": {
-   "mlAway": "+350",
+   "mlAway": "+330",
    "mlAwayOpen": "+290",
-   "mlDraw": "+245",
-   "mlHome": "-115",
+   "mlDraw": "+240",
+   "mlHome": "-110",
    "mlHomeOpen": "-105",
    "provider": "DraftKings",
-   "spread": "EVE -115",
+   "spread": "EVE -110",
    "spreadOpen": "EVE -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Everton about 51% no-vig at -115; no edge worth a pick.",
+  "reason": "Everton about 50% no-vig at -110; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-26T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T15:14:59Z",
+  "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Hill Dickinson Stadium, Liverpool"
  }
 }
