@@ -122,7 +122,7 @@
    "form": "LWWWL",
    "injuries": [],
    "name": "Miami Heat",
-   "record": "20-10",
+   "record": "20-11",
    "short": "Heat",
    "teamId": "14"
   },
@@ -141,7 +141,7 @@
     "Amari Williams (F) – Out, Teeth"
    ],
    "name": "Boston Celtics",
-   "record": "22-8",
+   "record": "23-8",
    "short": "Celtics",
    "teamId": "2"
   },
@@ -185,7 +185,7 @@
   "sport": "nba",
   "stars": 2,
   "start": "2026-12-25T19:30Z",
-  "state": "in",
+  "state": "post",
   "updatedAt": "2026-12-25T15:14:59Z",
   "venue": "TD Garden, Boston"
  },
@@ -276,12 +276,12 @@
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-25T22:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "crypto.com Arena, Los Angeles"
  },
  "nba-401909100": {
-  "_lastPick": "MIN ML (-185)",
+  "_lastPick": "MIN ML (-179)",
   "away": {
    "abbr": "OKC",
    "form": "WLWLW",
@@ -294,23 +294,23 @@
    "short": "Thunder",
    "teamId": "25"
   },
-  "confidence": 60,
+  "confidence": 59,
   "espnId": "401909100",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 36.5,
-   "home": 63.5
+   "away": 36.6,
+   "home": 63.4
   },
   "home": {
    "abbr": "MIN",
    "form": "WLLLW",
    "injuries": [
     "Jonathan Kuminga (F) – Out, Foot",
-    "Donte DiVincenzo (G) – Out, Achilles",
     "Terrence Shannon Jr. (G) – Out, Wrist",
     "Bones Hyland (G) – Out, Ankle",
-    "Joan Beringer (F) – Out, Knee"
+    "Joan Beringer (F) – Out, Knee",
+    "Anthony Edwards (G) – Out, Knee"
    ],
    "name": "Minnesota Timberwolves",
    "record": "21-10",
@@ -365,13 +365,6 @@
      "status": "Out"
     },
     {
-     "detail": "Achilles",
-     "player": "Donte DiVincenzo",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
-    {
      "detail": "Wrist",
      "player": "Terrence Shannon Jr.",
      "pos": "G",
@@ -391,6 +384,13 @@
      "pos": "F",
      "stale": false,
      "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Anthony Edwards",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
     }
    ]
   },
@@ -398,23 +398,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401909100",
   "market": "Moneyline",
   "news": [
-   "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals",
-   "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
-   "Wemby gets a 41-point double-double on Christmas vs. the Knicks"
+   "Shaq shoved into Christmas tree twice during holiday hijinks",
+   "Wembanyama battles through physical Knicks defense for clutch win at MSG",
+   "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals"
   ],
   "odds": {
-   "mlAway": "+155",
+   "mlAway": "+150",
    "mlAwayOpen": "-170",
-   "mlHome": "-185",
+   "mlHome": "-179",
    "mlHomeOpen": "+142",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "MIN -4.5",
    "spreadOpen": "OKC -3.5",
    "total": "223.5",
    "totalOpen": "231.5"
   },
-  "pick": "MIN ML (-185)",
-  "reason": "MIN are about 62% no-vig at -185; ESPN's model has 64%. For: line moved toward MIN (+142 → -185).",
+  "pick": "MIN ML (-179)",
+  "reason": "MIN are about 62% no-vig at -179; ESPN's model has 63%. For: line moved toward MIN (+142 → -179).",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -422,7 +422,7 @@
   "stars": 2,
   "start": "2026-12-26T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Target Center, Minneapolis"
  },
  "nba-401909101": {
@@ -431,6 +431,7 @@
    "abbr": "DEN",
    "form": "WWLLW",
    "injuries": [
+    "Rui Hachimura (F) – Out, Illness",
     "Spencer Jones (F) – Out, Thumb",
     "Trevon Brazile (F) – Out, Thumb",
     "DeMar DeRozan (G) – Out, Personal"
@@ -465,6 +466,13 @@
   "id": "nba-401909101",
   "injuriesRaw": {
    "away": [
+    {
+     "detail": "Illness",
+     "player": "Rui Hachimura",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Thumb",
      "player": "Spencer Jones",
@@ -522,16 +530,16 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401909101",
   "market": "Moneyline",
   "news": [
-   "Wembanyama has 41 points and 13 rebounds to lead Spurs past Knicks in Christmas NBA Finals rematch",
-   "Wemby gets a 41-point double-double on Christmas vs. the Knicks",
-   "NBA Christmas Day: Victor Wembanyama, Karl-Anthony Towns headline top arrivals"
+   "Shaq shoved into Christmas tree twice during holiday hijinks",
+   "Wembanyama battles through physical Knicks defense for clutch win at MSG",
+   "NBA Christmas Day: LeBron James, Victor Wembanyama headline top arrivals"
   ],
   "odds": {
    "mlAway": "-185",
    "mlAwayOpen": "-135",
    "mlHome": "+155",
    "mlHomeOpen": "+114",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "DEN -4.5",
    "spreadOpen": "DEN -2.5",
    "total": "235.5",
@@ -546,7 +554,7 @@
   "stars": 2,
   "start": "2026-12-26T03:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Chase Center, San Francisco"
  },
  "nba-401910187": {
@@ -581,7 +589,7 @@
   "stars": 1,
   "start": "2026-12-26T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Capital One Arena, Washington"
  },
  "nba-401910188": {
@@ -616,7 +624,7 @@
   "stars": 1,
   "start": "2026-12-26T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401910189": {
@@ -651,7 +659,7 @@
   "stars": 1,
   "start": "2026-12-26T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Delta Center, Salt Lake City"
  },
  "nba-401910190": {
@@ -686,7 +694,7 @@
   "stars": 1,
   "start": "2026-12-26T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Barclays Center, Brooklyn"
  },
  "nba-401910191": {
@@ -721,7 +729,7 @@
   "stars": 1,
   "start": "2026-12-27T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Kia Center, Orlando"
  },
  "nba-401910192": {
@@ -756,7 +764,7 @@
   "stars": 1,
   "start": "2026-12-27T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "United Center, Chicago"
  },
  "nba-401910193": {
@@ -791,7 +799,7 @@
   "stars": 1,
   "start": "2026-12-27T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "American Airlines Center, Dallas"
  },
  "nba-401910194": {
@@ -826,7 +834,7 @@
   "stars": 1,
   "start": "2026-12-27T03:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Intuit Dome, Inglewood"
  },
  "nba-401910195": {
@@ -861,7 +869,7 @@
   "stars": 1,
   "start": "2026-12-27T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Toyota Center (Houston), Houston"
  },
  "nba-401910196": {
@@ -896,7 +904,7 @@
   "stars": 1,
   "start": "2026-12-27T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401910197": {
@@ -913,7 +921,7 @@
   "home": {
    "abbr": "MIA",
    "name": "Miami Heat",
-   "record": "20-10",
+   "record": "20-11",
    "short": "Heat",
    "teamId": "14"
   },
@@ -931,7 +939,7 @@
   "stars": 1,
   "start": "2026-12-27T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Kaseya Center, Miami"
  },
  "nba-401910198": {
@@ -966,7 +974,7 @@
   "stars": 1,
   "start": "2026-12-27T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Madison Square Garden, New York"
  },
  "nba-401910199": {
@@ -1001,7 +1009,7 @@
   "stars": 1,
   "start": "2026-12-27T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Kia Center, Orlando"
  },
  "nba-401910200": {
@@ -1036,7 +1044,7 @@
   "stars": 1,
   "start": "2026-12-27T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401910201": {
@@ -1071,7 +1079,7 @@
   "stars": 1,
   "start": "2026-12-28T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401910202": {
@@ -1106,7 +1114,7 @@
   "stars": 1,
   "start": "2026-12-28T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Frost Bank Center, San Antonio"
  },
  "nba-401910203": {
@@ -1141,7 +1149,7 @@
   "stars": 1,
   "start": "2026-12-28T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Ball Arena, Denver"
  },
  "nba-401910204": {
@@ -1176,7 +1184,7 @@
   "stars": 1,
   "start": "2026-12-28T01:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Chase Center, San Francisco"
  },
  "nba-401910205": {
@@ -1211,7 +1219,7 @@
   "stars": 1,
   "start": "2026-12-28T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Intuit Dome, Inglewood"
  },
  "nba-401910206": {
@@ -1246,8 +1254,43 @@
   "stars": 1,
   "start": "2026-12-28T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "crypto.com Arena, Los Angeles"
+ },
+ "nba-401910207": {
+  "away": {
+   "abbr": "NO",
+   "name": "New Orleans Pelicans",
+   "record": "8-24",
+   "short": "Pelicans",
+   "teamId": "3"
+  },
+  "espnId": "401910207",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "home": {
+   "abbr": "TOR",
+   "name": "Toronto Raptors",
+   "record": "12-18",
+   "short": "Raptors",
+   "teamId": "28"
+  },
+  "id": "nba-401910207",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401910207",
+  "odds": {
+   "provider": "DraftKings"
+  },
+  "pick": "Pass",
+  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "risks": [],
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 1,
+  "start": "2026-12-29T00:30Z",
+  "state": "pre",
+  "updatedAt": "2026-12-26T00:32:46Z",
+  "venue": "Scotiabank Arena, Toronto"
  },
  "ncaaf-401874413": {
   "_lastPick": "AFA ML (-345)",
@@ -1309,66 +1352,6 @@
   "updatedAt": "2026-12-23T21:47:51Z",
   "venue": "Amon G. Carter Stadium, Fort Worth"
  },
- "ncaaf-401874416": {
-  "_lastPick": "UNLV ML (-218)",
-  "away": {
-   "abbr": "SDSU",
-   "form": "LLWWW",
-   "name": "San Diego State Aztecs",
-   "record": "6-7",
-   "short": "San Diego St",
-   "teamId": "21"
-  },
-  "confidence": 59,
-  "espnId": "401874416",
-  "espnLeague": "college-football",
-  "espnSport": "football",
-  "espnWinProb": {
-   "away": 43.2,
-   "home": 56.8
-  },
-  "home": {
-   "abbr": "UNLV",
-   "form": "WWWLW",
-   "name": "UNLV Rebels",
-   "record": "8-4",
-   "short": "UNLV",
-   "teamId": "2439"
-  },
-  "id": "ncaaf-401874416",
-  "league": "College Football",
-  "link": "https://www.espn.com/college-football/game/_/gameId/401874416",
-  "market": "Moneyline",
-  "news": [
-   "TCU hires New Mexico defensive coordinator Spence Nowinsky",
-   "Betting lines for the CFP quarterfinals: Georgia, Notre Dame overwhelming favorites",
-   "College football betting: One bet to make for every bowl game"
-  ],
-  "odds": {
-   "mlAway": "+180",
-   "mlAwayOpen": "+114",
-   "mlHome": "-218",
-   "mlHomeOpen": "-135",
-   "provider": "DraftKings",
-   "spread": "UNLV -5.5",
-   "spreadOpen": "UNLV -1.5",
-   "total": "50.5",
-   "totalOpen": "51.5"
-  },
-  "pick": "UNLV ML (-218)",
-  "reason": "UNLV are about 66% no-vig at -218; ESPN's model has 57%. For: line moved toward UNLV (-135 → -218).",
-  "risks": [
-   "ESPN model only 57% vs market 66%"
-  ],
-  "side": "home",
-  "slug": "college-football",
-  "sport": "ncaaf",
-  "stars": 2,
-  "start": "2026-12-25T00:00Z",
-  "state": "in",
-  "updatedAt": "2026-12-24T20:59:25Z",
-  "venue": "Clarence T.C. Ching Athletics Complex, Honolulu"
- },
  "ncaaf-401874417": {
   "away": {
    "abbr": "UVA",
@@ -1378,7 +1361,7 @@
    "short": "Virginia",
    "teamId": "258"
   },
-  "confidence": 54,
+  "confidence": 53,
   "espnId": "401874417",
   "espnLeague": "college-football",
   "espnSport": "football",
@@ -1403,18 +1386,18 @@
    "2026 CFP, bowl game picks: We predicted the score of every game"
   ],
   "odds": {
-   "mlAway": "+120",
+   "mlAway": "+114",
    "mlAwayOpen": "-110",
-   "mlHome": "-142",
+   "mlHome": "-135",
    "mlHomeOpen": "-110",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "NU -2.5",
    "spreadOpen": "NU -1.5",
    "total": "42.5",
    "totalOpen": "42.5"
   },
   "pick": "Pass",
-  "reason": "NU about 56% no-vig at -142; no edge worth a pick.",
+  "reason": "NU about 55% no-vig at -135; no edge worth a pick.",
   "risks": [
    "opponent in better form (WWWLL)",
    "history stats favor the opponent"
@@ -1424,7 +1407,7 @@
   "stars": 1,
   "start": "2026-12-26T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Yankee Stadium, Bronx"
  },
  "ncaaf-401874418": {
@@ -1467,8 +1450,8 @@
    "mlAwayOpen": "-135",
    "mlHome": "+185",
    "mlHomeOpen": "+114",
-   "provider": "Draft Kings",
-   "spread": "JMU -5.5",
+   "provider": "DraftKings",
+   "spread": "JMU -6",
    "spreadOpen": "JMU -2.5",
    "total": "50.5",
    "totalOpen": "53.5"
@@ -1484,7 +1467,7 @@
   "stars": 2,
   "start": "2026-12-26T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Fenway Park, Boston"
  },
  "ncaaf-401874419": {
@@ -1527,7 +1510,7 @@
    "mlAwayOpen": "+154",
    "mlHome": "-270",
    "mlHomeOpen": "-185",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "UNC -7",
    "spreadOpen": "UNC -4",
    "total": "47.5",
@@ -1544,7 +1527,7 @@
   "stars": 2,
   "start": "2026-12-26T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Bank of America Stadium, Charlotte"
  },
  "ncaaf-401874420": {
@@ -1585,7 +1568,7 @@
    "mlAwayOpen": "-125",
    "mlHome": "+145",
    "mlHomeOpen": "+105",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "MRSH -3.5",
    "spreadOpen": "MRSH -2.5",
    "total": "44.5",
@@ -1601,7 +1584,7 @@
   "stars": 1,
   "start": "2026-12-26T22:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Hancock Whitney Stadium, Mobile"
  },
  "ncaaf-401874422": {
@@ -1642,7 +1625,7 @@
    "mlAwayOpen": "+136",
    "mlHome": "-170",
    "mlHomeOpen": "-162",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "UCF -3.5",
    "spreadOpen": "UCF -3.5",
    "total": "41.5",
@@ -1658,7 +1641,7 @@
   "stars": 1,
   "start": "2026-12-27T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Mountain America Stadium, Tempe"
  },
  "ncaaf-401874423": {
@@ -1699,7 +1682,7 @@
    "mlAwayOpen": "+130",
    "mlHome": "-130",
    "mlHomeOpen": "-155",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "VT -1.5",
    "spreadOpen": "VT -3.5",
    "total": "48.5",
@@ -1716,8 +1699,66 @@
   "stars": 1,
   "start": "2026-12-28T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Navy-Marine Corps Memorial Stadium, Annapolis"
+ },
+ "ncaaf-401915453": {
+  "_lastPick": "ARIZ ML (-218)",
+  "away": {
+   "abbr": "DUKE",
+   "form": "LLLWW",
+   "name": "Duke Blue Devils",
+   "record": "7-5",
+   "short": "Duke",
+   "teamId": "150"
+  },
+  "confidence": 62,
+  "espnId": "401915453",
+  "espnLeague": "college-football",
+  "espnSport": "football",
+  "espnWinProb": {
+   "away": 37.8,
+   "home": 62.2
+  },
+  "home": {
+   "abbr": "ARIZ",
+   "form": "WWLWL",
+   "name": "#16 Arizona",
+   "record": "9-3",
+   "short": "Arizona",
+   "teamId": "12"
+  },
+  "id": "ncaaf-401915453",
+  "league": "College Football",
+  "link": "https://www.espn.com/college-football/game/_/gameId/401915453",
+  "market": "Moneyline",
+  "news": [
+   "Iowa OL Pieper, DB Lutmer announce returns for 2027 season",
+   "The burning question at the Duke's Mayo Bowl: Will Bill Belichick take a mayonnaise bath?",
+   "2026 CFP, bowl game picks: We predicted the score of every game"
+  ],
+  "odds": {
+   "mlAway": "+180",
+   "mlAwayOpen": "+170",
+   "mlHome": "-218",
+   "mlHomeOpen": "-205",
+   "provider": "DraftKings",
+   "spread": "ARIZ -5.5",
+   "spreadOpen": "ARIZ -5.5",
+   "total": "51.5",
+   "totalOpen": "51.5"
+  },
+  "pick": "ARIZ ML (-218)",
+  "reason": "ARIZ are about 66% no-vig at -218; ESPN's model has 62%. For: last-5 scoring margin: ARIZ +9.0, DUKE -15.0.",
+  "risks": [],
+  "side": "home",
+  "slug": "college-football",
+  "sport": "ncaaf",
+  "stars": 2,
+  "start": "2026-12-28T22:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-26T00:32:46Z",
+  "venue": "Snapdragon Stadium, San Diego"
  },
  "nfl-401873140": {
   "_lastPick": "HOU ML (-287)",
@@ -2151,7 +2192,7 @@
   "sport": "nfl",
   "stars": 2,
   "start": "2026-12-25T21:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-25T20:36:20Z",
   "venue": "Empower Field at Mile High, Denver"
  },
@@ -2161,17 +2202,18 @@
    "abbr": "LAR",
    "form": "WLLWW",
    "injuries": [
+    "Ty Simpson (QB) – Out, Coach's Decision",
+    "Brennan Presley (WR) – Out, Coach's Decision",
+    "Maximus Pulley (S) – Out, Coach's Decision",
     "Omar Speights (LB) – Out, Knee - MCL",
-    "Davante Adams (WR) – Injured Reserve, Hamstring",
-    "Warren McClendon Jr. (OT) – Injured Reserve, Triceps",
-    "Puka Nacua (WR) – Injured Reserve, Knee - MCL"
+    "Larrell Murchison (DE) – Out, Coach's Decision"
    ],
    "name": "Los Angeles Rams",
    "record": "8-6",
    "short": "Rams",
    "teamId": "14"
   },
-  "confidence": 58,
+  "confidence": 56,
   "espnId": "401873143",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2183,10 +2225,11 @@
    "abbr": "SEA",
    "form": "WWWLW",
    "injuries": [
-    "Julian Neal (CB) – Injured Reserve, Hamstring",
-    "Josh Jobe (CB) – Out, Knee - MCL",
-    "Zach Charbonnet (RB) – Out, Concussion",
-    "George Holani (RB) – Injured Reserve, Knee - MCL"
+    "Irv Charles (WR) – Out, Ribs",
+    "Nick Mullens (QB) – Out, Coach's Decision",
+    "Chase Lundt (OT) – Out, Coach's Decision",
+    "Bobby Hart (OT) – Out, Coach's Decision",
+    "Josh Jobe (CB) – Out, Knee - MCL"
    ],
    "name": "Seattle Seahawks",
    "record": "9-5",
@@ -2197,6 +2240,27 @@
   "injuriesRaw": {
    "away": [
     {
+     "detail": "Coach's Decision",
+     "player": "Ty Simpson",
+     "pos": "QB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Coach's Decision",
+     "player": "Brennan Presley",
+     "pos": "WR",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Coach's Decision",
+     "player": "Maximus Pulley",
+     "pos": "S",
+     "stale": false,
+     "status": "Out"
+    },
+    {
      "detail": "Knee - MCL",
      "player": "Omar Speights",
      "pos": "LB",
@@ -2204,34 +2268,41 @@
      "status": "Out"
     },
     {
-     "detail": "Hamstring",
-     "player": "Davante Adams",
-     "pos": "WR",
+     "detail": "Coach's Decision",
+     "player": "Larrell Murchison",
+     "pos": "DE",
      "stale": false,
-     "status": "Injured Reserve"
-    },
-    {
-     "detail": "Triceps",
-     "player": "Warren McClendon Jr.",
-     "pos": "OT",
-     "stale": false,
-     "status": "Injured Reserve"
-    },
-    {
-     "detail": "Knee - MCL",
-     "player": "Puka Nacua",
-     "pos": "WR",
-     "stale": false,
-     "status": "Injured Reserve"
+     "status": "Out"
     }
    ],
    "home": [
     {
-     "detail": "Hamstring",
-     "player": "Julian Neal",
-     "pos": "CB",
+     "detail": "Ribs",
+     "player": "Irv Charles",
+     "pos": "WR",
      "stale": false,
-     "status": "Injured Reserve"
+     "status": "Out"
+    },
+    {
+     "detail": "Coach's Decision",
+     "player": "Nick Mullens",
+     "pos": "QB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Coach's Decision",
+     "player": "Chase Lundt",
+     "pos": "OT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Coach's Decision",
+     "player": "Bobby Hart",
+     "pos": "OT",
+     "stale": false,
+     "status": "Out"
     },
     {
      "detail": "Knee - MCL",
@@ -2239,70 +2310,60 @@
      "pos": "CB",
      "stale": false,
      "status": "Out"
-    },
-    {
-     "detail": "Concussion",
-     "player": "Zach Charbonnet",
-     "pos": "RB",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee - MCL",
-     "player": "George Holani",
-     "pos": "RB",
-     "stale": false,
-     "status": "Injured Reserve"
     }
    ]
   },
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873143",
-  "market": "Moneyline",
+  "market": null,
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
-   "mlAway": "+164",
+   "mlAway": "+170",
    "mlAwayOpen": "+100",
-   "mlHome": "-196",
+   "mlHome": "-204",
    "mlHomeOpen": "-120",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "SEA -3.5",
    "spreadOpen": "SEA -1.5",
    "total": "38.5",
    "totalOpen": "47.5"
   },
-  "pick": "SEA ML (-196)",
-  "reason": "SEA are about 64% no-vig at -196; ESPN's model has 55%. For: line moved toward SEA (-120 → -196); last-5 scoring margin: SEA +13.4, LAR +5.2.",
+  "pick": "Pass",
+  "reason": "SEA about 64% no-vig at -204; no edge worth a pick.",
   "risks": [
-   "ESPN model only 55% vs market 64%"
+   "ESPN model only 55% vs market 64%",
+   "SEA QB Nick Mullens out"
   ],
-  "side": "home",
+  "side": null,
   "slug": "nfl",
   "sport": "nfl",
-  "stars": 2,
+  "stars": 1,
   "start": "2026-12-26T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Lumen Field, Seattle"
  },
  "nfl-401873144": {
-  "_lastPick": "CAR ML (-150)",
+  "_lastPick": "CAR ML (-151)",
   "away": {
    "abbr": "CAR",
    "form": "WWLWW",
    "injuries": [
-    "Devin Lloyd (LB) – Doubtful, Groin"
+    "Darren Waller (TE) – Doubtful, Knee",
+    "Patrick Jones II (LB) – Out, Ankle",
+    "Ikem Ekwonu (OT) – Out, Knee",
+    "Jaycee Horn (CB) – Injured Reserve, Quadriceps"
    ],
    "name": "Carolina Panthers",
    "record": "8-6",
    "short": "Panthers",
    "teamId": "29"
   },
-  "confidence": 61,
+  "confidence": 59,
   "espnId": "401873144",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2314,9 +2375,8 @@
    "abbr": "PIT",
    "form": "TLWWL",
    "injuries": [
-    "Mason McCormick (G) – Injured Reserve, Ankle",
-    "Keeanu Benton (DT) – Injured Reserve, Lower Leg",
-    "Mason Rudolph (QB) – Out, Hamstring"
+    "Sean Murphy-Bunting (CB) – Out, Quadriceps",
+    "Mason McCormick (G) – Injured Reserve, Ankle"
    ],
    "name": "Pittsburgh Steelers",
    "record": "8-5-1",
@@ -2327,34 +2387,48 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Groin",
-     "player": "Devin Lloyd",
-     "pos": "LB",
+     "detail": "Knee",
+     "player": "Darren Waller",
+     "pos": "TE",
      "stale": false,
      "status": "Doubtful"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Patrick Jones II",
+     "pos": "LB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Ikem Ekwonu",
+     "pos": "OT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Quadriceps",
+     "player": "Jaycee Horn",
+     "pos": "CB",
+     "stale": false,
+     "status": "Injured Reserve"
     }
    ],
    "home": [
+    {
+     "detail": "Quadriceps",
+     "player": "Sean Murphy-Bunting",
+     "pos": "CB",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Ankle",
      "player": "Mason McCormick",
      "pos": "G",
      "stale": false,
      "status": "Injured Reserve"
-    },
-    {
-     "detail": "Lower Leg",
-     "player": "Keeanu Benton",
-     "pos": "DT",
-     "stale": false,
-     "status": "Injured Reserve"
-    },
-    {
-     "detail": "Hamstring",
-     "player": "Mason Rudolph",
-     "pos": "QB",
-     "stale": false,
-     "status": "Out"
     }
    ]
   },
@@ -2362,23 +2436,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873144",
   "market": "Moneyline",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
-   "mlAway": "-150",
+   "mlAway": "-151",
    "mlAwayOpen": "+160",
-   "mlHome": "+127",
+   "mlHome": "+128",
    "mlHomeOpen": "-192",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "CAR -3",
    "spreadOpen": "PIT -3.5",
    "total": "42.5",
    "totalOpen": "41.5"
   },
-  "pick": "CAR ML (-150)",
-  "reason": "CAR are about 58% no-vig at -150; ESPN's model has 66%. For: ESPN model 66% vs market 58%; line moved toward CAR (+160 → -150); PIT QB Mason Rudolph out; last-5 scoring margin: PIT +0.8, CAR +9.8.",
+  "pick": "CAR ML (-151)",
+  "reason": "CAR are about 58% no-vig at -151; ESPN's model has 66%. For: ESPN model 66% vs market 58%; line moved toward CAR (+160 → -151); last-5 scoring margin: PIT +0.8, CAR +9.8.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2386,24 +2460,23 @@
   "stars": 2,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Acrisure Stadium, Pittsburgh"
  },
  "nfl-401873145": {
-  "_lastPick": "CIN ML (-404)",
+  "_lastPick": "CIN ML (-432)",
   "away": {
    "abbr": "CIN",
    "form": "LWLWL",
    "injuries": [
-    "Kyle Dugger (S) – Out, Ankle",
-    "Cedric Johnson (DE) – Out, Shoulder"
+    "Kyle Dugger (S) – Injured Reserve, Ankle"
    ],
    "name": "Cincinnati Bengals",
    "record": "9-5",
    "short": "Bengals",
    "teamId": "4"
   },
-  "confidence": 70,
+  "confidence": 71,
   "espnId": "401873145",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2416,10 +2489,10 @@
    "form": "LWLLW",
    "injuries": [
     "Justin Walley (CB) – Out, Concussion",
-    "Akeem Davis-Gaither (LB) – Injured Reserve, Knee",
     "CJ Allen (LB) – Injured Reserve, Hamstring",
     "Grover Stewart (DT) – Injured Reserve, Calf",
-    "Alec Pierce (WR) – Injured Reserve, Heel"
+    "Alec Pierce (WR) – Injured Reserve, Heel",
+    "Will Mallory (TE) – Injured Reserve, Hamstring"
    ],
    "name": "Indianapolis Colts",
    "record": "4-10",
@@ -2434,14 +2507,7 @@
      "player": "Kyle Dugger",
      "pos": "S",
      "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Shoulder",
-     "player": "Cedric Johnson",
-     "pos": "DE",
-     "stale": false,
-     "status": "Out"
+     "status": "Injured Reserve"
     }
    ],
    "home": [
@@ -2451,13 +2517,6 @@
      "pos": "CB",
      "stale": false,
      "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Akeem Davis-Gaither",
-     "pos": "LB",
-     "stale": false,
-     "status": "Injured Reserve"
     },
     {
      "detail": "Hamstring",
@@ -2479,6 +2538,13 @@
      "pos": "WR",
      "stale": false,
      "status": "Injured Reserve"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Will Mallory",
+     "pos": "TE",
+     "stale": false,
+     "status": "Injured Reserve"
     }
    ]
   },
@@ -2486,25 +2552,25 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873145",
   "market": "Moneyline",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
-   "mlAway": "-404",
+   "mlAway": "-432",
    "mlAwayOpen": "-125",
-   "mlHome": "+319",
+   "mlHome": "+338",
    "mlHomeOpen": "+105",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "CIN -8.5",
    "spreadOpen": "CIN -1.5",
    "total": "53.5",
    "totalOpen": "52.5"
   },
-  "pick": "CIN ML (-404)",
-  "reason": "CIN are about 77% no-vig at -404; ESPN's model has 67%. For: line moved toward CIN (-125 → -404).",
+  "pick": "CIN ML (-432)",
+  "reason": "CIN are about 78% no-vig at -432; ESPN's model has 67%. For: line moved toward CIN (-125 → -432).",
   "risks": [
-   "ESPN model only 67% vs market 77%"
+   "ESPN model only 67% vs market 78%"
   ],
   "side": "away",
   "slug": "nfl",
@@ -2512,16 +2578,17 @@
   "stars": 2,
   "start": "2026-12-26T21:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Lucas Oil Stadium, Indianapolis"
  },
  "nfl-401873146": {
-  "_lastPick": "TB ML (-153)",
+  "_lastPick": "TB ML (-171)",
   "away": {
    "abbr": "TB",
    "form": "LWWLL",
    "injuries": [
-    "Bucky Irving (RB) – Doubtful, Personal",
+    "Antoine Winfield Jr. (S) – Out, Ankle",
+    "Bucky Irving (RB) – Out, Personal",
     "Tristan Wirfs (OT) – Injured Reserve, Knee",
     "Kameron Johnson (WR) – Injured Reserve, Ankle"
    ],
@@ -2530,7 +2597,7 @@
    "short": "Buccaneers",
    "teamId": "27"
   },
-  "confidence": 62,
+  "confidence": 63,
   "espnId": "401873146",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2541,7 +2608,12 @@
   "home": {
    "abbr": "ATL",
    "form": "WLLLL",
-   "injuries": [],
+   "injuries": [
+    "Billy Bowman Jr. (CB) – Out, Hamstring",
+    "Bijan Robinson (RB) – Out, Knee",
+    "Drake London (WR) – Out, Concussion",
+    "Michael Penix Jr. (QB) – Injured Reserve, Shoulder - AC Joint"
+   ],
    "name": "Atlanta Falcons",
    "record": "4-10",
    "short": "Falcons",
@@ -2551,11 +2623,18 @@
   "injuriesRaw": {
    "away": [
     {
+     "detail": "Ankle",
+     "player": "Antoine Winfield Jr.",
+     "pos": "S",
+     "stale": false,
+     "status": "Out"
+    },
+    {
      "detail": "Personal",
      "player": "Bucky Irving",
      "pos": "RB",
      "stale": false,
-     "status": "Doubtful"
+     "status": "Out"
     },
     {
      "detail": "Knee",
@@ -2572,29 +2651,58 @@
      "status": "Injured Reserve"
     }
    ],
-   "home": []
+   "home": [
+    {
+     "detail": "Hamstring",
+     "player": "Billy Bowman Jr.",
+     "pos": "CB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Bijan Robinson",
+     "pos": "RB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Concussion",
+     "player": "Drake London",
+     "pos": "WR",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Shoulder - AC Joint",
+     "player": "Michael Penix Jr.",
+     "pos": "QB",
+     "stale": false,
+     "status": "Injured Reserve"
+    }
+   ]
   },
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873146",
   "market": "Moneyline",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
-   "mlAway": "-153",
+   "mlAway": "-171",
    "mlAwayOpen": "-125",
-   "mlHome": "+129",
+   "mlHome": "+144",
    "mlHomeOpen": "+105",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "TB -3",
    "spreadOpen": "TB -1.5",
-   "total": "42.5",
+   "total": "41.5",
    "totalOpen": "45.5"
   },
-  "pick": "TB ML (-153)",
-  "reason": "TB are about 58% no-vig at -153; ESPN's model has 75%. For: ESPN model 75% vs market 58%; line moved toward TB (-125 → -153).",
+  "pick": "TB ML (-171)",
+  "reason": "TB are about 61% no-vig at -171; ESPN's model has 75%. For: ESPN model 75% vs market 61%; line moved toward TB (-125 → -171).",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -2602,11 +2710,11 @@
   "stars": 2,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Mercedes-Benz Stadium, Atlanta"
  },
  "nfl-401873147": {
-  "_lastPick": "MIN ML (-328)",
+  "_lastPick": "MIN ML (-331)",
   "away": {
    "abbr": "WSH",
    "form": "LWLWW",
@@ -2710,23 +2818,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873147",
   "market": "Moneyline",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
-   "mlAway": "+265",
+   "mlAway": "+267",
    "mlAwayOpen": "+120",
-   "mlHome": "-328",
+   "mlHome": "-331",
    "mlHomeOpen": "-142",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "MIN -7",
    "spreadOpen": "MIN -2.5",
    "total": "42.5",
    "totalOpen": "46.5"
   },
-  "pick": "MIN ML (-328)",
-  "reason": "MIN are about 74% no-vig at -328; ESPN's model has 71%. For: line moved toward MIN (-142 → -328).",
+  "pick": "MIN ML (-331)",
+  "reason": "MIN are about 74% no-vig at -331; ESPN's model has 71%. For: line moved toward MIN (-142 → -331).",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -2734,7 +2842,7 @@
   "stars": 2,
   "start": "2026-12-27T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "U.S. Bank Stadium, Minneapolis"
  },
  "nfl-401873148": {
@@ -2746,14 +2854,15 @@
     "Karson Sharar (LB) – Out, Concussion",
     "Kedon Slovis (QB) – Out, Abdomen",
     "Jayden Williams (OT) – Injured Reserve, Knee",
-    "L.J. Collier (DE) – Injured Reserve, Knee"
+    "L.J. Collier (DE) – Injured Reserve, Knee",
+    "Hjalte Froholdt (C) – Injured Reserve, Knee"
    ],
    "name": "Arizona Cardinals",
    "record": "4-10",
    "short": "Cardinals",
    "teamId": "22"
   },
-  "confidence": 73,
+  "confidence": 68,
   "espnId": "401873148",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2765,7 +2874,11 @@
    "abbr": "NO",
    "form": "WLLLL",
    "injuries": [
-    "Barion Brown (WR) – Out, Knee"
+    "Martin Emerson Jr. (CB) – Out, Shin",
+    "Anfernee Jennings (LB) – Out, Hamstring",
+    "Barion Brown (WR) – Out, Knee",
+    "Tyler Shough (QB) – Out, Shoulder - AC Joint",
+    "CJ Donaldson (RB) – Injured Reserve, Knee"
    ],
    "name": "New Orleans Saints",
    "record": "4-10",
@@ -2802,15 +2915,50 @@
      "pos": "DE",
      "stale": false,
      "status": "Injured Reserve"
+    },
+    {
+     "detail": "Knee",
+     "player": "Hjalte Froholdt",
+     "pos": "C",
+     "stale": false,
+     "status": "Injured Reserve"
     }
    ],
    "home": [
+    {
+     "detail": "Shin",
+     "player": "Martin Emerson Jr.",
+     "pos": "CB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Anfernee Jennings",
+     "pos": "LB",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Knee",
      "player": "Barion Brown",
      "pos": "WR",
      "stale": false,
      "status": "Out"
+    },
+    {
+     "detail": "Shoulder - AC Joint",
+     "player": "Tyler Shough",
+     "pos": "QB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "CJ Donaldson",
+     "pos": "RB",
+     "stale": false,
+     "status": "Injured Reserve"
     }
    ]
   },
@@ -2818,16 +2966,16 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873148",
   "market": "Moneyline",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
-   "mlAway": "+222",
+   "mlAway": "+223",
    "mlAwayOpen": "+205",
    "mlHome": "-271",
    "mlHomeOpen": "-250",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "NO -6.5",
    "spreadOpen": "NO -5.5",
    "total": "44.5",
@@ -2835,14 +2983,16 @@
   },
   "pick": "NO ML (-271)",
   "reason": "NO are about 70% no-vig at -271; ESPN's model has 76%. For: ESPN model 76% vs market 70%; ARI QB Kedon Slovis out; last-5 scoring margin: NO -7.2, ARI -17.0.",
-  "risks": [],
+  "risks": [
+   "NO QB Tyler Shough out"
+  ],
   "side": "home",
   "slug": "nfl",
   "sport": "nfl",
   "stars": 4,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Caesars Superdome, New Orleans"
  },
  "nfl-401873149": {
@@ -2924,16 +3074,16 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873149",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
    "mlAway": "+136",
    "mlAwayOpen": "+340",
    "mlHome": "-162",
    "mlHomeOpen": "-440",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "BAL -3",
    "spreadOpen": "BAL -9.5",
    "total": "41.5",
@@ -2950,15 +3100,17 @@
   "stars": 1,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "M&T Bank Stadium, Baltimore"
  },
  "nfl-401873150": {
-  "_lastPick": "LAC ML (-209)",
+  "_lastPick": "LAC ML (-213)",
   "away": {
    "abbr": "LAC",
    "form": "LWLLL",
    "injuries": [
+    "Daiyan Henley (LB) – Out, Knee",
+    "Tre' Harris (WR) – Out, Back",
     "Isaiah World (OT) – Out, Knee - ACL"
    ],
    "name": "Los Angeles Chargers",
@@ -2978,7 +3130,10 @@
    "abbr": "MIA",
    "form": "LLLLL",
    "injuries": [
-    "Jalen Reagor (WR) – Doubtful, Groin"
+    "Jalen Reagor (WR) – Out, Groin",
+    "Jonah Savaiinaea (G) – Out, Ankle",
+    "Zayne Anderson (S) – Out, Neck",
+    "Trey Moore (LB) – Injured Reserve, Ankle"
    ],
    "name": "Miami Dolphins",
    "record": "1-13",
@@ -2988,6 +3143,20 @@
   "id": "nfl-401873150",
   "injuriesRaw": {
    "away": [
+    {
+     "detail": "Knee",
+     "player": "Daiyan Henley",
+     "pos": "LB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Back",
+     "player": "Tre' Harris",
+     "pos": "WR",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Knee - ACL",
      "player": "Isaiah World",
@@ -3002,7 +3171,28 @@
      "player": "Jalen Reagor",
      "pos": "WR",
      "stale": false,
-     "status": "Doubtful"
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Jonah Savaiinaea",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Neck",
+     "player": "Zayne Anderson",
+     "pos": "S",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Trey Moore",
+     "pos": "LB",
+     "stale": false,
+     "status": "Injured Reserve"
     }
    ]
   },
@@ -3010,26 +3200,26 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873150",
   "market": "Moneyline",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
-   "mlAway": "-209",
+   "mlAway": "-213",
    "mlAwayOpen": "-340",
-   "mlHome": "+174",
+   "mlHome": "+178",
    "mlHomeOpen": "+270",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "LAC -4.5",
    "spreadOpen": "LAC -7",
    "total": "42.5",
    "totalOpen": "44.5"
   },
-  "pick": "LAC ML (-209)",
-  "reason": "LAC are about 65% no-vig at -209; ESPN's model has 58%. For: last-5 scoring margin: MIA -17.2, LAC -4.6.",
+  "pick": "LAC ML (-213)",
+  "reason": "LAC are about 65% no-vig at -213; ESPN's model has 58%. For: last-5 scoring margin: MIA -17.2, LAC -4.6.",
   "risks": [
    "ESPN model only 58% vs market 65%",
-   "line drifted away (-340 → -209)"
+   "line drifted away (-340 → -213)"
   ],
   "side": "away",
   "slug": "nfl",
@@ -3037,7 +3227,7 @@
   "stars": 2,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Hard Rock Stadium, Miami Gardens"
  },
  "nfl-401873151": {
@@ -3045,8 +3235,9 @@
    "abbr": "NE",
    "form": "WLWWL",
    "injuries": [
-    "Drake Maye (QB) – Out, Lower Leg",
-    "TreVeyon Henderson (RB) – Injured Reserve, Illness"
+    "Reggie Gilliam (FB) – Out, Wrist",
+    "TreVeyon Henderson (RB) – Injured Reserve, Illness",
+    "Drake Maye (QB) – Out, Lower Leg"
    ],
    "name": "New England Patriots",
    "record": "8-6",
@@ -3077,9 +3268,9 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Lower Leg",
-     "player": "Drake Maye",
-     "pos": "QB",
+     "detail": "Wrist",
+     "player": "Reggie Gilliam",
+     "pos": "FB",
      "stale": false,
      "status": "Out"
     },
@@ -3089,6 +3280,13 @@
      "pos": "RB",
      "stale": false,
      "status": "Injured Reserve"
+    },
+    {
+     "detail": "Lower Leg",
+     "player": "Drake Maye",
+     "pos": "QB",
+     "stale": false,
+     "status": "Out"
     }
    ],
    "home": [
@@ -3111,23 +3309,23 @@
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873151",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
-   "mlAway": "+128",
+   "mlAway": "+127",
    "mlAwayOpen": "-285",
-   "mlHome": "-152",
+   "mlHome": "-150",
    "mlHomeOpen": "+230",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "NYJ -3",
    "spreadOpen": "NE -6.5",
    "total": "41.5",
    "totalOpen": "41.5"
   },
   "pick": "Pass",
-  "reason": "NYJ about 58% no-vig at -152; no edge worth a pick.",
+  "reason": "NYJ about 58% no-vig at -150; no edge worth a pick.",
   "risks": [
    "ESPN model only 46% vs market 58%"
   ],
@@ -3136,7 +3334,7 @@
   "stars": 1,
   "start": "2026-12-27T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "MetLife Stadium, East Rutherford"
  },
  "nfl-401873152": {
@@ -3145,6 +3343,7 @@
    "form": "WLWLL",
    "injuries": [
     "John Franklin-Myers (DE) – Out, Concussion",
+    "Truman Jones (DE) – Out, Hamstring",
     "Carnell Tate (WR) – Out, Ankle",
     "Jackson Slater (G) – Injured Reserve, Foot",
     "Wan'Dale Robinson (WR) – Injured Reserve, Ankle"
@@ -3165,7 +3364,10 @@
   "home": {
    "abbr": "LV",
    "form": "LLWLL",
-   "injuries": [],
+   "injuries": [
+    "Michael Mayer (TE) – Out, Knee",
+    "Jeremy Chinn (S) – Out, Back"
+   ],
    "name": "Las Vegas Raiders",
    "record": "5-9",
    "short": "Raiders",
@@ -3177,6 +3379,13 @@
     {
      "detail": "Concussion",
      "player": "John Franklin-Myers",
+     "pos": "DE",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Truman Jones",
      "pos": "DE",
      "stale": false,
      "status": "Out"
@@ -3203,51 +3412,71 @@
      "status": "Injured Reserve"
     }
    ],
-   "home": []
+   "home": [
+    {
+     "detail": "Knee",
+     "player": "Michael Mayer",
+     "pos": "TE",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Back",
+     "player": "Jeremy Chinn",
+     "pos": "S",
+     "stale": false,
+     "status": "Out"
+    }
+   ]
   },
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873152",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
-   "mlAway": "+130",
+   "mlAway": "+133",
    "mlAwayOpen": "+105",
-   "mlHome": "-154",
+   "mlHome": "-157",
    "mlHomeOpen": "-125",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "LV -3",
    "spreadOpen": "LV -1.5",
    "total": "51.5",
    "totalOpen": "43.5"
   },
   "pick": "Pass",
-  "reason": "LV about 58% no-vig at -154; no edge worth a pick.",
+  "reason": "LV about 59% no-vig at -157; no edge worth a pick.",
   "risks": [
-   "ESPN model only 47% vs market 58%"
+   "ESPN model only 47% vs market 59%"
   ],
   "slug": "nfl",
   "sport": "nfl",
   "stars": 1,
   "start": "2026-12-27T21:05Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Allegiant Stadium, Las Vegas"
  },
  "nfl-401873153": {
-  "_lastPick": "SF ML (-177)",
+  "_lastPick": "SF ML (-155)",
   "away": {
    "abbr": "SF",
    "form": "WWWWW",
-   "injuries": [],
+   "injuries": [
+    "Deommodore Lenoir (CB) – Out, Knee - MCL",
+    "Dominick Puni (G) – Out, Knee",
+    "Deebo Samuel Sr. (WR) – Out, Shoulder",
+    "Mike Evans (WR) – Out, Achilles"
+   ],
    "name": "San Francisco 49ers",
    "record": "13-1",
    "short": "49ers",
    "teamId": "25"
   },
-  "confidence": 60,
+  "confidence": 58,
   "espnId": "401873153",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -3259,8 +3488,10 @@
    "abbr": "KC",
    "form": "LLWLW",
    "injuries": [
-    "Felix Anudike-Uzomah (DE) – Doubtful, Elbow",
-    "Melvin Smith Jr. (CB) – Injured Reserve, Hand"
+    "Felix Anudike-Uzomah (DE) – Out, Elbow",
+    "Omarr Norman-Lott (DT) – Out, Knee",
+    "Melvin Smith Jr. (CB) – Injured Reserve, Hand",
+    "Tyquan Thornton (WR) – Injured Reserve, Ankle"
    ],
    "name": "Kansas City Chiefs",
    "record": "9-5",
@@ -3269,19 +3500,62 @@
   },
   "id": "nfl-401873153",
   "injuriesRaw": {
-   "away": [],
+   "away": [
+    {
+     "detail": "Knee - MCL",
+     "player": "Deommodore Lenoir",
+     "pos": "CB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Dominick Puni",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Shoulder",
+     "player": "Deebo Samuel Sr.",
+     "pos": "WR",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Achilles",
+     "player": "Mike Evans",
+     "pos": "WR",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
    "home": [
     {
      "detail": "Elbow",
      "player": "Felix Anudike-Uzomah",
      "pos": "DE",
      "stale": false,
-     "status": "Doubtful"
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Omarr Norman-Lott",
+     "pos": "DT",
+     "stale": false,
+     "status": "Out"
     },
     {
      "detail": "Hand",
      "player": "Melvin Smith Jr.",
      "pos": "CB",
+     "stale": false,
+     "status": "Injured Reserve"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Tyquan Thornton",
+     "pos": "WR",
      "stale": false,
      "status": "Injured Reserve"
     }
@@ -3291,23 +3565,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873153",
   "market": "Moneyline",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
-   "mlAway": "-177",
+   "mlAway": "-155",
    "mlAwayOpen": "+130",
-   "mlHome": "+149",
+   "mlHome": "+131",
    "mlHomeOpen": "-155",
-   "provider": "Draft Kings",
-   "spread": "SF -3",
+   "provider": "DraftKings",
+   "spread": "SF -2.5",
    "spreadOpen": "KC -2.5",
-   "total": "47.5",
+   "total": "46.5",
    "totalOpen": "46.5"
   },
-  "pick": "SF ML (-177)",
-  "reason": "SF are about 61% no-vig at -177; ESPN's model has 60%. For: line moved toward SF (+130 → -177); form WWWWW vs LLWLW; last-5 scoring margin: KC +3.6, SF +12.6.",
+  "pick": "SF ML (-155)",
+  "reason": "SF are about 58% no-vig at -155; ESPN's model has 60%. For: line moved toward SF (+130 → -155); form WWWWW vs LLWLW; last-5 scoring margin: KC +3.6, SF +12.6.",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -3315,7 +3589,7 @@
   "stars": 2,
   "start": "2026-12-27T21:25Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Arrowhead Stadium, Kansas City"
  },
  "nfl-401873154": {
@@ -3323,7 +3597,9 @@
    "abbr": "JAX",
    "form": "WWLWL",
    "injuries": [
-    "Zach Durfee (DE) – Injured Reserve, Oblique"
+    "LeQuint Allen Jr. (RB) – Out, Shoulder",
+    "Zach Durfee (DE) – Injured Reserve, Oblique",
+    "Cole Van Lanen (OT) – Injured Reserve, Ankle"
    ],
    "name": "Jacksonville Jaguars",
    "record": "10-4",
@@ -3342,8 +3618,10 @@
    "abbr": "DAL",
    "form": "LLLWL",
    "injuries": [
+    "Camden Brown (WR) – Out, Collarbone",
     "Tyler Goodson (RB) – Injured Reserve, Knee - ACL + MCL",
-    "DaRon Bland (CB) – Injured Reserve, Ankle"
+    "DaRon Bland (CB) – Injured Reserve, Ankle",
+    "Jake Ferguson (TE) – Injured Reserve, Knee - MCL"
    ],
    "name": "Dallas Cowboys",
    "record": "5-9",
@@ -3354,14 +3632,35 @@
   "injuriesRaw": {
    "away": [
     {
+     "detail": "Shoulder",
+     "player": "LeQuint Allen Jr.",
+     "pos": "RB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
      "detail": "Oblique",
      "player": "Zach Durfee",
      "pos": "DE",
      "stale": false,
      "status": "Injured Reserve"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Cole Van Lanen",
+     "pos": "OT",
+     "stale": false,
+     "status": "Injured Reserve"
     }
    ],
    "home": [
+    {
+     "detail": "Collarbone",
+     "player": "Camden Brown",
+     "pos": "WR",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Knee - ACL + MCL",
      "player": "Tyler Goodson",
@@ -3375,22 +3674,29 @@
      "pos": "CB",
      "stale": false,
      "status": "Injured Reserve"
+    },
+    {
+     "detail": "Knee - MCL",
+     "player": "Jake Ferguson",
+     "pos": "TE",
+     "stale": false,
+     "status": "Injured Reserve"
     }
    ]
   },
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873154",
   "news": [
-   "Cardinals RB Jeremiyah Love to play, will be on snap count vs. Saints",
-   "Bears center Jones replaces Bradbury, makes first NFL start",
-   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals"
+   "Cold weather, bold fashion: Micah Parsons leads NFL Week 16 arrivals",
+   "Packers' Zaire Franklin adamant he did not try to injure Kyle Monangai",
+   "Schottenheimer: Cowboys' scout team cards found, not game plan"
   ],
   "odds": {
    "mlAway": "-206",
    "mlAwayOpen": "+120",
    "mlHome": "+172",
    "mlHomeOpen": "-142",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "JAX -3.5",
    "spreadOpen": "DAL -2.5",
    "total": "55.5",
@@ -3406,7 +3712,7 @@
   "stars": 1,
   "start": "2026-12-28T01:20Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "AT&T Stadium, Arlington"
  },
  "soccer-401878731": {
@@ -3418,7 +3724,7 @@
    "short": "Bournemouth",
    "teamId": "349"
   },
-  "confidence": 39,
+  "confidence": 40,
   "espnId": "401878731",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3434,14 +3740,14 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878731",
   "news": [
+   "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
    "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "Which Premier League players are banned for Boxing Day?"
+   "ESPN FC's favorite home, away and third kits from Premier League clubs"
   ],
   "odds": {
-   "mlAway": "+210",
+   "mlAway": "+220",
    "mlAwayOpen": "+235",
-   "mlDraw": "+255",
+   "mlDraw": "+250",
    "mlHome": "+125",
    "mlHomeOpen": "+110",
    "provider": "DraftKings",
@@ -3451,14 +3757,14 @@
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Spurs about 42% no-vig at +125; no edge worth a pick.",
+  "reason": "Spurs about 43% no-vig at +125; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-26T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Tottenham Hotspur Stadium, London"
  },
  "soccer-401878732": {
@@ -3470,7 +3776,7 @@
    "short": "Man City",
    "teamId": "382"
   },
-  "confidence": 47,
+  "confidence": 46,
   "espnId": "401878732",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3486,24 +3792,24 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878732",
   "news": [
+   "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
    "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "Which Premier League players are banned for Boxing Day?"
+   "ESPN FC's favorite home, away and third kits from Premier League clubs"
   ],
   "odds": {
-   "mlAway": "-115",
+   "mlAway": "-110",
    "mlAwayOpen": "-125",
-   "mlDraw": "+310",
-   "mlHome": "+275",
+   "mlDraw": "+300",
+   "mlHome": "+265",
    "mlHomeOpen": "+280",
    "provider": "DraftKings",
-   "spread": "MNC -115",
+   "spread": "MNC -110",
    "spreadOpen": "MNC -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Man City about 51% no-vig at -115; no edge worth a pick.",
+  "reason": "Man City about 50% no-vig at -110; no edge worth a pick.",
   "risks": [
    "opponent in better form (WWLWW)"
   ],
@@ -3512,11 +3818,11 @@
   "stars": 1,
   "start": "2026-12-26T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "St. James' Park, Newcastle-upon-Tyne"
  },
  "soccer-401878733": {
-  "_lastPick": "Liverpool ML (-205)",
+  "_lastPick": "Liverpool ML (-210)",
   "away": {
    "abbr": "LIV",
    "form": "WWDLL",
@@ -3542,24 +3848,24 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401878733",
   "market": "Moneyline",
   "news": [
+   "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
    "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "Which Premier League players are banned for Boxing Day?"
+   "ESPN FC's favorite home, away and third kits from Premier League clubs"
   ],
   "odds": {
-   "mlAway": "-205",
+   "mlAway": "-210",
    "mlAwayOpen": "-205",
-   "mlDraw": "+370",
+   "mlDraw": "+380",
    "mlHome": "+500",
    "mlHomeOpen": "+475",
    "provider": "DraftKings",
-   "spread": "LIV -205",
+   "spread": "LIV -210",
    "spreadOpen": "LIV -1.5",
    "total": "3.5",
    "totalOpen": "2.5"
   },
-  "pick": "Liverpool ML (-205)",
-  "reason": "Liverpool are about 64% no-vig at -205. For: last-5 shots-on-target margin: HUL -0.6, LIV +1.4.",
+  "pick": "Liverpool ML (-210)",
+  "reason": "Liverpool are about 64% no-vig at -210. For: last-5 shots-on-target margin: HUL -0.6, LIV +1.4.",
   "risks": [],
   "side": "away",
   "slug": "eng.1",
@@ -3567,7 +3873,7 @@
   "stars": 2,
   "start": "2026-12-26T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "The MKM Stadium, Hull"
  },
  "soccer-401878734": {
@@ -3595,9 +3901,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878734",
   "news": [
+   "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
    "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "Which Premier League players are banned for Boxing Day?"
+   "ESPN FC's favorite home, away and third kits from Premier League clubs"
   ],
   "odds": {
    "mlAway": "-115",
@@ -3619,7 +3925,7 @@
   "stars": 1,
   "start": "2026-12-26T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Craven Cottage, London"
  },
  "soccer-401878735": {
@@ -3649,9 +3955,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401878735",
   "market": "Moneyline",
   "news": [
+   "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
    "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "Which Premier League players are banned for Boxing Day?"
+   "ESPN FC's favorite home, away and third kits from Premier League clubs"
   ],
   "odds": {
    "mlAway": "-240",
@@ -3674,7 +3980,7 @@
   "stars": 3,
   "start": "2026-12-27T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Selhurst Park, London"
  },
  "soccer-401878736": {
@@ -3702,9 +4008,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878736",
   "news": [
+   "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
    "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "Which Premier League players are banned for Boxing Day?"
+   "ESPN FC's favorite home, away and third kits from Premier League clubs"
   ],
   "odds": {
    "mlAway": "-155",
@@ -3726,7 +4032,7 @@
   "stars": 1,
   "start": "2026-12-27T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Coventry Building Society Arena, Coventry"
  },
  "soccer-401878737": {
@@ -3754,9 +4060,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878737",
   "news": [
+   "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
    "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "Which Premier League players are banned for Boxing Day?"
+   "ESPN FC's favorite home, away and third kits from Premier League clubs"
   ],
   "odds": {
    "mlAway": "+235",
@@ -3778,7 +4084,7 @@
   "stars": 1,
   "start": "2026-12-26T12:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Villa Park, Birmingham"
  },
  "soccer-401879195": {
@@ -3806,9 +4112,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879195",
   "news": [
+   "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
    "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "Which Premier League players are banned for Boxing Day?"
+   "ESPN FC's favorite home, away and third kits from Premier League clubs"
   ],
   "odds": {
    "mlAway": "+240",
@@ -3830,7 +4136,7 @@
   "stars": 1,
   "start": "2026-12-27T16:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Old Trafford, Manchester"
  },
  "soccer-401879196": {
@@ -3858,9 +4164,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879196",
   "news": [
+   "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
    "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "Which Premier League players are banned for Boxing Day?"
+   "ESPN FC's favorite home, away and third kits from Premier League clubs"
   ],
   "odds": {
    "mlAway": "-150",
@@ -3882,7 +4188,7 @@
   "stars": 1,
   "start": "2026-12-26T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Portman Road, Ipswich"
  },
  "soccer-401879197": {
@@ -3910,9 +4216,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879197",
   "news": [
+   "Tottenham boss De Zerbi on struggling Solanke: 'I hugged him many times'",
    "Transfer rumors, news: Arsenal eye loan move for Real Madrid's Vinícius Júnior",
-   "ESPN FC's favorite home, away and third kits from Premier League clubs",
-   "Which Premier League players are banned for Boxing Day?"
+   "ESPN FC's favorite home, away and third kits from Premier League clubs"
   ],
   "odds": {
    "mlAway": "+330",
@@ -3934,7 +4240,7 @@
   "stars": 1,
   "start": "2026-12-26T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-25T20:36:20Z",
+  "updatedAt": "2026-12-26T00:32:46Z",
   "venue": "Hill Dickinson Stadium, Liverpool"
  }
 }
