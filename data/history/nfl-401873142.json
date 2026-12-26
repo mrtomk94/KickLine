@@ -1,0 +1,150 @@
+{
+ "id": "nfl-401873142",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-25T21:30Z",
+ "home": {
+  "name": "Denver Broncos",
+  "abbr": "DEN",
+  "teamId": "7",
+  "score": 20.0
+ },
+ "away": {
+  "name": "Buffalo Bills",
+  "abbr": "BUF",
+  "teamId": "2",
+  "score": 24.0
+ },
+ "odds": {
+  "mlAway": "-167",
+  "mlAwayOpen": "-125",
+  "mlHome": "+141",
+  "mlHomeOpen": "+105",
+  "provider": "Draft Kings",
+  "spread": "BUF -3",
+  "spreadOpen": "BUF -1.5",
+  "total": "53.5",
+  "totalOpen": "46.5"
+ },
+ "espnWinProb": {
+  "away": 59.4,
+  "home": 40.2
+ },
+ "teams": {
+  "away": {
+   "abbr": "BUF",
+   "stats": {
+    "firstDowns": "22",
+    "firstDownsPassing": "15",
+    "firstDownsRushing": "4",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "8-13",
+    "fourthDownEff": "1-1",
+    "totalOffensivePlays": "65",
+    "totalYards": "362",
+    "yardsPerPlay": "5.6",
+    "totalDrives": "9",
+    "netPassingYards": "280",
+    "completionAttempts": "26/39",
+    "yardsPerPass": "6.5",
+    "interceptions": "0",
+    "sacksYardsLost": "4-11",
+    "rushingYards": "82",
+    "rushingAttempts": "22",
+    "yardsPerRushAttempt": "3.7",
+    "redZoneAttempts": "2-3",
+    "totalPenaltiesYards": "5-60",
+    "turnovers": "2",
+    "fumblesLost": "2",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "30:46"
+   }
+  },
+  "home": {
+   "abbr": "DEN",
+   "stats": {
+    "firstDowns": "21",
+    "firstDownsPassing": "14",
+    "firstDownsRushing": "5",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "5-14",
+    "fourthDownEff": "2-2",
+    "totalOffensivePlays": "66",
+    "totalYards": "377",
+    "yardsPerPlay": "5.7",
+    "totalDrives": "9",
+    "netPassingYards": "311",
+    "completionAttempts": "28/46",
+    "yardsPerPass": "6.8",
+    "interceptions": "0",
+    "sacksYardsLost": "0-0",
+    "rushingYards": "66",
+    "rushingAttempts": "20",
+    "yardsPerRushAttempt": "3.3",
+    "redZoneAttempts": "1-4",
+    "totalPenaltiesYards": "8-60",
+    "turnovers": "1",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "29:14"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "8:50",
+   "team": "DEN",
+   "text": "Wil Lutz 23 Yd Field Goal "
+  },
+  {
+   "period": 1,
+   "clock": "3:54",
+   "team": "BUF",
+   "text": "Tyler Bass 43 Yd Field Goal "
+  },
+  {
+   "period": 2,
+   "clock": "3:19",
+   "team": "BUF",
+   "text": "Dalton Kincaid 5 Yd pass from Josh Allen (Tyler Bass Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "0:47",
+   "team": "DEN",
+   "text": "Wil Lutz 27 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "3:18",
+   "team": "DEN",
+   "text": "Wil Lutz 44 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "10:40",
+   "team": "DEN",
+   "text": "Pat Bryant 2 Yd pass from Bo Nix (Bo Nix Run for Two-Point Conversion)"
+  },
+  {
+   "period": 4,
+   "clock": "3:35",
+   "team": "BUF",
+   "text": "Khalil Shakir 7 Yd pass from Josh Allen (Tyler Bass Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "1:30",
+   "team": "DEN",
+   "text": "Wil Lutz 32 Yd Field Goal "
+  },
+  {
+   "period": 4,
+   "clock": "1:10",
+   "team": "BUF",
+   "text": "DJ Moore 46 Yd pass from Josh Allen (Tyler Bass Kick)"
+  }
+ ]
+}

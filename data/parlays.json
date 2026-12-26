@@ -68510,12 +68510,145 @@
   "size": 9,
   "status": "open"
  },
- "20261226-0032-3": {
-  "americanOdds": "+120",
-  "batch": "20261226-0032",
-  "createdAt": "2026-12-26T00:32:46Z",
-  "decimalOdds": 2.195,
-  "estHitPct": 33.8,
+ "20261226-0635-10": {
+  "americanOdds": "+2696",
+  "batch": "20261226-0635",
+  "createdAt": "2026-12-26T06:35:46Z",
+  "decimalOdds": 27.96,
+  "estHitPct": 1.4,
+  "impliedPct": 3.6,
+  "legs": [
+   {
+    "confidence": 71,
+    "gameId": "nfl-401873145",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "CIN @ IND",
+    "pick": "CIN ML (-430)",
+    "price": "-430",
+    "sport": "nfl",
+    "stars": 2,
+    "start": "2026-12-26T21:30Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873155",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "NYG @ DET",
+    "pick": "DET ML (-274)",
+    "price": "-274",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-29T01:15Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873147",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "WSH @ MIN",
+    "pick": "MIN ML (-331)",
+    "price": "-331",
+    "sport": "nfl",
+    "stars": 2,
+    "start": "2026-12-27T01:00Z"
+   },
+   {
+    "confidence": 68,
+    "gameId": "nfl-401873148",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "ARI @ NO",
+    "pick": "NO ML (-273)",
+    "price": "-273",
+    "sport": "nfl",
+    "stars": 4,
+    "start": "2026-12-27T18:00Z"
+   },
+   {
+    "confidence": 65,
+    "gameId": "soccer-401878735",
+    "league": "Premier League",
+    "market": "Moneyline",
+    "matchup": "ARS @ CRY",
+    "pick": "Arsenal ML (-240)",
+    "price": "-240",
+    "sport": "soccer",
+    "stars": 3,
+    "start": "2026-12-27T19:00Z"
+   },
+   {
+    "confidence": 63,
+    "gameId": "ncaaf-401874419",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "ILL @ UNC",
+    "pick": "UNC ML (-278)",
+    "price": "-278",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-26T20:30Z"
+   },
+   {
+    "confidence": 63,
+    "gameId": "nfl-401873146",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "TB @ ATL",
+    "pick": "TB ML (-172)",
+    "price": "-172",
+    "sport": "nfl",
+    "stars": 2,
+    "start": "2026-12-27T18:00Z"
+   },
+   {
+    "confidence": 62,
+    "gameId": "ncaaf-401915453",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "DUKE @ ARIZ",
+    "pick": "ARIZ ML (-218)",
+    "price": "-218",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-28T22:00Z"
+   },
+   {
+    "confidence": 61,
+    "gameId": "ncaaf-401874418",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "JMU @ PITT",
+    "pick": "JMU ML (-265)",
+    "price": "-265",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-26T19:00Z"
+   },
+   {
+    "confidence": 60,
+    "gameId": "soccer-401878733",
+    "league": "Premier League",
+    "market": "Moneyline",
+    "matchup": "LIV @ HUL",
+    "pick": "Liverpool ML (-190)",
+    "price": "-190",
+    "sport": "soccer",
+    "stars": 2,
+    "start": "2026-12-26T17:30Z"
+   }
+  ],
+  "note": "10 legs, about a 1-in-71 shot. 10 legs qualified.",
+  "size": 10,
+  "status": "open"
+ },
+ "20261226-0635-3": {
+  "americanOdds": "+119",
+  "batch": "20261226-0635",
+  "createdAt": "2026-12-26T06:35:46Z",
+  "decimalOdds": 2.191,
+  "estHitPct": 34.8,
   "impliedPct": 45.6,
   "legs": [
    {
@@ -68524,11 +68657,23 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "CIN @ IND",
-    "pick": "CIN ML (-432)",
-    "price": "-432",
+    "pick": "CIN ML (-430)",
+    "price": "-430",
     "sport": "nfl",
     "stars": 2,
     "start": "2026-12-26T21:30Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873155",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "NYG @ DET",
+    "pick": "DET ML (-274)",
+    "price": "-274",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-29T01:15Z"
    },
    {
     "confidence": 70,
@@ -68541,32 +68686,32 @@
     "sport": "nfl",
     "stars": 2,
     "start": "2026-12-27T01:00Z"
-   },
-   {
-    "confidence": 68,
-    "gameId": "nfl-401873148",
-    "league": "NFL",
-    "market": "Moneyline",
-    "matchup": "ARI @ NO",
-    "pick": "NO ML (-271)",
-    "price": "-271",
-    "sport": "nfl",
-    "stars": 4,
-    "start": "2026-12-27T18:00Z"
    }
   ],
   "note": "Safest of the set, about a 1-in-3 shot.",
   "size": 3,
   "status": "open"
  },
- "20261226-0032-3b": {
-  "americanOdds": "+208",
-  "batch": "20261226-0032",
-  "createdAt": "2026-12-26T00:32:46Z",
-  "decimalOdds": 3.077,
-  "estHitPct": 25.8,
-  "impliedPct": 32.5,
+ "20261226-0635-3b": {
+  "americanOdds": "+163",
+  "batch": "20261226-0635",
+  "createdAt": "2026-12-26T06:35:46Z",
+  "decimalOdds": 2.632,
+  "estHitPct": 27.8,
+  "impliedPct": 38.0,
   "legs": [
+   {
+    "confidence": 68,
+    "gameId": "nfl-401873148",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "ARI @ NO",
+    "pick": "NO ML (-273)",
+    "price": "-273",
+    "sport": "nfl",
+    "stars": 4,
+    "start": "2026-12-27T18:00Z"
+   },
    {
     "confidence": 65,
     "gameId": "soccer-401878735",
@@ -68585,23 +68730,11 @@
     "league": "College Football",
     "market": "Moneyline",
     "matchup": "ILL @ UNC",
-    "pick": "UNC ML (-270)",
-    "price": "-270",
+    "pick": "UNC ML (-278)",
+    "price": "-278",
     "sport": "ncaaf",
     "stars": 2,
     "start": "2026-12-26T20:30Z"
-   },
-   {
-    "confidence": 63,
-    "gameId": "nfl-401873146",
-    "league": "NFL",
-    "market": "Moneyline",
-    "matchup": "TB @ ATL",
-    "pick": "TB ML (-171)",
-    "price": "-171",
-    "sport": "nfl",
-    "stars": 2,
-    "start": "2026-12-27T18:00Z"
    }
   ],
   "note": "Second 3-leg from candidates 4-6.",
@@ -68609,13 +68742,13 @@
   "status": "open",
   "ticket": "3b"
  },
- "20261226-0032-4": {
-  "americanOdds": "+211",
-  "batch": "20261226-0032",
-  "createdAt": "2026-12-26T00:32:46Z",
-  "decimalOdds": 3.11,
-  "estHitPct": 22.0,
-  "impliedPct": 32.2,
+ "20261226-0635-4": {
+  "americanOdds": "+199",
+  "batch": "20261226-0635",
+  "createdAt": "2026-12-26T06:35:46Z",
+  "decimalOdds": 2.993,
+  "estHitPct": 23.7,
+  "impliedPct": 33.4,
   "legs": [
    {
     "confidence": 71,
@@ -68623,11 +68756,23 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "CIN @ IND",
-    "pick": "CIN ML (-432)",
-    "price": "-432",
+    "pick": "CIN ML (-430)",
+    "price": "-430",
     "sport": "nfl",
     "stars": 2,
     "start": "2026-12-26T21:30Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873155",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "NYG @ DET",
+    "pick": "DET ML (-274)",
+    "price": "-274",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-29T01:15Z"
    },
    {
     "confidence": 70,
@@ -68647,36 +68792,24 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "ARI @ NO",
-    "pick": "NO ML (-271)",
-    "price": "-271",
+    "pick": "NO ML (-273)",
+    "price": "-273",
     "sport": "nfl",
     "stars": 4,
     "start": "2026-12-27T18:00Z"
-   },
-   {
-    "confidence": 65,
-    "gameId": "soccer-401878735",
-    "league": "Premier League",
-    "market": "Moneyline",
-    "matchup": "ARS @ CRY",
-    "pick": "Arsenal ML (-240)",
-    "price": "-240",
-    "sport": "soccer",
-    "stars": 3,
-    "start": "2026-12-27T19:00Z"
    }
   ],
-  "note": "4 legs, about a 1-in-5 shot.",
+  "note": "4 legs, about a 1-in-4 shot.",
   "size": 4,
   "status": "open"
  },
- "20261226-0032-5": {
-  "americanOdds": "+326",
-  "batch": "20261226-0032",
-  "createdAt": "2026-12-26T00:32:46Z",
-  "decimalOdds": 4.262,
-  "estHitPct": 13.8,
-  "impliedPct": 23.5,
+ "20261226-0635-5": {
+  "americanOdds": "+324",
+  "batch": "20261226-0635",
+  "createdAt": "2026-12-26T06:35:46Z",
+  "decimalOdds": 4.24,
+  "estHitPct": 15.4,
+  "impliedPct": 23.6,
   "legs": [
    {
     "confidence": 71,
@@ -68684,11 +68817,23 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "CIN @ IND",
-    "pick": "CIN ML (-432)",
-    "price": "-432",
+    "pick": "CIN ML (-430)",
+    "price": "-430",
     "sport": "nfl",
     "stars": 2,
     "start": "2026-12-26T21:30Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873155",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "NYG @ DET",
+    "pick": "DET ML (-274)",
+    "price": "-274",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-29T01:15Z"
    },
    {
     "confidence": 70,
@@ -68708,8 +68853,8 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "ARI @ NO",
-    "pick": "NO ML (-271)",
-    "price": "-271",
+    "pick": "NO ML (-273)",
+    "price": "-273",
     "sport": "nfl",
     "stars": 4,
     "start": "2026-12-27T18:00Z"
@@ -68725,31 +68870,19 @@
     "sport": "soccer",
     "stars": 3,
     "start": "2026-12-27T19:00Z"
-   },
-   {
-    "confidence": 63,
-    "gameId": "ncaaf-401874419",
-    "league": "College Football",
-    "market": "Moneyline",
-    "matchup": "ILL @ UNC",
-    "pick": "UNC ML (-270)",
-    "price": "-270",
-    "sport": "ncaaf",
-    "stars": 2,
-    "start": "2026-12-26T20:30Z"
    }
   ],
-  "note": "5 legs, about a 1-in-7 shot.",
+  "note": "5 legs, about a 1-in-6 shot.",
   "size": 5,
   "status": "open"
  },
- "20261226-0032-6": {
-  "americanOdds": "+575",
-  "batch": "20261226-0032",
-  "createdAt": "2026-12-26T00:32:46Z",
-  "decimalOdds": 6.754,
-  "estHitPct": 8.7,
-  "impliedPct": 14.8,
+ "20261226-0635-6": {
+  "americanOdds": "+477",
+  "batch": "20261226-0635",
+  "createdAt": "2026-12-26T06:35:46Z",
+  "decimalOdds": 5.766,
+  "estHitPct": 9.7,
+  "impliedPct": 17.3,
   "legs": [
    {
     "confidence": 71,
@@ -68757,11 +68890,23 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "CIN @ IND",
-    "pick": "CIN ML (-432)",
-    "price": "-432",
+    "pick": "CIN ML (-430)",
+    "price": "-430",
     "sport": "nfl",
     "stars": 2,
     "start": "2026-12-26T21:30Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873155",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "NYG @ DET",
+    "pick": "DET ML (-274)",
+    "price": "-274",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-29T01:15Z"
    },
    {
     "confidence": 70,
@@ -68781,8 +68926,8 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "ARI @ NO",
-    "pick": "NO ML (-271)",
-    "price": "-271",
+    "pick": "NO ML (-273)",
+    "price": "-273",
     "sport": "nfl",
     "stars": 4,
     "start": "2026-12-27T18:00Z"
@@ -68805,36 +68950,24 @@
     "league": "College Football",
     "market": "Moneyline",
     "matchup": "ILL @ UNC",
-    "pick": "UNC ML (-270)",
-    "price": "-270",
+    "pick": "UNC ML (-278)",
+    "price": "-278",
     "sport": "ncaaf",
     "stars": 2,
     "start": "2026-12-26T20:30Z"
-   },
-   {
-    "confidence": 63,
-    "gameId": "nfl-401873146",
-    "league": "NFL",
-    "market": "Moneyline",
-    "matchup": "TB @ ATL",
-    "pick": "TB ML (-171)",
-    "price": "-171",
-    "sport": "nfl",
-    "stars": 2,
-    "start": "2026-12-27T18:00Z"
    }
   ],
-  "note": "6 legs, about a 1-in-11 shot.",
+  "note": "6 legs, about a 1-in-10 shot.",
   "size": 6,
   "status": "open"
  },
- "20261226-0032-7": {
-  "americanOdds": "+885",
-  "batch": "20261226-0032",
-  "createdAt": "2026-12-26T00:32:46Z",
-  "decimalOdds": 9.852,
-  "estHitPct": 5.4,
-  "impliedPct": 10.2,
+ "20261226-0635-7": {
+  "americanOdds": "+812",
+  "batch": "20261226-0635",
+  "createdAt": "2026-12-26T06:35:46Z",
+  "decimalOdds": 9.118,
+  "estHitPct": 6.1,
+  "impliedPct": 11.0,
   "legs": [
    {
     "confidence": 71,
@@ -68842,11 +68975,23 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "CIN @ IND",
-    "pick": "CIN ML (-432)",
-    "price": "-432",
+    "pick": "CIN ML (-430)",
+    "price": "-430",
     "sport": "nfl",
     "stars": 2,
     "start": "2026-12-26T21:30Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873155",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "NYG @ DET",
+    "pick": "DET ML (-274)",
+    "price": "-274",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-29T01:15Z"
    },
    {
     "confidence": 70,
@@ -68866,8 +69011,8 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "ARI @ NO",
-    "pick": "NO ML (-271)",
-    "price": "-271",
+    "pick": "NO ML (-273)",
+    "price": "-273",
     "sport": "nfl",
     "stars": 4,
     "start": "2026-12-27T18:00Z"
@@ -68890,8 +69035,8 @@
     "league": "College Football",
     "market": "Moneyline",
     "matchup": "ILL @ UNC",
-    "pick": "UNC ML (-270)",
-    "price": "-270",
+    "pick": "UNC ML (-278)",
+    "price": "-278",
     "sport": "ncaaf",
     "stars": 2,
     "start": "2026-12-26T20:30Z"
@@ -68902,36 +69047,24 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "TB @ ATL",
-    "pick": "TB ML (-171)",
-    "price": "-171",
+    "pick": "TB ML (-172)",
+    "price": "-172",
     "sport": "nfl",
     "stars": 2,
     "start": "2026-12-27T18:00Z"
-   },
-   {
-    "confidence": 62,
-    "gameId": "ncaaf-401915453",
-    "league": "College Football",
-    "market": "Moneyline",
-    "matchup": "DUKE @ ARIZ",
-    "pick": "ARIZ ML (-218)",
-    "price": "-218",
-    "sport": "ncaaf",
-    "stars": 2,
-    "start": "2026-12-28T22:00Z"
    }
   ],
-  "note": "7 legs, about a 1-in-19 shot.",
+  "note": "7 legs, about a 1-in-16 shot.",
   "size": 7,
   "status": "open"
  },
- "20261226-0032-8": {
-  "americanOdds": "+1354",
-  "batch": "20261226-0032",
-  "createdAt": "2026-12-26T00:32:46Z",
-  "decimalOdds": 14.544,
-  "estHitPct": 3.4,
-  "impliedPct": 6.9,
+ "20261226-0635-8": {
+  "americanOdds": "+1230",
+  "batch": "20261226-0635",
+  "createdAt": "2026-12-26T06:35:46Z",
+  "decimalOdds": 13.3,
+  "estHitPct": 3.8,
+  "impliedPct": 7.5,
   "legs": [
    {
     "confidence": 71,
@@ -68939,11 +69072,23 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "CIN @ IND",
-    "pick": "CIN ML (-432)",
-    "price": "-432",
+    "pick": "CIN ML (-430)",
+    "price": "-430",
     "sport": "nfl",
     "stars": 2,
     "start": "2026-12-26T21:30Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873155",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "NYG @ DET",
+    "pick": "DET ML (-274)",
+    "price": "-274",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-29T01:15Z"
    },
    {
     "confidence": 70,
@@ -68963,8 +69108,8 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "ARI @ NO",
-    "pick": "NO ML (-271)",
-    "price": "-271",
+    "pick": "NO ML (-273)",
+    "price": "-273",
     "sport": "nfl",
     "stars": 4,
     "start": "2026-12-27T18:00Z"
@@ -68987,8 +69132,8 @@
     "league": "College Football",
     "market": "Moneyline",
     "matchup": "ILL @ UNC",
-    "pick": "UNC ML (-270)",
-    "price": "-270",
+    "pick": "UNC ML (-278)",
+    "price": "-278",
     "sport": "ncaaf",
     "stars": 2,
     "start": "2026-12-26T20:30Z"
@@ -68999,8 +69144,117 @@
     "league": "NFL",
     "market": "Moneyline",
     "matchup": "TB @ ATL",
-    "pick": "TB ML (-171)",
-    "price": "-171",
+    "pick": "TB ML (-172)",
+    "price": "-172",
+    "sport": "nfl",
+    "stars": 2,
+    "start": "2026-12-27T18:00Z"
+   },
+   {
+    "confidence": 62,
+    "gameId": "ncaaf-401915453",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "DUKE @ ARIZ",
+    "pick": "ARIZ ML (-218)",
+    "price": "-218",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-28T22:00Z"
+   }
+  ],
+  "note": "8 legs, about a 1-in-26 shot.",
+  "size": 8,
+  "status": "open"
+ },
+ "20261226-0635-9": {
+  "americanOdds": "+1732",
+  "batch": "20261226-0635",
+  "createdAt": "2026-12-26T06:35:46Z",
+  "decimalOdds": 18.319,
+  "estHitPct": 2.3,
+  "impliedPct": 5.5,
+  "legs": [
+   {
+    "confidence": 71,
+    "gameId": "nfl-401873145",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "CIN @ IND",
+    "pick": "CIN ML (-430)",
+    "price": "-430",
+    "sport": "nfl",
+    "stars": 2,
+    "start": "2026-12-26T21:30Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873155",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "NYG @ DET",
+    "pick": "DET ML (-274)",
+    "price": "-274",
+    "sport": "nfl",
+    "stars": 3,
+    "start": "2026-12-29T01:15Z"
+   },
+   {
+    "confidence": 70,
+    "gameId": "nfl-401873147",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "WSH @ MIN",
+    "pick": "MIN ML (-331)",
+    "price": "-331",
+    "sport": "nfl",
+    "stars": 2,
+    "start": "2026-12-27T01:00Z"
+   },
+   {
+    "confidence": 68,
+    "gameId": "nfl-401873148",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "ARI @ NO",
+    "pick": "NO ML (-273)",
+    "price": "-273",
+    "sport": "nfl",
+    "stars": 4,
+    "start": "2026-12-27T18:00Z"
+   },
+   {
+    "confidence": 65,
+    "gameId": "soccer-401878735",
+    "league": "Premier League",
+    "market": "Moneyline",
+    "matchup": "ARS @ CRY",
+    "pick": "Arsenal ML (-240)",
+    "price": "-240",
+    "sport": "soccer",
+    "stars": 3,
+    "start": "2026-12-27T19:00Z"
+   },
+   {
+    "confidence": 63,
+    "gameId": "ncaaf-401874419",
+    "league": "College Football",
+    "market": "Moneyline",
+    "matchup": "ILL @ UNC",
+    "pick": "UNC ML (-278)",
+    "price": "-278",
+    "sport": "ncaaf",
+    "stars": 2,
+    "start": "2026-12-26T20:30Z"
+   },
+   {
+    "confidence": 63,
+    "gameId": "nfl-401873146",
+    "league": "NFL",
+    "market": "Moneyline",
+    "matchup": "TB @ ATL",
+    "pick": "TB ML (-172)",
+    "price": "-172",
     "sport": "nfl",
     "stars": 2,
     "start": "2026-12-27T18:00Z"
@@ -69018,20 +69272,20 @@
     "start": "2026-12-28T22:00Z"
    },
    {
-    "confidence": 62,
-    "gameId": "soccer-401878733",
-    "league": "Premier League",
+    "confidence": 61,
+    "gameId": "ncaaf-401874418",
+    "league": "College Football",
     "market": "Moneyline",
-    "matchup": "LIV @ HUL",
-    "pick": "Liverpool ML (-210)",
-    "price": "-210",
-    "sport": "soccer",
+    "matchup": "JMU @ PITT",
+    "pick": "JMU ML (-265)",
+    "price": "-265",
+    "sport": "ncaaf",
     "stars": 2,
-    "start": "2026-12-26T17:30Z"
+    "start": "2026-12-26T19:00Z"
    }
   ],
-  "note": "8 legs, about a 1-in-29 shot. 8 legs qualified.",
-  "size": 8,
+  "note": "9 legs, about a 1-in-43 shot.",
+  "size": 9,
   "status": "open"
  }
 }
