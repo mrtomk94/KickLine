@@ -1,0 +1,150 @@
+{
+ "id": "nfl-401873150",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-27T18:00Z",
+ "home": {
+  "name": "Miami Dolphins",
+  "abbr": "MIA",
+  "teamId": "15",
+  "score": 20.0
+ },
+ "away": {
+  "name": "Los Angeles Chargers",
+  "abbr": "LAC",
+  "teamId": "24",
+  "score": 22.0
+ },
+ "odds": {
+  "mlAway": "-227",
+  "mlAwayOpen": "-340",
+  "mlHome": "+189",
+  "mlHomeOpen": "+270",
+  "provider": "DraftKings",
+  "spread": "LAC -4.5",
+  "spreadOpen": "LAC -7",
+  "total": "42.5",
+  "totalOpen": "44.5"
+ },
+ "espnWinProb": {
+  "away": 57.9,
+  "home": 41.7
+ },
+ "teams": {
+  "away": {
+   "abbr": "LAC",
+   "stats": {
+    "firstDowns": "18",
+    "firstDownsPassing": "9",
+    "firstDownsRushing": "5",
+    "firstDownsPenalty": "4",
+    "thirdDownEff": "9-17",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "64",
+    "totalYards": "285",
+    "yardsPerPlay": "4.5",
+    "totalDrives": "12",
+    "netPassingYards": "191",
+    "completionAttempts": "21/31",
+    "yardsPerPass": "5.6",
+    "interceptions": "0",
+    "sacksYardsLost": "3-22",
+    "rushingYards": "94",
+    "rushingAttempts": "30",
+    "yardsPerRushAttempt": "3.1",
+    "redZoneAttempts": "2-5",
+    "totalPenaltiesYards": "9-60",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "33:29"
+   }
+  },
+  "home": {
+   "abbr": "MIA",
+   "stats": {
+    "firstDowns": "19",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "6",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "3-12",
+    "fourthDownEff": "0-2",
+    "totalOffensivePlays": "60",
+    "totalYards": "347",
+    "yardsPerPlay": "5.8",
+    "totalDrives": "11",
+    "netPassingYards": "206",
+    "completionAttempts": "17/30",
+    "yardsPerPass": "6.1",
+    "interceptions": "2",
+    "sacksYardsLost": "4-27",
+    "rushingYards": "141",
+    "rushingAttempts": "26",
+    "yardsPerRushAttempt": "5.4",
+    "redZoneAttempts": "2-3",
+    "totalPenaltiesYards": "4-37",
+    "turnovers": "2",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "26:31"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "7:38",
+   "team": "LAC",
+   "text": "Cameron Dicker 26 Yd Field Goal "
+  },
+  {
+   "period": 2,
+   "clock": "13:32",
+   "team": "LAC",
+   "text": "Cameron Dicker 27 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "10:27",
+   "team": "MIA",
+   "text": "Ollie Gordon II 19 Yd Rush (Daniel Carlson Kick)"
+  },
+  {
+   "period": 2,
+   "clock": "5:18",
+   "team": "LAC",
+   "text": "Quentin Johnston 9 Yd pass from Justin Herbert (Two-Point Pass Conversion Failed)"
+  },
+  {
+   "period": 3,
+   "clock": "7:11",
+   "team": "MIA",
+   "text": "Daniel Carlson 49 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "0:20",
+   "team": "LAC",
+   "text": "Justin Herbert 12 Yd Rush (Cameron Dicker Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "10:09",
+   "team": "MIA",
+   "text": "Daniel Carlson 31 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "6:21",
+   "team": "MIA",
+   "text": "Kaytron Allen 8 Yd Rush (Daniel Carlson Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "1:35",
+   "team": "LAC",
+   "text": "Cameron Dicker 30 Yd Field Goal"
+  }
+ ]
+}

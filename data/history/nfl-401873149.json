@@ -1,0 +1,150 @@
+{
+ "id": "nfl-401873149",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-27T18:00Z",
+ "home": {
+  "name": "Baltimore Ravens",
+  "abbr": "BAL",
+  "teamId": "33",
+  "score": 23.0
+ },
+ "away": {
+  "name": "Cleveland Browns",
+  "abbr": "CLE",
+  "teamId": "5",
+  "score": 20.0
+ },
+ "odds": {
+  "mlAway": "+135",
+  "mlAwayOpen": "+340",
+  "mlHome": "-160",
+  "mlHomeOpen": "-440",
+  "provider": "DraftKings",
+  "spread": "BAL -3",
+  "spreadOpen": "BAL -9.5",
+  "total": "42.5",
+  "totalOpen": "43.5"
+ },
+ "espnWinProb": {
+  "away": 48.0,
+  "home": 51.7
+ },
+ "teams": {
+  "away": {
+   "abbr": "CLE",
+   "stats": {
+    "firstDowns": "15",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "4",
+    "firstDownsPenalty": "0",
+    "thirdDownEff": "2-16",
+    "fourthDownEff": "2-2",
+    "totalOffensivePlays": "66",
+    "totalYards": "256",
+    "yardsPerPlay": "3.9",
+    "totalDrives": "13",
+    "netPassingYards": "175",
+    "completionAttempts": "23/37",
+    "yardsPerPass": "4.0",
+    "interceptions": "0",
+    "sacksYardsLost": "7-57",
+    "rushingYards": "81",
+    "rushingAttempts": "22",
+    "yardsPerRushAttempt": "3.7",
+    "redZoneAttempts": "1-2",
+    "totalPenaltiesYards": "6-57",
+    "turnovers": "0",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "1",
+    "possessionTime": "34:26"
+   }
+  },
+  "home": {
+   "abbr": "BAL",
+   "stats": {
+    "firstDowns": "22",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "3",
+    "thirdDownEff": "6-15",
+    "fourthDownEff": "0-0",
+    "totalOffensivePlays": "77",
+    "totalYards": "313",
+    "yardsPerPlay": "4.1",
+    "totalDrives": "16",
+    "netPassingYards": "174",
+    "completionAttempts": "22/33",
+    "yardsPerPass": "4.4",
+    "interceptions": "1",
+    "sacksYardsLost": "7-43",
+    "rushingYards": "139",
+    "rushingAttempts": "37",
+    "yardsPerRushAttempt": "3.8",
+    "redZoneAttempts": "1-2",
+    "totalPenaltiesYards": "3-16",
+    "turnovers": "2",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "35:28"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "10:15",
+   "team": "BAL",
+   "text": "Justice Hill 24 Yd Rush (Tyler Loop Kick)"
+  },
+  {
+   "period": 1,
+   "clock": "6:04",
+   "team": "CLE",
+   "text": "Andre Szmyt 42 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "14:10",
+   "team": "CLE",
+   "text": "Andre Szmyt 30 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "11:08",
+   "team": "BAL",
+   "text": "Tyler Loop 55 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "0:00",
+   "team": "BAL",
+   "text": "Tyler Loop 28 Yd Field Goal "
+  },
+  {
+   "period": 3,
+   "clock": "6:23",
+   "team": "BAL",
+   "text": "Elijah Sarratt 16 Yd pass from Jacoby Brissett (Tyler Loop Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "2:12",
+   "team": "CLE",
+   "text": "Denzel Boston 5 Yd pass from Shedeur Sanders (Andre Szmyt Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "1:37",
+   "team": "CLE",
+   "text": "Denzel Ward 53 Yd Fumble Return (Andre Szmyt Kick)"
+  },
+  {
+   "period": 5,
+   "clock": "0:06",
+   "team": "BAL",
+   "text": "Tyler Loop 44 Yd Field Goal "
+  }
+ ]
+}
