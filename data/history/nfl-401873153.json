@@ -1,0 +1,138 @@
+{
+ "id": "nfl-401873153",
+ "sport": "nfl",
+ "league": "NFL",
+ "start": "2026-12-27T21:25Z",
+ "home": {
+  "name": "Kansas City Chiefs",
+  "abbr": "KC",
+  "teamId": "12",
+  "score": 20.0
+ },
+ "away": {
+  "name": "San Francisco 49ers",
+  "abbr": "SF",
+  "teamId": "25",
+  "score": 9.0
+ },
+ "odds": {
+  "mlAway": "-143",
+  "mlAwayOpen": "+130",
+  "mlHome": "+121",
+  "mlHomeOpen": "-155",
+  "provider": "DraftKings",
+  "spread": "SF -2.5",
+  "spreadOpen": "KC -2.5",
+  "total": "47.5",
+  "totalOpen": "46.5"
+ },
+ "espnWinProb": {
+  "away": 60.5,
+  "home": 39.2
+ },
+ "teams": {
+  "away": {
+   "abbr": "SF",
+   "stats": {
+    "firstDowns": "11",
+    "firstDownsPassing": "10",
+    "firstDownsRushing": "1",
+    "firstDownsPenalty": "0",
+    "thirdDownEff": "4-13",
+    "fourthDownEff": "1-2",
+    "totalOffensivePlays": "52",
+    "totalYards": "221",
+    "yardsPerPlay": "4.2",
+    "totalDrives": "11",
+    "netPassingYards": "184",
+    "completionAttempts": "20/33",
+    "yardsPerPass": "5.1",
+    "interceptions": "2",
+    "sacksYardsLost": "3-22",
+    "rushingYards": "37",
+    "rushingAttempts": "16",
+    "yardsPerRushAttempt": "2.3",
+    "redZoneAttempts": "0-2",
+    "totalPenaltiesYards": "11-91",
+    "turnovers": "3",
+    "fumblesLost": "1",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "27:38"
+   }
+  },
+  "home": {
+   "abbr": "KC",
+   "stats": {
+    "firstDowns": "21",
+    "firstDownsPassing": "11",
+    "firstDownsRushing": "8",
+    "firstDownsPenalty": "2",
+    "thirdDownEff": "5-13",
+    "fourthDownEff": "0-1",
+    "totalOffensivePlays": "67",
+    "totalYards": "299",
+    "yardsPerPlay": "4.5",
+    "totalDrives": "11",
+    "netPassingYards": "195",
+    "completionAttempts": "23/35",
+    "yardsPerPass": "5.4",
+    "interceptions": "1",
+    "sacksYardsLost": "1-1",
+    "rushingYards": "104",
+    "rushingAttempts": "31",
+    "yardsPerRushAttempt": "3.4",
+    "redZoneAttempts": "2-5",
+    "totalPenaltiesYards": "2-15",
+    "turnovers": "1",
+    "fumblesLost": "0",
+    "defensiveTouchdowns": "0",
+    "possessionTime": "32:22"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": [
+  {
+   "period": 1,
+   "clock": "8:13",
+   "team": "SF",
+   "text": "Eddy Pineiro 21 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "11:13",
+   "team": "KC",
+   "text": "Justin Tucker 43 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "8:12",
+   "team": "SF",
+   "text": "Eddy Pineiro 53 Yd Field Goal"
+  },
+  {
+   "period": 2,
+   "clock": "3:44",
+   "team": "KC",
+   "text": "Justin Tucker 33 Yd Field Goal"
+  },
+  {
+   "period": 3,
+   "clock": "9:15",
+   "team": "KC",
+   "text": "Rashee Rice 4 Yd pass from Patrick Mahomes (Justin Tucker Kick)"
+  },
+  {
+   "period": 4,
+   "clock": "10:41",
+   "team": "SF",
+   "text": "Eddy Pineiro 41 Yd Field Goal"
+  },
+  {
+   "period": 4,
+   "clock": "4:07",
+   "team": "KC",
+   "text": "Kenneth Walker III 3 Yd pass from Patrick Mahomes (Justin Tucker Kick)"
+  }
+ ]
+}
