@@ -987,23 +987,25 @@
   "venue": "crypto.com Arena, Los Angeles"
  },
  "nba-401910220": {
-  "_lastPick": "DET ML (-371)",
+  "_lastPick": "DET ML (-397)",
   "away": {
    "abbr": "NO",
    "form": "LLLLL",
-   "injuries": [],
+   "injuries": [
+    "Saddiq Bey (F) – Out, Illness"
+   ],
    "name": "New Orleans Pelicans",
    "record": "8-26",
    "short": "Pelicans",
    "teamId": "3"
   },
-  "confidence": 78,
+  "confidence": 79,
   "espnId": "401910220",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 16.2,
-   "home": 83.8
+   "away": 13.9,
+   "home": 86.1
   },
   "home": {
    "abbr": "DET",
@@ -1011,8 +1013,7 @@
    "injuries": [
     "Jalen Duren (C) – Out, Hamstring",
     "John Collins (F) – Out, Ankle",
-    "Taurean Prince (F) – Out, Knee",
-    "Cade Cunningham (G) – Out, Knee"
+    "Taurean Prince (F) – Out, Knee"
    ],
    "name": "Detroit Pistons",
    "record": "19-13",
@@ -1021,7 +1022,15 @@
   },
   "id": "nba-401910220",
   "injuriesRaw": {
-   "away": [],
+   "away": [
+    {
+     "detail": "Illness",
+     "player": "Saddiq Bey",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
    "home": [
     {
      "detail": "Hamstring",
@@ -1043,13 +1052,6 @@
      "pos": "F",
      "stale": false,
      "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Cade Cunningham",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
     }
    ]
   },
@@ -1057,23 +1059,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910220",
   "market": "Moneyline",
   "news": [
-   "Bobby Marks: CBA prevents Draymond from going back to Warriors this season",
-   "Perk adamant Draymond didn't deserve better from Warriors",
-   "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1"
+   "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+   "Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
+   "Fantasy hoops points league rankings: Where Anthony Davis lands after the trade"
   ],
   "odds": {
-   "mlAway": "+295",
+   "mlAway": "+313",
    "mlAwayOpen": "+295",
-   "mlHome": "-371",
+   "mlHome": "-397",
    "mlHomeOpen": "-371",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "DET -9.5",
    "spreadOpen": "DET -9.5",
-   "total": "219.5",
+   "total": "217.5",
    "totalOpen": "220.5"
   },
-  "pick": "DET ML (-371)",
-  "reason": "DET are about 76% no-vig at -371; ESPN's model has 84%. For: ESPN model 84% vs market 76%; form WWLWL vs LLLLL; last-5 scoring margin: DET -0.8, NO -10.2. Capped at 2★: NBA capped by lessons.",
+  "pick": "DET ML (-397)",
+  "reason": "DET are about 77% no-vig at -397; ESPN's model has 86%. For: ESPN model 86% vs market 77%; form WWLWL vs LLLLL; last-5 scoring margin: DET -0.8, NO -10.2. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1081,17 +1083,19 @@
   "stars": 2,
   "start": "2026-12-31T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401910221": {
-  "_lastPick": "TOR ML (-293)",
+  "_lastPick": "TOR ML (-311)",
   "away": {
    "abbr": "WSH",
    "form": "LWLWL",
    "injuries": [
-    "Kristaps Porzingis (C) – Out, Illness",
-    "Moses Moody (G) – Out, Knee"
+    "Draymond Green (PF) – Out, Not Injury Related",
+    "Will Riley (G) – Out, Head",
+    "Kyshawn George (F) – Out, Groin",
+    "Kristaps Porzingis (C) – Out, Illness"
    ],
    "name": "Washington Wizards",
    "record": "12-21",
@@ -1103,8 +1107,8 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 38.3,
-   "home": 61.7
+   "away": 37.9,
+   "home": 62.1
   },
   "home": {
    "abbr": "TOR",
@@ -1123,16 +1127,30 @@
   "injuriesRaw": {
    "away": [
     {
-     "detail": "Illness",
-     "player": "Kristaps Porzingis",
-     "pos": "C",
+     "detail": "Not Injury Related",
+     "player": "Draymond Green",
+     "pos": "PF",
      "stale": false,
      "status": "Out"
     },
     {
-     "detail": "Knee",
-     "player": "Moses Moody",
+     "detail": "Head",
+     "player": "Will Riley",
      "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Groin",
+     "player": "Kyshawn George",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Illness",
+     "player": "Kristaps Porzingis",
+     "pos": "C",
      "stale": false,
      "status": "Out"
     }
@@ -1165,25 +1183,25 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910221",
   "market": "Moneyline",
   "news": [
-   "Bobby Marks: CBA prevents Draymond from going back to Warriors this season",
-   "Perk adamant Draymond didn't deserve better from Warriors",
-   "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1"
+   "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+   "Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
+   "Fantasy hoops points league rankings: Where Anthony Davis lands after the trade"
   ],
   "odds": {
-   "mlAway": "+238",
+   "mlAway": "+252",
    "mlAwayOpen": "+276",
-   "mlHome": "-293",
+   "mlHome": "-311",
    "mlHomeOpen": "-344",
-   "provider": "Draft Kings",
-   "spread": "TOR -7.5",
+   "provider": "DraftKings",
+   "spread": "TOR -8.5",
    "spreadOpen": "TOR -8.5",
-   "total": "219.5",
+   "total": "218.5",
    "totalOpen": "220.5"
   },
-  "pick": "TOR ML (-293)",
-  "reason": "TOR are about 72% no-vig at -293; ESPN's model has 62%.",
+  "pick": "TOR ML (-311)",
+  "reason": "TOR are about 73% no-vig at -311; ESPN's model has 62%.",
   "risks": [
-   "ESPN model only 62% vs market 72%"
+   "ESPN model only 62% vs market 73%"
   ],
   "side": "home",
   "slug": "nba",
@@ -1191,27 +1209,29 @@
   "stars": 2,
   "start": "2026-12-31T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Scotiabank Arena, Toronto"
  },
  "nba-401910222": {
-  "_lastPick": "BOS ML (-565)",
+  "_lastPick": "BOS ML (-600)",
   "away": {
    "abbr": "BOS",
    "form": "WWWWW",
-   "injuries": [],
+   "injuries": [
+    "Devin Carter (G) – Out, Wrist"
+   ],
    "name": "Boston Celtics",
    "record": "24-8",
    "short": "Celtics",
    "teamId": "2"
   },
-  "confidence": 80,
+  "confidence": 81,
   "espnId": "401910222",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 80.8,
-   "home": 19.2
+   "away": 81.2,
+   "home": 18.8
   },
   "home": {
    "abbr": "CHI",
@@ -1226,7 +1246,15 @@
   },
   "id": "nba-401910222",
   "injuriesRaw": {
-   "away": [],
+   "away": [
+    {
+     "detail": "Wrist",
+     "player": "Devin Carter",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
    "home": [
     {
      "detail": "Calf",
@@ -1241,23 +1269,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910222",
   "market": "Moneyline",
   "news": [
-   "Bobby Marks: CBA prevents Draymond from going back to Warriors this season",
-   "Perk adamant Draymond didn't deserve better from Warriors",
-   "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1"
+   "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+   "Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
+   "Fantasy hoops points league rankings: Where Anthony Davis lands after the trade"
   ],
   "odds": {
-   "mlAway": "-565",
+   "mlAway": "-600",
    "mlAwayOpen": "-581",
-   "mlHome": "+423",
+   "mlHome": "+445",
    "mlHomeOpen": "+433",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "BOS -12.5",
    "spreadOpen": "BOS -11.5",
    "total": "225.5",
    "totalOpen": "225.5"
   },
-  "pick": "BOS ML (-565)",
-  "reason": "BOS are about 82% no-vig at -565; ESPN's model has 81%. For: form WWWWW vs LLWLL; last-5 scoring margin: CHI -0.8, BOS +16.2. Capped at 2★: NBA capped by lessons.",
+  "pick": "BOS ML (-600)",
+  "reason": "BOS are about 82% no-vig at -600; ESPN's model has 81%. For: form WWWWW vs LLWLL; last-5 scoring margin: CHI -0.8, BOS +16.2. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -1265,26 +1293,29 @@
   "stars": 2,
   "start": "2026-12-31T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "United Center, Chicago"
  },
  "nba-401910223": {
   "away": {
    "abbr": "PHI",
    "form": "WWWLL",
-   "injuries": [],
+   "injuries": [
+    "Joel Embiid (C) – Out, Ankle",
+    "LeBron James (F) – Out, Back"
+   ],
    "name": "Philadelphia 76ers",
    "record": "22-11",
    "short": "76ers",
    "teamId": "20"
   },
-  "confidence": 49,
+  "confidence": 51,
   "espnId": "401910223",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 53.4,
-   "home": 46.6
+   "away": 54.3,
+   "home": 45.7
   },
   "home": {
    "abbr": "PHX",
@@ -1301,6 +1332,20 @@
   "id": "nba-401910223",
   "injuriesRaw": {
    "away": [
+    {
+     "detail": "Ankle",
+     "player": "Joel Embiid",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Back",
+     "player": "LeBron James",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Achilles",
      "player": "Ariel Hukporti",
@@ -1336,25 +1381,25 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910223",
   "news": [
-   "Bobby Marks: CBA prevents Draymond from going back to Warriors this season",
-   "Perk adamant Draymond didn't deserve better from Warriors",
-   "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1"
+   "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+   "Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
+   "Fantasy hoops points league rankings: Where Anthony Davis lands after the trade"
   ],
   "odds": {
-   "mlAway": "+125",
+   "mlAway": "+145",
    "mlAwayOpen": "+138",
-   "mlHome": "-149",
+   "mlHome": "-172",
    "mlHomeOpen": "-164",
-   "provider": "Draft Kings",
-   "spread": "PHX -3.5",
+   "provider": "DraftKings",
+   "spread": "PHX -4.5",
    "spreadOpen": "PHX -4.5",
-   "total": "219.5",
+   "total": "221.5",
    "totalOpen": "219.5"
   },
   "pick": "Pass",
-  "reason": "PHX about 57% no-vig at -149; no edge worth a pick.",
+  "reason": "PHX about 61% no-vig at -172; no edge worth a pick.",
   "risks": [
-   "ESPN model only 47% vs market 57%",
+   "ESPN model only 46% vs market 61%",
    "history stats favor the opponent"
   ],
   "slug": "nba",
@@ -1362,7 +1407,7 @@
   "stars": 1,
   "start": "2026-12-31T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Mortgage Matchup Center, Phoenix"
  },
  "nba-401910224": {
@@ -1379,13 +1424,13 @@
    "short": "Knicks",
    "teamId": "18"
   },
-  "confidence": 61,
+  "confidence": 62,
   "espnId": "401910224",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 64.7,
-   "home": 35.3
+   "away": 65.3,
+   "home": 34.7
   },
   "home": {
    "abbr": "UTAH",
@@ -1446,19 +1491,19 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910224",
   "market": "Moneyline",
   "news": [
-   "Bobby Marks: CBA prevents Draymond from going back to Warriors this season",
-   "Perk adamant Draymond didn't deserve better from Warriors",
-   "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1"
+   "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+   "Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
+   "Fantasy hoops points league rankings: Where Anthony Davis lands after the trade"
   ],
   "odds": {
    "mlAway": "-203",
    "mlAwayOpen": "-189",
    "mlHome": "+169",
    "mlHomeOpen": "+158",
-   "provider": "Draft Kings",
-   "spread": "NY -4.5",
+   "provider": "DraftKings",
+   "spread": "NY -5.5",
    "spreadOpen": "NY -4.5",
-   "total": "226.5",
+   "total": "224.5",
    "totalOpen": "226.5"
   },
   "pick": "NY ML (-203)",
@@ -1470,11 +1515,11 @@
   "stars": 2,
   "start": "2026-12-31T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Delta Center, Salt Lake City"
  },
  "nba-401910225": {
-  "_lastPick": "HOU ML (-287)",
+  "_lastPick": "HOU ML (-290)",
   "away": {
    "abbr": "HOU",
    "form": "LLWLW",
@@ -1489,8 +1534,8 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 75.0,
-   "home": 25.0
+   "away": 74.8,
+   "home": 25.2
   },
   "home": {
    "abbr": "GS",
@@ -1498,8 +1543,7 @@
    "injuries": [
     "De'Anthony Melton (G) – Out, Knee",
     "Stephen Curry (G) – Out, Knee",
-    "Anthony Davis (F) – Out, Not Injury Related",
-    "Jimmy Butler III (F) – Out, Knee"
+    "Anthony Davis (F) – Out, Not Injury Related"
    ],
    "name": "Golden State Warriors",
    "record": "16-17",
@@ -1530,13 +1574,6 @@
      "pos": "F",
      "stale": false,
      "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Jimmy Butler III",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
     }
    ]
   },
@@ -1544,23 +1581,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910225",
   "market": "Moneyline",
   "news": [
-   "Bobby Marks: CBA prevents Draymond from going back to Warriors this season",
-   "Perk adamant Draymond didn't deserve better from Warriors",
-   "NBA Power Rankings: Where all 30 teams stand entering 2027, with Spurs at No. 1"
+   "76ers rule out LeBron, Embiid vs. Suns; Brown no longer on injury report",
+   "Fantasy basketball Category and Roto rankings update: Where Davis, Sarr, Dybantsa land",
+   "Fantasy hoops points league rankings: Where Anthony Davis lands after the trade"
   ],
   "odds": {
-   "mlAway": "-287",
+   "mlAway": "-290",
    "mlAwayOpen": "-290",
-   "mlHome": "+234",
+   "mlHome": "+236",
    "mlHomeOpen": "+236",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "HOU -7.5",
    "spreadOpen": "HOU -6.5",
-   "total": "221.5",
+   "total": "222.5",
    "totalOpen": "219.5"
   },
-  "pick": "HOU ML (-287)",
-  "reason": "HOU are about 71% no-vig at -287; ESPN's model has 75%. For: last-5 scoring margin: GS -5.0, HOU +3.4. Capped at 2★: NBA capped by lessons.",
+  "pick": "HOU ML (-290)",
+  "reason": "HOU are about 71% no-vig at -290; ESPN's model has 75%. For: last-5 scoring margin: GS -5.0, HOU +3.4. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -1568,7 +1605,7 @@
   "stars": 2,
   "start": "2026-12-31T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Chase Center, San Francisco"
  },
  "nba-401910226": {
@@ -1603,7 +1640,7 @@
   "stars": 1,
   "start": "2026-12-31T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Spectrum Center, Charlotte"
  },
  "nba-401910227": {
@@ -1638,7 +1675,7 @@
   "stars": 1,
   "start": "2026-12-31T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401910228": {
@@ -1673,7 +1710,7 @@
   "stars": 1,
   "start": "2026-12-31T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401910229": {
@@ -1708,7 +1745,7 @@
   "stars": 1,
   "start": "2026-12-31T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Gainbridge Fieldhouse, Indianapolis"
  },
  "nba-401910230": {
@@ -1743,7 +1780,7 @@
   "stars": 1,
   "start": "2026-12-31T21:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Target Center, Minneapolis"
  },
  "nba-401910231": {
@@ -1778,7 +1815,7 @@
   "stars": 1,
   "start": "2026-12-31T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401910232": {
@@ -1813,7 +1850,7 @@
   "stars": 1,
   "start": "2027-01-01T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "nba-401910233": {
@@ -1848,7 +1885,7 @@
   "stars": 1,
   "start": "2027-01-01T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Paycom Center, Oklahoma City"
  },
  "nba-401910234": {
@@ -1883,7 +1920,7 @@
   "stars": 1,
   "start": "2027-01-01T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Mortgage Matchup Center, Phoenix"
  },
  "nba-401910235": {
@@ -1918,7 +1955,7 @@
   "stars": 1,
   "start": "2027-01-01T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Capital One Arena, Washington"
  },
  "nba-401910236": {
@@ -1953,7 +1990,7 @@
   "stars": 1,
   "start": "2027-01-02T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401910237": {
@@ -1988,7 +2025,7 @@
   "stars": 1,
   "start": "2027-01-02T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Scotiabank Arena, Toronto"
  },
  "nba-401910238": {
@@ -2023,7 +2060,7 @@
   "stars": 1,
   "start": "2027-01-02T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Fiserv Forum, Milwaukee"
  },
  "nba-401910239": {
@@ -2058,7 +2095,7 @@
   "stars": 1,
   "start": "2027-01-02T01:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Toyota Center (Houston), Houston"
  },
  "nba-401910240": {
@@ -2093,8 +2130,43 @@
   "stars": 1,
   "start": "2027-01-02T02:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Delta Center, Salt Lake City"
+ },
+ "nba-401910241": {
+  "away": {
+   "abbr": "CLE",
+   "name": "Cleveland Cavaliers",
+   "record": "15-18",
+   "short": "Cavaliers",
+   "teamId": "5"
+  },
+  "espnId": "401910241",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "home": {
+   "abbr": "CHA",
+   "name": "Charlotte Hornets",
+   "record": "14-18",
+   "short": "Hornets",
+   "teamId": "30"
+  },
+  "id": "nba-401910241",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401910241",
+  "odds": {
+   "provider": "DraftKings"
+  },
+  "pick": "Pass",
+  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "risks": [],
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 1,
+  "start": "2027-01-02T18:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Spectrum Center, Charlotte"
  },
  "ncaaf-401874299": {
   "away": {
@@ -2125,30 +2197,30 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874299",
   "news": [
-   "Can Darian Mensah carry Miami past Utah?",
-   "Inside Georgia coach Kirby Smart's viral pregame speeches",
-   "The coaching ties run deep between rivals Utah and BYU"
+   "Thirty QBs to watch this transfer portal season",
+   "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+   "College football betting: One bet to make for every bowl game"
   ],
   "odds": {
-   "mlAway": "-108",
+   "mlAway": "-110",
    "mlAwayOpen": "-125",
-   "mlHome": "-112",
+   "mlHome": "-110",
    "mlHomeOpen": "+105",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "UTAH -1.5",
    "spreadOpen": "MIA -2.5",
-   "total": "62.5",
+   "total": "61.5",
    "totalOpen": "59.5"
   },
   "pick": "Pass",
-  "reason": "UTAH about 50% no-vig at -112; no edge worth a pick.",
+  "reason": "UTAH about 50% no-vig at -110; no edge worth a pick.",
   "risks": [],
   "slug": "college-football",
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-31T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "State Farm Stadium, Glendale"
  },
  "ncaaf-401874320": {
@@ -2182,16 +2254,16 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874320",
   "market": "Moneyline",
   "news": [
-   "Can Darian Mensah carry Miami past Utah?",
-   "Inside Georgia coach Kirby Smart's viral pregame speeches",
-   "The coaching ties run deep between rivals Utah and BYU"
+   "Thirty QBs to watch this transfer portal season",
+   "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+   "College football betting: One bet to make for every bowl game"
   ],
   "odds": {
    "mlAway": "+310",
    "mlAwayOpen": "+300",
    "mlHome": "-395",
    "mlHomeOpen": "-380",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "ND -10",
    "spreadOpen": "ND -10",
    "total": "43.5",
@@ -2206,7 +2278,7 @@
   "stars": 2,
   "start": "2027-01-01T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "AT&T Stadium, Arlington"
  },
  "ncaaf-401874321": {
@@ -2238,16 +2310,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874321",
   "news": [
-   "Can Darian Mensah carry Miami past Utah?",
-   "Inside Georgia coach Kirby Smart's viral pregame speeches",
-   "The coaching ties run deep between rivals Utah and BYU"
+   "Thirty QBs to watch this transfer portal season",
+   "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+   "College football betting: One bet to make for every bowl game"
   ],
   "odds": {
    "mlAway": "-175",
    "mlAwayOpen": "-166",
    "mlHome": "+145",
    "mlHomeOpen": "+140",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "TEX -3.5",
    "spreadOpen": "TEX -3.5",
    "total": "43.5",
@@ -2263,7 +2335,7 @@
   "stars": 1,
   "start": "2027-01-02T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Rose Bowl, Pasadena"
  },
  "ncaaf-401874342": {
@@ -2297,16 +2369,16 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874342",
   "market": "Moneyline",
   "news": [
-   "Can Darian Mensah carry Miami past Utah?",
-   "Inside Georgia coach Kirby Smart's viral pregame speeches",
-   "The coaching ties run deep between rivals Utah and BYU"
+   "Thirty QBs to watch this transfer portal season",
+   "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+   "College football betting: One bet to make for every bowl game"
   ],
   "odds": {
    "mlAway": "+600",
    "mlAwayOpen": "+575",
    "mlHome": "-900",
    "mlHomeOpen": "-850",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "UGA -17.5",
    "spreadOpen": "UGA -16.5",
    "total": "49.5",
@@ -2321,7 +2393,7 @@
   "stars": 2,
   "start": "2027-01-01T21:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Mercedes-Benz Stadium, Atlanta"
  },
  "ncaaf-401874396": {
@@ -2355,19 +2427,19 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874396",
   "market": "Moneyline",
   "news": [
-   "Can Darian Mensah carry Miami past Utah?",
-   "Inside Georgia coach Kirby Smart's viral pregame speeches",
-   "The coaching ties run deep between rivals Utah and BYU"
+   "Thirty QBs to watch this transfer portal season",
+   "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+   "College football betting: One bet to make for every bowl game"
   ],
   "odds": {
    "mlAway": "+240",
    "mlAwayOpen": "+154",
    "mlHome": "-298",
    "mlHomeOpen": "-185",
-   "provider": "Draft Kings",
-   "spread": "UCLA -7.5",
+   "provider": "DraftKings",
+   "spread": "UCLA -8.5",
    "spreadOpen": "UCLA -4.5",
-   "total": "49.5",
+   "total": "48.5",
    "totalOpen": "49.5"
   },
   "pick": "UCLA ML (-298)",
@@ -2381,7 +2453,7 @@
   "stars": 2,
   "start": "2026-12-31T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Sun Bowl, El Paso"
  },
  "ncaaf-401874424": {
@@ -2566,7 +2638,7 @@
    "abbr": "LOU",
    "form": "LWWWW",
    "name": "Louisville Cardinals",
-   "record": "8-4",
+   "record": "8-5",
    "short": "Louisville",
    "teamId": "97"
   },
@@ -2582,7 +2654,7 @@
    "abbr": "AUB",
    "form": "WWWWL",
    "name": "#23 Auburn",
-   "record": "8-4",
+   "record": "9-4",
    "short": "Auburn",
    "teamId": "2"
   },
@@ -2616,7 +2688,7 @@
   "sport": "ncaaf",
   "stars": 2,
   "start": "2026-12-30T16:30Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-12-30T15:00:27Z",
   "venue": "EverBank Stadium, Jacksonville"
  },
@@ -2675,7 +2747,7 @@
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-30T20:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-30T15:00:27Z",
   "venue": "Nissan Stadium, Nashville"
  },
@@ -2708,16 +2780,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874429",
   "news": [
-   "Can Darian Mensah carry Miami past Utah?",
-   "Inside Georgia coach Kirby Smart's viral pregame speeches",
-   "The coaching ties run deep between rivals Utah and BYU"
+   "Thirty QBs to watch this transfer portal season",
+   "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+   "College football betting: One bet to make for every bowl game"
   ],
   "odds": {
    "mlAway": "-135",
    "mlAwayOpen": "-142",
    "mlHome": "+114",
    "mlHomeOpen": "+120",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "FLA -2.5",
    "spreadOpen": "FLA -2.5",
    "total": "47.5",
@@ -2731,7 +2803,7 @@
   "stars": 1,
   "start": "2026-12-31T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Raymond James Stadium, Tampa"
  },
  "ncaaf-401874430": {
@@ -2763,16 +2835,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874430",
   "news": [
-   "Can Darian Mensah carry Miami past Utah?",
-   "Inside Georgia coach Kirby Smart's viral pregame speeches",
-   "The coaching ties run deep between rivals Utah and BYU"
+   "Thirty QBs to watch this transfer portal season",
+   "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+   "College football betting: One bet to make for every bowl game"
   ],
   "odds": {
    "mlAway": "+145",
    "mlAwayOpen": "-115",
    "mlHome": "-175",
    "mlHomeOpen": "-105",
-   "provider": "Draft Kings",
+   "provider": "DraftKings",
    "spread": "MISS -3.5",
    "spreadOpen": "USC -1.5",
    "total": "67.5",
@@ -2788,7 +2860,7 @@
   "stars": 1,
   "start": "2026-12-31T20:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Allegiant Stadium, Las Vegas"
  },
  "ncaaf-401874431": {
@@ -2820,33 +2892,150 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874431",
   "news": [
-   "Can Darian Mensah carry Miami past Utah?",
-   "Inside Georgia coach Kirby Smart's viral pregame speeches",
-   "The coaching ties run deep between rivals Utah and BYU"
+   "Thirty QBs to watch this transfer portal season",
+   "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+   "College football betting: One bet to make for every bowl game"
   ],
   "odds": {
-   "mlAway": "+124",
+   "mlAway": "+120",
    "mlAwayOpen": "+225",
-   "mlHome": "-148",
+   "mlHome": "-142",
    "mlHomeOpen": "-278",
-   "provider": "Draft Kings",
-   "spread": "MIZ -3",
+   "provider": "DraftKings",
+   "spread": "MIZ -2.5",
    "spreadOpen": "MIZ -7",
    "total": "42.5",
    "totalOpen": "48.5"
   },
   "pick": "Pass",
-  "reason": "MIZ about 57% no-vig at -148; no edge worth a pick.",
+  "reason": "MIZ about 56% no-vig at -142; no edge worth a pick.",
   "risks": [
-   "line drifted away (-278 → -148)"
+   "line drifted away (-278 → -142)"
   ],
   "slug": "college-football",
   "sport": "ncaaf",
   "stars": 1,
   "start": "2027-01-01T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Reliant Stadium, Houston"
+ },
+ "ncaaf-401874432": {
+  "away": {
+   "abbr": "OU",
+   "form": "WWWWL",
+   "name": "#14 Oklahoma",
+   "record": "8-4",
+   "short": "Oklahoma",
+   "teamId": "201"
+  },
+  "confidence": 53,
+  "espnId": "401874432",
+  "espnLeague": "college-football",
+  "espnSport": "football",
+  "espnWinProb": {
+   "away": 59.6,
+   "home": 40.4
+  },
+  "home": {
+   "abbr": "WIS",
+   "form": "WWLWL",
+   "name": "#25 Wisconsin",
+   "record": "8-4",
+   "short": "Wisconsin",
+   "teamId": "275"
+  },
+  "id": "ncaaf-401874432",
+  "league": "College Football",
+  "link": "https://www.espn.com/college-football/game/_/gameId/401874432",
+  "news": [
+   "Thirty QBs to watch this transfer portal season",
+   "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+   "College football betting: One bet to make for every bowl game"
+  ],
+  "odds": {
+   "mlAway": "-142",
+   "mlAwayOpen": "-225",
+   "mlHome": "+120",
+   "mlHomeOpen": "+185",
+   "provider": "DraftKings",
+   "spread": "OU -2.5",
+   "spreadOpen": "OU -5.5",
+   "total": "38.5",
+   "totalOpen": "37.5"
+  },
+  "pick": "Pass",
+  "reason": "OU about 56% no-vig at -142; no edge worth a pick.",
+  "risks": [
+   "line drifted away (-225 → -142)"
+  ],
+  "slug": "college-football",
+  "sport": "ncaaf",
+  "stars": 1,
+  "start": "2027-01-02T17:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Camping World Stadium, Orlando"
+ },
+ "ncaaf-401874433": {
+  "_lastPick": "MEM ML (-395)",
+  "away": {
+   "abbr": "MEM",
+   "form": "LLWWW",
+   "name": "Memphis Tigers",
+   "record": "8-4",
+   "short": "Memphis",
+   "teamId": "235"
+  },
+  "confidence": 65,
+  "espnId": "401874433",
+  "espnLeague": "college-football",
+  "espnSport": "football",
+  "espnWinProb": {
+   "away": 55.2,
+   "home": 44.8
+  },
+  "home": {
+   "abbr": "LT",
+   "form": "LLWWW",
+   "name": "Louisiana Tech Bulldogs",
+   "record": "9-4",
+   "short": "Louisiana Tech",
+   "teamId": "2348"
+  },
+  "id": "ncaaf-401874433",
+  "league": "College Football",
+  "link": "https://www.espn.com/college-football/game/_/gameId/401874433",
+  "market": "Moneyline",
+  "news": [
+   "Thirty QBs to watch this transfer portal season",
+   "Brown accounts for 383 yards, 5 TDs as Auburn pummels Louisville in Gator Bowl",
+   "College football betting: One bet to make for every bowl game"
+  ],
+  "odds": {
+   "mlAway": "-395",
+   "mlAwayOpen": "+114",
+   "mlHome": "+310",
+   "mlHomeOpen": "-135",
+   "provider": "DraftKings",
+   "spread": "MEM -10.5",
+   "spreadOpen": "LT -2.5",
+   "total": "55.5",
+   "totalOpen": "59.5"
+  },
+  "pick": "MEM ML (-395)",
+  "reason": "MEM are about 77% no-vig at -395; ESPN's model has 55%. For: line moved toward MEM (+114 → -395).",
+  "risks": [
+   "ESPN model only 55% vs market 77%"
+  ],
+  "side": "away",
+  "slug": "college-football",
+  "sport": "ncaaf",
+  "stars": 2,
+  "start": "2027-01-02T20:30Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Gerald J. Ford Stadium, Dallas"
  },
  "ncaaf-401915453": {
   "_lastPick": "ARIZ ML (-470)",
@@ -3041,20 +3230,23 @@
   "venue": "Ford Field, Detroit"
  },
  "nfl-401873156": {
-  "_lastPick": "CIN ML (-535)",
+  "_lastPick": "CIN ML (-572)",
   "away": {
    "abbr": "BAL",
    "form": "WTLLL",
    "injuries": [
-    "Mike Green (LB) – Injured Reserve, Foot",
-    "Jaylinn Hawkins (S) – Injured Reserve, Back"
+    "Kyle Hamilton (S) – Out, Groin",
+    "Marlon Humphrey (CB) – Out, Neck",
+    "Chidobe Awuzie (CB) – Out, Neck",
+    "Ronnie Stanley (OT) – Out, Ankle",
+    "Mike Green (LB) – Injured Reserve, Foot"
    ],
    "name": "Baltimore Ravens",
    "record": "5-9-1",
    "short": "Ravens",
    "teamId": "33"
   },
-  "confidence": 76,
+  "confidence": 77,
   "espnId": "401873156",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -3065,7 +3257,13 @@
   "home": {
    "abbr": "CIN",
    "form": "WLWLW",
-   "injuries": [],
+   "injuries": [
+    "Dax Hill (CB) – Out, Concussion",
+    "Dalton Risner (G) – Out, Knee",
+    "Shemar Stewart (DE) – Out, Knee",
+    "Cedric Johnson (DE) – Out, Shoulder",
+    "Swayze Bozeman (LB) – Out, Neck"
+   ],
    "name": "Cincinnati Bengals",
    "record": "10-5",
    "short": "Bengals",
@@ -3075,43 +3273,100 @@
   "injuriesRaw": {
    "away": [
     {
+     "detail": "Groin",
+     "player": "Kyle Hamilton",
+     "pos": "S",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Neck",
+     "player": "Marlon Humphrey",
+     "pos": "CB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Neck",
+     "player": "Chidobe Awuzie",
+     "pos": "CB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Ronnie Stanley",
+     "pos": "OT",
+     "stale": false,
+     "status": "Out"
+    },
+    {
      "detail": "Foot",
      "player": "Mike Green",
      "pos": "LB",
      "stale": false,
      "status": "Injured Reserve"
-    },
-    {
-     "detail": "Back",
-     "player": "Jaylinn Hawkins",
-     "pos": "S",
-     "stale": false,
-     "status": "Injured Reserve"
     }
    ],
-   "home": []
+   "home": [
+    {
+     "detail": "Concussion",
+     "player": "Dax Hill",
+     "pos": "CB",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Dalton Risner",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Shemar Stewart",
+     "pos": "DE",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Shoulder",
+     "player": "Cedric Johnson",
+     "pos": "DE",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Neck",
+     "player": "Swayze Bozeman",
+     "pos": "LB",
+     "stale": false,
+     "status": "Out"
+    }
+   ]
   },
   "league": "NFL",
   "link": "https://www.espn.com/nfl/game/_/gameId/401873156",
   "market": "Moneyline",
   "news": [
-   "Week 17 odds for every game: Bears early favorites over Lions",
-   "Who's most at blame for Vikings' offensive struggles?",
-   "Source: Aaron Rodgers among contingency QBs considered by injury-plagued Giants"
+   "Rams' Stetson Bennett suspended by NFL for two games for PED policy violation",
+   "2027 NFL Pro Bowl: Where to watch roster selection show",
+   "Should Jets start Cade Klubnik if Geno Smith is healthy?"
   ],
   "odds": {
-   "mlAway": "+406",
+   "mlAway": "+429",
    "mlAwayOpen": "+110",
-   "mlHome": "-535",
+   "mlHome": "-572",
    "mlHomeOpen": "-130",
-   "provider": "Draft Kings",
-   "spread": "CIN -10.5",
+   "provider": "DraftKings",
+   "spread": "CIN -11.5",
    "spreadOpen": "CIN -1.5",
    "total": "51.5",
    "totalOpen": "51.5"
   },
-  "pick": "CIN ML (-535)",
-  "reason": "CIN are about 81% no-vig at -535; ESPN's model has 77%. For: line moved toward CIN (-130 → -535).",
+  "pick": "CIN ML (-572)",
+  "reason": "CIN are about 82% no-vig at -572; ESPN's model has 77%. For: line moved toward CIN (-130 → -572).",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -3119,8 +3374,60 @@
   "stars": 2,
   "start": "2027-01-01T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Paycor Stadium, Cincinnati"
+ },
+ "soccer-401874986": {
+  "away": {
+   "abbr": "MIL",
+   "form": "DDWWW",
+   "name": "AC Milan",
+   "record": "10-5-1",
+   "short": "Milan",
+   "teamId": "103"
+  },
+  "confidence": 53,
+  "espnId": "401874986",
+  "espnLeague": "ita.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "MON",
+   "form": "WWWLW",
+   "name": "Monza",
+   "record": "6-1-9",
+   "short": "Monza",
+   "teamId": "4007"
+  },
+  "id": "soccer-401874986",
+  "league": "Serie A",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401874986",
+  "news": [
+   "January transfer window preview: What do Europe's big clubs need?",
+   "Which summer free agents should top clubs look to sign in January?",
+   "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?"
+  ],
+  "odds": {
+   "mlAway": "-145",
+   "mlAwayOpen": "-155",
+   "mlDraw": "+275",
+   "mlHome": "+350",
+   "mlHomeOpen": "+340",
+   "provider": "DraftKings",
+   "spread": "MIL -145",
+   "spreadOpen": "MIL -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Milan about 55% no-vig at -145; no edge worth a pick.",
+  "risks": [],
+  "slug": "ita.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2027-01-02T19:45Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "U-Power Stadium, Monza"
  },
  "soccer-401875014": {
   "away": {
@@ -3173,7 +3480,7 @@
   "stars": 1,
   "start": "2027-01-02T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Stadio Artemio Franchi, Firenze"
  },
  "soccer-401875042": {
@@ -3225,7 +3532,7 @@
   "stars": 1,
   "start": "2027-01-02T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Stadio Olimpico Grande Torino, Torino"
  },
  "soccer-401875057": {
@@ -3277,8 +3584,326 @@
   "stars": 1,
   "start": "2027-01-02T11:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Unipol Domus, Cagliari"
+ },
+ "soccer-401875076": {
+  "_lastPick": "AS Roma ML (-230)",
+  "away": {
+   "abbr": "FRO",
+   "form": "LWDWL",
+   "name": "Frosinone",
+   "record": "8-3-5",
+   "short": "Frosinone",
+   "teamId": "4057"
+  },
+  "confidence": 62,
+  "espnId": "401875076",
+  "espnLeague": "ita.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "ROMA",
+   "form": "LLDLW",
+   "name": "AS Roma",
+   "record": "10-3-3",
+   "short": "AS Roma",
+   "teamId": "104"
+  },
+  "id": "soccer-401875076",
+  "league": "Serie A",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401875076",
+  "market": "Moneyline",
+  "news": [
+   "January transfer window preview: What do Europe's big clubs need?",
+   "Which summer free agents should top clubs look to sign in January?",
+   "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?"
+  ],
+  "odds": {
+   "mlAway": "+425",
+   "mlAwayOpen": "+450",
+   "mlDraw": "+425",
+   "mlHome": "-230",
+   "mlHomeOpen": "-260",
+   "provider": "DraftKings",
+   "spread": "ROMA -230",
+   "spreadOpen": "ROMA -1.5",
+   "total": "4.5",
+   "totalOpen": "3.5"
+  },
+  "pick": "AS Roma ML (-230)",
+  "reason": "AS Roma are about 65% no-vig at -230.",
+  "risks": [],
+  "side": "home",
+  "slug": "ita.1",
+  "sport": "soccer",
+  "stars": 2,
+  "start": "2027-01-02T17:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Olimpico, Roma"
+ },
+ "soccer-401876360": {
+  "away": {
+   "abbr": "REN",
+   "form": "WWWWL",
+   "name": "Stade Rennais",
+   "record": "7-2-5",
+   "short": "Rennes",
+   "teamId": "169"
+  },
+  "confidence": 46,
+  "espnId": "401876360",
+  "espnLeague": "fra.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "TRY",
+   "form": "WWLLW",
+   "name": "Troyes",
+   "record": "4-2-8",
+   "short": "Troyes",
+   "teamId": "170"
+  },
+  "id": "soccer-401876360",
+  "league": "Ligue 1",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401876360",
+  "news": [
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "January transfer window preview: What do Europe's big clubs need?",
+   "Which summer free agents should top clubs look to sign in January?"
+  ],
+  "odds": {
+   "mlAway": "+100",
+   "mlAwayOpen": "+100",
+   "mlDraw": "+285",
+   "mlHome": "+255",
+   "mlHomeOpen": "+235",
+   "provider": "DraftKings",
+   "spread": "REN +100",
+   "spreadOpen": "REN -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Rennes about 48% no-vig at +100; no edge worth a pick.",
+  "risks": [],
+  "slug": "fra.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2027-01-02T20:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Stade de l'Aube, Paris"
+ },
+ "soccer-401876361": {
+  "_lastPick": "Toulouse ML (-195)",
+  "away": {
+   "abbr": "ANG",
+   "form": "LWLLL",
+   "name": "Angers",
+   "record": "3-2-9",
+   "short": "Angers",
+   "teamId": "7868"
+  },
+  "confidence": 61,
+  "espnId": "401876361",
+  "espnLeague": "fra.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "TOU",
+   "form": "LDLWD",
+   "name": "Toulouse",
+   "record": "4-6-4",
+   "short": "Toulouse",
+   "teamId": "179"
+  },
+  "id": "soccer-401876361",
+  "league": "Ligue 1",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401876361",
+  "market": "Moneyline",
+  "news": [
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "January transfer window preview: What do Europe's big clubs need?",
+   "Which summer free agents should top clubs look to sign in January?"
+  ],
+  "odds": {
+   "mlAway": "+500",
+   "mlAwayOpen": "+475",
+   "mlDraw": "+360",
+   "mlHome": "-195",
+   "mlHomeOpen": "-200",
+   "provider": "DraftKings",
+   "spread": "TOU -195",
+   "spreadOpen": "TOU -1.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Toulouse ML (-195)",
+  "reason": "Toulouse are about 63% no-vig at -195. For: last-5 shots-on-target margin: TOU -1.8, ANG -4.0.",
+  "risks": [],
+  "side": "home",
+  "slug": "fra.1",
+  "sport": "soccer",
+  "stars": 2,
+  "start": "2027-01-02T20:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Stadium Municipal de Toulouse, Toulouse"
+ },
+ "soccer-401876363": {
+  "away": {
+   "abbr": "NICE",
+   "form": "WLLWL",
+   "name": "Nice",
+   "record": "6-2-6",
+   "short": "Nice",
+   "teamId": "2502"
+  },
+  "confidence": 46,
+  "espnId": "401876363",
+  "espnLeague": "fra.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "MON",
+   "form": "WWLDW",
+   "name": "AS Monaco",
+   "record": "6-5-3",
+   "short": "Monaco",
+   "teamId": "174"
+  },
+  "id": "soccer-401876363",
+  "league": "Ligue 1",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401876363",
+  "news": [
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "January transfer window preview: What do Europe's big clubs need?",
+   "Which summer free agents should top clubs look to sign in January?"
+  ],
+  "odds": {
+   "mlAway": "+265",
+   "mlAwayOpen": "+260",
+   "mlDraw": "+285",
+   "mlHome": "-105",
+   "mlHomeOpen": "-105",
+   "provider": "DraftKings",
+   "spread": "MON -105",
+   "spreadOpen": "MON -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Monaco about 49% no-vig at -105; no edge worth a pick.",
+  "risks": [],
+  "slug": "fra.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2027-01-02T20:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Stade Louis II, Monaco"
+ },
+ "soccer-401876364": {
+  "away": {
+   "abbr": "AUX",
+   "form": "WDDLD",
+   "name": "AJ Auxerre",
+   "record": "3-4-7",
+   "short": "Auxerre",
+   "teamId": "172"
+  },
+  "confidence": 53,
+  "espnId": "401876364",
+  "espnLeague": "fra.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "LOR",
+   "form": "WWWLD",
+   "name": "Lorient",
+   "record": "6-4-4",
+   "short": "Lorient",
+   "teamId": "273"
+  },
+  "id": "soccer-401876364",
+  "league": "Ligue 1",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401876364",
+  "news": [
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "January transfer window preview: What do Europe's big clubs need?",
+   "Which summer free agents should top clubs look to sign in January?"
+  ],
+  "odds": {
+   "mlAway": "+400",
+   "mlAwayOpen": "+350",
+   "mlDraw": "+275",
+   "mlHome": "-140",
+   "mlHomeOpen": "-135",
+   "provider": "DraftKings",
+   "spread": "LOR -140",
+   "spreadOpen": "LOR -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Lorient about 56% no-vig at -140; no edge worth a pick.",
+  "risks": [],
+  "slug": "fra.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2027-01-02T20:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
+ },
+ "soccer-401876367": {
+  "away": {
+   "abbr": "OLM",
+   "form": "WWDWW",
+   "name": "Marseille",
+   "record": "9-0-5",
+   "short": "Marseille",
+   "teamId": "176"
+  },
+  "confidence": 36,
+  "espnId": "401876367",
+  "espnLeague": "fra.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "BRE",
+   "form": "WLLWW",
+   "name": "Brest",
+   "record": "6-3-5",
+   "short": "Brest",
+   "teamId": "6997"
+  },
+  "id": "soccer-401876367",
+  "league": "Ligue 1",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401876367",
+  "news": [
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "January transfer window preview: What do Europe's big clubs need?",
+   "Which summer free agents should top clubs look to sign in January?"
+  ],
+  "odds": {
+   "mlAway": "+155",
+   "mlAwayOpen": "+150",
+   "mlDraw": "+270",
+   "mlHome": "+165",
+   "mlHomeOpen": "+160",
+   "provider": "DraftKings",
+   "spread": "OLM +155",
+   "spreadOpen": "OLM -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Marseille about 38% no-vig at +155; no edge worth a pick.",
+  "risks": [],
+  "slug": "fra.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2027-01-02T16:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Stade Francis-Le Blé, Brest"
  },
  "soccer-401878728": {
   "away": {
@@ -3289,7 +3914,7 @@
    "short": "Man Utd",
    "teamId": "360"
   },
-  "confidence": 54,
+  "confidence": 50,
   "espnId": "401878728",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3305,32 +3930,89 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878728",
   "news": [
-   "Chelsea ban players and staff from Fantasy Premier League - sources",
-   "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
+   "Premier League live updates: Man United lead, Villa strike twice vs. Liverpool",
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "Chelsea ban players and staff from Fantasy Premier League - sources"
   ],
   "odds": {
-   "mlAway": "+360",
+   "mlAway": "+330",
    "mlAwayOpen": "+390",
-   "mlDraw": "+330",
-   "mlHome": "-150",
+   "mlDraw": "+320",
+   "mlHome": "-135",
    "mlHomeOpen": "-165",
    "provider": "DraftKings",
-   "spread": "BHA -150",
+   "spread": "BHA -135",
    "spreadOpen": "BHA -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Brighton about 57% no-vig at -150; no edge worth a pick.",
-  "risks": [],
+  "reason": "Brighton about 55% no-vig at -135; no edge worth a pick.",
+  "risks": [
+   "line drifted away (-165 → -135)"
+  ],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2027-01-02T12:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "American Express Stadium, Falmer"
+ },
+ "soccer-401878729": {
+  "away": {
+   "abbr": "AVL",
+   "form": "WWWDD",
+   "name": "Aston Villa",
+   "record": "7-7-3",
+   "short": "Aston Villa",
+   "teamId": "362"
+  },
+  "confidence": 36,
+  "espnId": "401878729",
+  "espnLeague": "eng.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "BOU",
+   "form": "LDLLL",
+   "name": "AFC Bournemouth",
+   "record": "6-5-6",
+   "short": "Bournemouth",
+   "teamId": "349"
+  },
+  "id": "soccer-401878729",
+  "league": "Premier League",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401878729",
+  "news": [
+   "Premier League live updates: Man United lead, Villa strike twice vs. Liverpool",
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "Chelsea ban players and staff from Fantasy Premier League - sources"
+  ],
+  "odds": {
+   "mlAway": "+190",
+   "mlAwayOpen": "+205",
+   "mlDraw": "+270",
+   "mlHome": "+130",
+   "mlHomeOpen": "+115",
+   "provider": "DraftKings",
+   "spread": "BOU +130",
+   "spreadOpen": "BOU -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Bournemouth about 41% no-vig at +130; no edge worth a pick.",
+  "risks": [
+   "opponent in better form (WWWDD)",
+   "history stats favor the opponent"
+  ],
+  "slug": "eng.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2027-01-02T17:30Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Vitality Stadium, Bournemouth"
  },
  "soccer-401878730": {
   "away": {
@@ -3362,13 +4044,13 @@
    "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
   ],
   "odds": {
-   "mlAway": "-140",
+   "mlAway": "-125",
    "mlAwayOpen": "-125",
-   "mlDraw": "+310",
-   "mlHome": "+350",
+   "mlDraw": "+290",
+   "mlHome": "+320",
    "mlHomeOpen": "+275",
    "provider": "DraftKings",
-   "spread": "BRE -140",
+   "spread": "BRE -125",
    "spreadOpen": "BRE -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
@@ -3380,7 +4062,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-30T19:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-30T15:00:27Z",
   "venue": "Coventry Building Society Arena, Coventry"
  },
@@ -3409,31 +4091,31 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879178",
   "news": [
-   "Chelsea ban players and staff from Fantasy Premier League - sources",
-   "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
+   "Premier League live updates: Man United lead, Villa strike twice vs. Liverpool",
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "Chelsea ban players and staff from Fantasy Premier League - sources"
   ],
   "odds": {
-   "mlAway": "+290",
+   "mlAway": "+295",
    "mlAwayOpen": "+285",
    "mlDraw": "+230",
-   "mlHome": "+100",
+   "mlHome": "+105",
    "mlHomeOpen": "+100",
    "provider": "DraftKings",
-   "spread": "SUN +100",
+   "spread": "SUN +105",
    "spreadOpen": "SUN -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Sunderland about 47% no-vig at +100; no edge worth a pick.",
+  "reason": "Sunderland about 47% no-vig at +105; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Stadium of Light, Sunderland"
  },
  "soccer-401879179": {
@@ -3461,35 +4143,35 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879179",
   "news": [
-   "Chelsea ban players and staff from Fantasy Premier League - sources",
-   "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
+   "Premier League live updates: Man United lead, Villa strike twice vs. Liverpool",
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "Chelsea ban players and staff from Fantasy Premier League - sources"
   ],
   "odds": {
-   "mlAway": "+300",
+   "mlAway": "+310",
    "mlAwayOpen": "+295",
-   "mlDraw": "+245",
-   "mlHome": "-110",
+   "mlDraw": "+250",
+   "mlHome": "-105",
    "mlHomeOpen": "-105",
    "provider": "DraftKings",
-   "spread": "NFO -110",
+   "spread": "NFO -105",
    "spreadOpen": "NFO -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Nottm Forest about 49% no-vig at -110; no edge worth a pick.",
+  "reason": "Nottm Forest about 49% no-vig at -105; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "The City Ground, Nottingham"
  },
  "soccer-401879181": {
-  "_lastPick": "Liverpool ML (-390)",
+  "_lastPick": "Liverpool ML (-380)",
   "away": {
    "abbr": "COV",
    "form": "LDLLW",
@@ -3515,24 +4197,24 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879181",
   "market": "Moneyline",
   "news": [
-   "Chelsea ban players and staff from Fantasy Premier League - sources",
-   "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
+   "Premier League live updates: Man United lead, Villa strike twice vs. Liverpool",
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "Chelsea ban players and staff from Fantasy Premier League - sources"
   ],
   "odds": {
    "mlAway": "+850",
    "mlAwayOpen": "+800",
    "mlDraw": "+550",
-   "mlHome": "-390",
+   "mlHome": "-380",
    "mlHomeOpen": "-380",
    "provider": "DraftKings",
-   "spread": "LIV -390",
+   "spread": "LIV -380",
    "spreadOpen": "LIV -1.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Liverpool ML (-390)",
-  "reason": "Liverpool are about 75% no-vig at -390. For: last-5 shots-on-target margin: LIV +1.2, COV -2.2.",
+  "pick": "Liverpool ML (-380)",
+  "reason": "Liverpool are about 75% no-vig at -380. For: last-5 shots-on-target margin: LIV +1.2, COV -2.2.",
   "risks": [],
   "side": "home",
   "slug": "eng.1",
@@ -3540,7 +4222,7 @@
   "stars": 3,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Anfield, Liverpool"
  },
  "soccer-401879182": {
@@ -3568,9 +4250,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879182",
   "news": [
-   "Chelsea ban players and staff from Fantasy Premier League - sources",
-   "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
+   "Premier League live updates: Man United lead, Villa strike twice vs. Liverpool",
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "Chelsea ban players and staff from Fantasy Premier League - sources"
   ],
   "odds": {
    "mlAway": "+360",
@@ -3592,7 +4274,7 @@
   "stars": 1,
   "start": "2027-01-01T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Elland Road, Leeds"
  },
  "soccer-401879184": {
@@ -3604,7 +4286,7 @@
    "short": "C Palace",
    "teamId": "384"
   },
-  "confidence": 54,
+  "confidence": 55,
   "espnId": "401879184",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3620,35 +4302,35 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879184",
   "news": [
-   "Chelsea ban players and staff from Fantasy Premier League - sources",
-   "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
+   "Premier League live updates: Man United lead, Villa strike twice vs. Liverpool",
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "Chelsea ban players and staff from Fantasy Premier League - sources"
   ],
   "odds": {
-   "mlAway": "+370",
+   "mlAway": "+380",
    "mlAwayOpen": "+390",
-   "mlDraw": "+320",
+   "mlDraw": "+330",
    "mlHome": "-155",
    "mlHomeOpen": "-165",
    "provider": "DraftKings",
    "spread": "BRE -155",
    "spreadOpen": "BRE -0.5",
-   "total": "3.5",
+   "total": "2.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Brentford about 57% no-vig at -155; no edge worth a pick.",
+  "reason": "Brentford about 58% no-vig at -155; no edge worth a pick.",
   "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Gtech Community Stadium, Brentford"
  },
  "soccer-401879185": {
-  "_lastPick": "Arsenal ML (-525)",
+  "_lastPick": "Arsenal ML (-500)",
   "away": {
    "abbr": "IPS",
    "form": "DLLLL",
@@ -3657,7 +4339,7 @@
    "short": "Ipswich",
    "teamId": "373"
   },
-  "confidence": 77,
+  "confidence": 78,
   "espnId": "401879185",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3674,24 +4356,24 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879185",
   "market": "Moneyline",
   "news": [
-   "Chelsea ban players and staff from Fantasy Premier League - sources",
-   "ESPN ScoutCenter: Chelsea midfield targets for January transfer window",
-   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
+   "Premier League live updates: Man United lead, Villa strike twice vs. Liverpool",
+   "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo",
+   "Chelsea ban players and staff from Fantasy Premier League - sources"
   ],
   "odds": {
-   "mlAway": "+1100",
+   "mlAway": "+1200",
    "mlAwayOpen": "+1100",
-   "mlDraw": "+600",
-   "mlHome": "-525",
+   "mlDraw": "+650",
+   "mlHome": "-500",
    "mlHomeOpen": "-525",
    "provider": "DraftKings",
-   "spread": "ARS -525",
+   "spread": "ARS -500",
    "spreadOpen": "ARS -2.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Arsenal ML (-525)",
-  "reason": "Arsenal are about 79% no-vig at -525. For: last-5 shots-on-target margin: ARS +1.6, IPS -2.8.",
+  "pick": "Arsenal ML (-500)",
+  "reason": "Arsenal are about 80% no-vig at -500. For: last-5 shots-on-target margin: ARS +1.6, IPS -2.8.",
   "risks": [],
   "side": "home",
   "slug": "eng.1",
@@ -3699,60 +4381,8 @@
   "stars": 3,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Emirates Stadium, London"
- },
- "soccer-401879186": {
-  "away": {
-   "abbr": "BHA",
-   "form": "WWDWD",
-   "name": "Brighton & Hove Albion",
-   "record": "10-4-4",
-   "short": "Brighton",
-   "teamId": "331"
-  },
-  "confidence": 42,
-  "espnId": "401879186",
-  "espnLeague": "eng.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "TOT",
-   "form": "WLLDD",
-   "name": "Tottenham Hotspur",
-   "record": "6-6-6",
-   "short": "Spurs",
-   "teamId": "367"
-  },
-  "id": "soccer-401879186",
-  "league": "Premier League",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401879186",
-  "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Updated Man United relegation tracker: How close are they?",
-   "Andoni Iraola still unsure of availability of key players for Aston Villa clash"
-  ],
-  "odds": {
-   "mlAway": "+115",
-   "mlAwayOpen": "+160",
-   "mlDraw": "+245",
-   "mlHome": "+235",
-   "mlHomeOpen": "+150",
-   "provider": "DraftKings",
-   "spread": "BHA +115",
-   "spreadOpen": "TOT -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Pass",
-  "reason": "Brighton about 44% no-vig at +115; no edge worth a pick.",
-  "risks": [],
-  "slug": "eng.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-12-29T19:30Z",
-  "state": "post",
-  "updatedAt": "2026-12-29T19:04:39Z",
-  "venue": "Tottenham Hotspur Stadium, London"
  },
  "soccer-401879187": {
   "away": {
@@ -3784,13 +4414,13 @@
    "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
   ],
   "odds": {
-   "mlAway": "+275",
+   "mlAway": "+290",
    "mlAwayOpen": "+225",
-   "mlDraw": "+260",
-   "mlHome": "+100",
+   "mlDraw": "+265",
+   "mlHome": "-110",
    "mlHomeOpen": "+110",
    "provider": "DraftKings",
-   "spread": "NEW +100",
+   "spread": "NEW -110",
    "spreadOpen": "NEW -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
@@ -3802,7 +4432,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-30T19:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-30T15:00:27Z",
   "venue": "St. James' Park, Newcastle-upon-Tyne"
  },
@@ -3838,13 +4468,13 @@
    "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
   ],
   "odds": {
-   "mlAway": "+475",
+   "mlAway": "+550",
    "mlAwayOpen": "+360",
    "mlDraw": "+340",
-   "mlHome": "-180",
+   "mlHome": "-195",
    "mlHomeOpen": "-150",
    "provider": "DraftKings",
-   "spread": "MAN -180",
+   "spread": "MAN -195",
    "spreadOpen": "MAN -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
@@ -3857,7 +4487,7 @@
   "sport": "soccer",
   "stars": 2,
   "start": "2026-12-30T19:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-30T15:00:27Z",
   "venue": "Old Trafford, Manchester"
  },
@@ -3912,61 +4542,9 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-30T20:15Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-30T15:00:27Z",
   "venue": "Portman Road, Ipswich"
- },
- "soccer-401879190": {
-  "away": {
-   "abbr": "LEE",
-   "form": "LWDWL",
-   "name": "Leeds United",
-   "record": "8-6-4",
-   "short": "Leeds",
-   "teamId": "357"
-  },
-  "confidence": 51,
-  "espnId": "401879190",
-  "espnLeague": "eng.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "HUL",
-   "form": "DLWWD",
-   "name": "Hull City",
-   "record": "6-7-5",
-   "short": "Hull",
-   "teamId": "306"
-  },
-  "id": "soccer-401879190",
-  "league": "Premier League",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401879190",
-  "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Updated Man United relegation tracker: How close are they?",
-   "Andoni Iraola still unsure of availability of key players for Aston Villa clash"
-  ],
-  "odds": {
-   "mlAway": "-130",
-   "mlAwayOpen": "-135",
-   "mlDraw": "+255",
-   "mlHome": "+400",
-   "mlHomeOpen": "+370",
-   "provider": "DraftKings",
-   "spread": "LEE -130",
-   "spreadOpen": "LEE -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Pass",
-  "reason": "Leeds about 54% no-vig at -130; no edge worth a pick.",
-  "risks": [],
-  "slug": "eng.1",
-  "sport": "soccer",
-  "stars": 1,
-  "start": "2026-12-29T19:30Z",
-  "state": "post",
-  "updatedAt": "2026-12-29T19:04:39Z",
-  "venue": "The MKM Stadium, Hull"
  },
  "soccer-401879191": {
   "_lastPick": "Arsenal ML (-190)",
@@ -4000,13 +4578,13 @@
    "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
   ],
   "odds": {
-   "mlAway": "-190",
+   "mlAway": "-185",
    "mlAwayOpen": "-170",
-   "mlDraw": "+320",
+   "mlDraw": "+310",
    "mlHome": "+550",
    "mlHomeOpen": "+400",
    "provider": "DraftKings",
-   "spread": "ARS -190",
+   "spread": "ARS -185",
    "spreadOpen": "ARS -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
@@ -4019,64 +4597,9 @@
   "sport": "soccer",
   "stars": 2,
   "start": "2026-12-30T19:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-30T15:00:27Z",
   "venue": "Craven Cottage, London"
- },
- "soccer-401879192": {
-  "_lastPick": "Man City ML (-165)",
-  "away": {
-   "abbr": "MNC",
-   "form": "WWWDL",
-   "name": "Manchester City",
-   "record": "10-5-3",
-   "short": "Man City",
-   "teamId": "382"
-  },
-  "confidence": 58,
-  "espnId": "401879192",
-  "espnLeague": "eng.1",
-  "espnSport": "soccer",
-  "home": {
-   "abbr": "EVE",
-   "form": "LLWLD",
-   "name": "Everton",
-   "record": "4-7-7",
-   "short": "Everton",
-   "teamId": "368"
-  },
-  "id": "soccer-401879192",
-  "league": "Premier League",
-  "link": "https://www.espn.com/soccer/match/_/gameId/401879192",
-  "market": "Moneyline",
-  "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Updated Man United relegation tracker: How close are they?",
-   "Andoni Iraola still unsure of availability of key players for Aston Villa clash"
-  ],
-  "odds": {
-   "mlAway": "-165",
-   "mlAwayOpen": "-150",
-   "mlDraw": "+320",
-   "mlHome": "+450",
-   "mlHomeOpen": "+350",
-   "provider": "DraftKings",
-   "spread": "MNC -165",
-   "spreadOpen": "MNC -0.5",
-   "total": "2.5",
-   "totalOpen": "2.5"
-  },
-  "pick": "Man City ML (-165)",
-  "reason": "Man City are about 60% no-vig at -165. For: last-5 shots-on-target margin: EVE -1.8, MNC +1.6.",
-  "risks": [],
-  "side": "away",
-  "slug": "eng.1",
-  "sport": "soccer",
-  "stars": 2,
-  "start": "2026-12-29T20:15Z",
-  "state": "post",
-  "updatedAt": "2026-12-29T19:04:39Z",
-  "venue": "Hill Dickinson Stadium, Liverpool"
  },
  "soccer-401879193": {
   "away": {
@@ -4108,13 +4631,13 @@
    "Transfer rumors, news: PSG step up interest in Man United winger Amad Diallo"
   ],
   "odds": {
-   "mlAway": "+100",
+   "mlAway": "+110",
    "mlAwayOpen": "+105",
-   "mlDraw": "+265",
-   "mlHome": "+260",
+   "mlDraw": "+255",
+   "mlHome": "+240",
    "mlHomeOpen": "+215",
    "provider": "DraftKings",
-   "spread": "BOU +100",
+   "spread": "BOU +110",
    "spreadOpen": "BOU -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
@@ -4128,7 +4651,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-30T19:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-30T15:00:27Z",
   "venue": "Selhurst Park, London"
  },
@@ -4164,11 +4687,11 @@
   "odds": {
    "mlAway": "+155",
    "mlAwayOpen": "+125",
-   "mlDraw": "+285",
-   "mlHome": "+150",
+   "mlDraw": "+270",
+   "mlHome": "+160",
    "mlHomeOpen": "+170",
    "provider": "DraftKings",
-   "spread": "AVL +150",
+   "spread": "LIV +155",
    "spreadOpen": "LIV -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
@@ -4180,9 +4703,61 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-30T20:15Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-30T15:00:27Z",
   "venue": "Villa Park, Birmingham"
+ },
+ "soccer-401882748": {
+  "away": {
+   "abbr": "OSA",
+   "form": "LLLWW",
+   "name": "Osasuna",
+   "record": "5-4-8",
+   "short": "Osasuna",
+   "teamId": "97"
+  },
+  "confidence": 55,
+  "espnId": "401882748",
+  "espnLeague": "esp.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "RSO",
+   "form": "LWWWL",
+   "name": "Real Sociedad",
+   "record": "8-1-9",
+   "short": "Real Sociedad",
+   "teamId": "89"
+  },
+  "id": "soccer-401882748",
+  "league": "LaLiga",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401882748",
+  "news": [
+   "Disney+ to show every LaLiga match in UK and Ireland",
+   "January transfer window preview: What do Europe's big clubs need?",
+   "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes"
+  ],
+  "odds": {
+   "mlAway": "+390",
+   "mlAwayOpen": "+320",
+   "mlDraw": "+320",
+   "mlHome": "-155",
+   "mlHomeOpen": "-135",
+   "provider": "DraftKings",
+   "spread": "RSO -155",
+   "spreadOpen": "RSO -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Real Sociedad about 58% no-vig at -155; no edge worth a pick.",
+  "risks": [],
+  "slug": "esp.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2027-01-02T17:30Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Reale Arena, San Sebastian"
  },
  "soccer-401882750": {
   "away": {
@@ -4233,8 +4808,117 @@
   "stars": 1,
   "start": "2027-01-02T13:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z",
+  "updatedAt": "2026-12-30T21:15:48Z",
   "venue": "Estadio de Vallecas, Madrid"
+ },
+ "soccer-401882753": {
+  "away": {
+   "abbr": "VAL",
+   "form": "LWDWW",
+   "name": "Valencia",
+   "record": "4-5-8",
+   "short": "Valencia",
+   "teamId": "94"
+  },
+  "confidence": 33,
+  "espnId": "401882753",
+  "espnLeague": "esp.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "LEV",
+   "form": "LDLLL",
+   "name": "Levante",
+   "record": "2-7-8",
+   "short": "Levante",
+   "teamId": "1538"
+  },
+  "id": "soccer-401882753",
+  "league": "LaLiga",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401882753",
+  "news": [
+   "Disney+ to show every LaLiga match in UK and Ireland",
+   "January transfer window preview: What do Europe's big clubs need?",
+   "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes"
+  ],
+  "odds": {
+   "mlAway": "+175",
+   "mlAwayOpen": "+165",
+   "mlDraw": "+235",
+   "mlHome": "+160",
+   "mlHomeOpen": "+155",
+   "provider": "DraftKings",
+   "spread": "LEV +160",
+   "spreadOpen": "LEV -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Levante about 37% no-vig at +160; no edge worth a pick.",
+  "risks": [
+   "opponent in better form (LWDWW)"
+  ],
+  "slug": "esp.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2027-01-02T15:15Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "Estadi Ciutat de València, Manises"
+ },
+ "soccer-401882754": {
+  "_lastPick": "Barcelona ML (-600)",
+  "away": {
+   "abbr": "BAR",
+   "form": "WWWWW",
+   "name": "Barcelona",
+   "record": "17-0-1",
+   "short": "Barcelona",
+   "teamId": "83"
+  },
+  "confidence": 80,
+  "espnId": "401882754",
+  "espnLeague": "esp.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "ESP",
+   "form": "WDDDW",
+   "name": "Espanyol",
+   "record": "5-6-6",
+   "short": "Espanyol",
+   "teamId": "88"
+  },
+  "id": "soccer-401882754",
+  "league": "LaLiga",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401882754",
+  "market": "Moneyline",
+  "news": [
+   "Disney+ to show every LaLiga match in UK and Ireland",
+   "January transfer window preview: What do Europe's big clubs need?",
+   "Lamine Yamal will spend entire career at Barcelona - agent Jorge Mendes"
+  ],
+  "odds": {
+   "mlAway": "-600",
+   "mlAwayOpen": "-340",
+   "mlDraw": "+700",
+   "mlHome": "+1300",
+   "mlHomeOpen": "+650",
+   "provider": "DraftKings",
+   "spread": "BAR -600",
+   "spreadOpen": "BAR -1.5",
+   "total": "3.5",
+   "totalOpen": "3.5"
+  },
+  "pick": "Barcelona ML (-600)",
+  "reason": "Barcelona are about 81% no-vig at -600. For: line moved toward Barcelona (-340 → -600); form WWWWW vs WDDDW; last-5 shots-on-target margin: ESP +0.0, BAR +3.2.",
+  "risks": [],
+  "side": "away",
+  "slug": "esp.1",
+  "sport": "soccer",
+  "stars": 3,
+  "start": "2027-01-02T20:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T21:15:48Z",
+  "venue": "RCDE Stadium, Barcelona"
  },
  "soccer-401931515": {
   "away": {
@@ -4266,6 +4950,6 @@
   "stars": 1,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-30T15:00:27Z"
+  "updatedAt": "2026-12-30T21:15:48Z"
  }
 }
