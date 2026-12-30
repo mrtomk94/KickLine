@@ -536,7 +536,7 @@
   "sport": "nba",
   "stars": 2,
   "start": "2026-12-30T00:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-29T19:04:39Z",
   "venue": "State Farm Arena, Atlanta"
  },
@@ -665,7 +665,7 @@
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-30T00:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-29T19:04:39Z",
   "venue": "Spectrum Center, Charlotte"
  },
@@ -779,7 +779,7 @@
   "sport": "nba",
   "stars": 2,
   "start": "2026-12-30T00:00Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-29T19:04:39Z",
   "venue": "Gainbridge Fieldhouse, Indianapolis"
  },
@@ -793,7 +793,7 @@
    "short": "Heat",
    "teamId": "14"
   },
-  "confidence": 45,
+  "confidence": 46,
   "espnId": "401910214",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -860,25 +860,25 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910214",
   "news": [
-   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Shams breaks down massive blockbuster that sends AD to Warriors"
+   "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+   "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+   "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
   ],
   "odds": {
-   "mlAway": "-122",
+   "mlAway": "-130",
    "mlAwayOpen": "-105",
-   "mlHome": "+103",
+   "mlHome": "+110",
    "mlHomeOpen": "-113",
-   "provider": "DraftKings",
-   "spread": "MIA -1.5",
+   "provider": "Draft Kings",
+   "spread": "MIA -2.5",
    "spreadOpen": "MIA -1.5",
    "total": "230.5",
    "totalOpen": "230.5"
   },
   "pick": "Pass",
-  "reason": "MIA about 53% no-vig at -122; no edge worth a pick.",
+  "reason": "MIA about 54% no-vig at -130; no edge worth a pick.",
   "risks": [
-   "ESPN model only 47% vs market 53%",
+   "ESPN model only 47% vs market 54%",
    "opponent in better form (WWWWL)",
    "history stats favor the opponent"
   ],
@@ -887,24 +887,25 @@
   "stars": 1,
   "start": "2026-12-30T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "American Airlines Center, Dallas"
  },
  "nba-401910215": {
-  "_lastPick": "SA ML (-173)",
+  "_lastPick": "SA ML (-248)",
   "away": {
    "abbr": "SA",
    "form": "WWWWW",
    "injuries": [
     "Jayden Quaintance (F) – Out, Knee",
-    "De'Aaron Fox (G) – Out, Hamstring"
+    "De'Aaron Fox (G) – Out, Hamstring",
+    "Keldon Johnson (F) – Out, Hamstring"
    ],
    "name": "San Antonio Spurs",
    "record": "28-6",
    "short": "Spurs",
    "teamId": "24"
   },
-  "confidence": 58,
+  "confidence": 63,
   "espnId": "401910215",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -916,6 +917,7 @@
    "abbr": "MEM",
    "form": "LWWWL",
    "injuries": [
+    "Kris Murray (F) – Out, Back",
     "Quinten Post (C) – Out, Ankle",
     "Karim Lopez (F) – Out, Hamstring",
     "Ty Jerome (G) – Out, Hamstring"
@@ -941,9 +943,23 @@
      "pos": "G",
      "stale": false,
      "status": "Out"
+    },
+    {
+     "detail": "Hamstring",
+     "player": "Keldon Johnson",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
     }
    ],
    "home": [
+    {
+     "detail": "Back",
+     "player": "Kris Murray",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Ankle",
      "player": "Quinten Post",
@@ -971,35 +987,37 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910215",
   "market": "Moneyline",
   "news": [
-   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Shams breaks down massive blockbuster that sends AD to Warriors"
+   "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+   "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+   "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
   ],
   "odds": {
-   "mlAway": "-173",
+   "mlAway": "-248",
    "mlAwayOpen": "-197",
-   "mlHome": "+145",
+   "mlHome": "+205",
    "mlHomeOpen": "+165",
-   "provider": "DraftKings",
-   "spread": "SA -3.5",
+   "provider": "Draft Kings",
+   "spread": "SA -6.5",
    "spreadOpen": "SA -5.5",
-   "total": "218.5",
+   "total": "217.5",
    "totalOpen": "217.5"
   },
-  "pick": "SA ML (-173)",
-  "reason": "SA are about 61% no-vig at -173; ESPN's model has 61%.",
-  "risks": [],
+  "pick": "SA ML (-248)",
+  "reason": "SA are about 68% no-vig at -248; ESPN's model has 61%. For: line moved toward SA (-197 → -248).",
+  "risks": [
+   "ESPN model only 61% vs market 68%"
+  ],
   "side": "away",
   "slug": "nba",
   "sport": "nba",
   "stars": 2,
   "start": "2026-12-30T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "FedExForum, Memphis"
  },
  "nba-401910216": {
-  "_lastPick": "OKC ML (-620)",
+  "_lastPick": "OKC ML (-640)",
   "away": {
    "abbr": "MIL",
    "form": "LLLLL",
@@ -1018,8 +1036,8 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 13.9,
-   "home": 86.1
+   "away": 13.7,
+   "home": 86.3
   },
   "home": {
    "abbr": "OKC",
@@ -1107,23 +1125,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910216",
   "market": "Moneyline",
   "news": [
-   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Shams breaks down massive blockbuster that sends AD to Warriors"
+   "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+   "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+   "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
   ],
   "odds": {
-   "mlAway": "+454",
+   "mlAway": "+468",
    "mlAwayOpen": "+450",
-   "mlHome": "-620",
+   "mlHome": "-640",
    "mlHomeOpen": "-610",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "OKC -12.5",
    "spreadOpen": "OKC -12.5",
    "total": "226.5",
    "totalOpen": "224.5"
   },
-  "pick": "OKC ML (-620)",
-  "reason": "OKC are about 83% no-vig at -620; ESPN's model has 86%. For: form WWWLW vs LLLLL; last-5 scoring margin: OKC +6.8, MIL -13.0. Capped at 2★: NBA capped by lessons.",
+  "pick": "OKC ML (-640)",
+  "reason": "OKC are about 83% no-vig at -640; ESPN's model has 86%. For: form WWWLW vs LLLLL; last-5 scoring margin: OKC +6.8, MIL -13.0. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1131,11 +1149,11 @@
   "stars": 2,
   "start": "2026-12-30T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Paycom Center, Oklahoma City"
  },
  "nba-401910217": {
-  "_lastPick": "POR ML (-373)",
+  "_lastPick": "POR ML (-360)",
   "away": {
    "abbr": "BKN",
    "form": "LWLWW",
@@ -1145,20 +1163,18 @@
    "short": "Nets",
    "teamId": "17"
   },
-  "confidence": 70,
+  "confidence": 71,
   "espnId": "401910217",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 26.0,
-   "home": 74.0
+   "away": 23.4,
+   "home": 76.6
   },
   "home": {
    "abbr": "POR",
    "form": "LLLLW",
-   "injuries": [
-    "Damian Lillard (G) – Out, Calf"
-   ],
+   "injuries": [],
    "name": "Portland Trail Blazers",
    "record": "17-15",
    "short": "Trail Blazers",
@@ -1176,13 +1192,6 @@
     }
    ],
    "home": [
-    {
-     "detail": "Calf",
-     "player": "Damian Lillard",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
     {
      "detail": "Ankle",
      "player": "Vit Krejci",
@@ -1203,23 +1212,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910217",
   "market": "Moneyline",
   "news": [
-   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Shams breaks down massive blockbuster that sends AD to Warriors"
+   "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+   "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+   "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
   ],
   "odds": {
-   "mlAway": "+296",
+   "mlAway": "+287",
    "mlAwayOpen": "+198",
-   "mlHome": "-373",
+   "mlHome": "-360",
    "mlHomeOpen": "-240",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "POR -9.5",
    "spreadOpen": "POR -6.5",
    "total": "223.5",
    "totalOpen": "222.5"
   },
-  "pick": "POR ML (-373)",
-  "reason": "POR are about 76% no-vig at -373; ESPN's model has 74%. For: line moved toward POR (-240 → -373). Capped at 2★: NBA capped by lessons.",
+  "pick": "POR ML (-360)",
+  "reason": "POR are about 75% no-vig at -360; ESPN's model has 77%. For: line moved toward POR (-240 → -360). Capped at 2★: NBA capped by lessons.",
   "risks": [
    "opponent in better form (LWLWW)",
    "history stats favor the opponent"
@@ -1230,27 +1239,29 @@
   "stars": 2,
   "start": "2026-12-30T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Moda Center, Portland"
  },
  "nba-401910218": {
-  "_lastPick": "PHI ML (-396)",
+  "_lastPick": "PHI ML (-358)",
   "away": {
    "abbr": "PHI",
    "form": "WWLLW",
-   "injuries": [],
+   "injuries": [
+    "Jaylen Brown (G) – Out, Hamstring"
+   ],
    "name": "Philadelphia 76ers",
    "record": "21-11",
    "short": "76ers",
    "teamId": "20"
   },
-  "confidence": 75,
+  "confidence": 73,
   "espnId": "401910218",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 77.2,
-   "home": 22.8
+   "away": 74.0,
+   "home": 26.0
   },
   "home": {
    "abbr": "SAC",
@@ -1267,6 +1278,13 @@
   "id": "nba-401910218",
   "injuriesRaw": {
    "away": [
+    {
+     "detail": "Hamstring",
+     "player": "Jaylen Brown",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
     {
      "detail": "Achilles",
      "player": "Ariel Hukporti",
@@ -1303,23 +1321,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910218",
   "market": "Moneyline",
   "news": [
-   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Shams breaks down massive blockbuster that sends AD to Warriors"
+   "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+   "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+   "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
   ],
   "odds": {
-   "mlAway": "-396",
+   "mlAway": "-358",
    "mlAwayOpen": "-332",
-   "mlHome": "+313",
+   "mlHome": "+286",
    "mlHomeOpen": "+267",
-   "provider": "DraftKings",
-   "spread": "PHI -9.5",
+   "provider": "Draft Kings",
+   "spread": "PHI -8.5",
    "spreadOpen": "PHI -8.5",
-   "total": "228.5",
+   "total": "227.5",
    "totalOpen": "226.5"
   },
-  "pick": "PHI ML (-396)",
-  "reason": "PHI are about 77% no-vig at -396; ESPN's model has 77%. For: last-5 scoring margin: SAC -9.0, PHI -2.2. Capped at 2★: NBA capped by lessons.",
+  "pick": "PHI ML (-358)",
+  "reason": "PHI are about 75% no-vig at -358; ESPN's model has 74%. For: last-5 scoring margin: SAC -9.0, PHI -2.2. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -1327,7 +1345,7 @@
   "stars": 2,
   "start": "2026-12-30T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401910219": {
@@ -1340,7 +1358,7 @@
    "short": "Rockets",
    "teamId": "10"
   },
-  "confidence": 55,
+  "confidence": 57,
   "espnId": "401910219",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1375,65 +1393,128 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910219",
   "news": [
-   "NBA buzz: Latest on trades, news, roster moves and intel for the 2026-27 season",
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Shams breaks down massive blockbuster that sends AD to Warriors"
+   "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+   "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+   "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
   ],
   "odds": {
-   "mlAway": "-128",
+   "mlAway": "-148",
    "mlAwayOpen": "-125",
-   "mlHome": "+108",
+   "mlHome": "+125",
    "mlHomeOpen": "+106",
-   "provider": "DraftKings",
-   "spread": "HOU -1.5",
+   "provider": "Draft Kings",
+   "spread": "HOU -3.5",
    "spreadOpen": "HOU -1.5",
-   "total": "225.5",
+   "total": "223.5",
    "totalOpen": "225.5"
   },
   "pick": "Pass",
-  "reason": "HOU about 54% no-vig at -128; no edge worth a pick.",
+  "reason": "HOU about 57% no-vig at -148; no edge worth a pick.",
   "risks": [],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-30T03:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "crypto.com Arena, Los Angeles"
  },
  "nba-401910220": {
+  "_lastPick": "DET ML (-369)",
   "away": {
    "abbr": "NO",
+   "form": "LLLLL",
+   "injuries": [],
    "name": "New Orleans Pelicans",
    "record": "8-26",
    "short": "Pelicans",
    "teamId": "3"
   },
+  "confidence": 78,
   "espnId": "401910220",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 16.3,
+   "home": 83.7
+  },
   "home": {
    "abbr": "DET",
+   "form": "WWLWL",
+   "injuries": [
+    "Jalen Duren (C) – Out, Hamstring",
+    "John Collins (F) – Out, Ankle",
+    "Taurean Prince (F) – Out, Knee",
+    "Cade Cunningham (G) – Out, Knee"
+   ],
    "name": "Detroit Pistons",
    "record": "19-13",
    "short": "Pistons",
    "teamId": "8"
   },
   "id": "nba-401910220",
+  "injuriesRaw": {
+   "away": [],
+   "home": [
+    {
+     "detail": "Hamstring",
+     "player": "Jalen Duren",
+     "pos": "C",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "John Collins",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Taurean Prince",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Cade Cunningham",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910220",
+  "market": "Moneyline",
+  "news": [
+   "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
+   "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
+   "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "+293",
+   "mlAwayOpen": "+295",
+   "mlHome": "-369",
+   "mlHomeOpen": "-371",
+   "provider": "Draft Kings",
+   "spread": "DET -9.5",
+   "spreadOpen": "DET -9.5",
+   "total": "220.5",
+   "totalOpen": "220.5"
   },
-  "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "pick": "DET ML (-369)",
+  "reason": "DET are about 76% no-vig at -369; ESPN's model has 84%. For: ESPN model 84% vs market 76%; form WWLWL vs LLLLL; last-5 scoring margin: DET -0.8, NO -10.2. Capped at 2★: NBA capped by lessons.",
   "risks": [],
+  "side": "home",
   "slug": "nba",
   "sport": "nba",
-  "stars": 1,
+  "stars": 2,
   "start": "2026-12-31T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401910221": {
@@ -1468,7 +1549,7 @@
   "stars": 1,
   "start": "2026-12-31T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Scotiabank Arena, Toronto"
  },
  "nba-401910222": {
@@ -1503,7 +1584,7 @@
   "stars": 1,
   "start": "2026-12-31T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "United Center, Chicago"
  },
  "nba-401910223": {
@@ -1538,7 +1619,7 @@
   "stars": 1,
   "start": "2026-12-31T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Mortgage Matchup Center, Phoenix"
  },
  "nba-401910224": {
@@ -1573,7 +1654,7 @@
   "stars": 1,
   "start": "2026-12-31T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Delta Center, Salt Lake City"
  },
  "nba-401910225": {
@@ -1608,7 +1689,7 @@
   "stars": 1,
   "start": "2026-12-31T03:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Chase Center, San Francisco"
  },
  "nba-401910226": {
@@ -1643,7 +1724,7 @@
   "stars": 1,
   "start": "2026-12-31T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Spectrum Center, Charlotte"
  },
  "nba-401910227": {
@@ -1678,7 +1759,7 @@
   "stars": 1,
   "start": "2026-12-31T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401910228": {
@@ -1713,7 +1794,7 @@
   "stars": 1,
   "start": "2026-12-31T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401910229": {
@@ -1748,7 +1829,7 @@
   "stars": 1,
   "start": "2026-12-31T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Gainbridge Fieldhouse, Indianapolis"
  },
  "nba-401910230": {
@@ -1783,7 +1864,7 @@
   "stars": 1,
   "start": "2026-12-31T21:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Target Center, Minneapolis"
  },
  "nba-401910231": {
@@ -1818,7 +1899,7 @@
   "stars": 1,
   "start": "2026-12-31T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401910232": {
@@ -1853,7 +1934,7 @@
   "stars": 1,
   "start": "2027-01-01T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "nba-401910233": {
@@ -1888,7 +1969,7 @@
   "stars": 1,
   "start": "2027-01-01T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Paycom Center, Oklahoma City"
  },
  "nba-401910234": {
@@ -1923,8 +2004,43 @@
   "stars": 1,
   "start": "2027-01-01T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Mortgage Matchup Center, Phoenix"
+ },
+ "nba-401910235": {
+  "away": {
+   "abbr": "SA",
+   "name": "San Antonio Spurs",
+   "record": "28-6",
+   "short": "Spurs",
+   "teamId": "24"
+  },
+  "espnId": "401910235",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "home": {
+   "abbr": "WSH",
+   "name": "Washington Wizards",
+   "record": "12-21",
+   "short": "Wizards",
+   "teamId": "27"
+  },
+  "id": "nba-401910235",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401910235",
+  "odds": {
+   "provider": "DraftKings"
+  },
+  "pick": "Pass",
+  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "risks": [],
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 1,
+  "start": "2027-01-01T22:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T00:28:31Z",
+  "venue": "Capital One Arena, Washington"
  },
  "ncaaf-401874299": {
   "away": {
@@ -1955,19 +2071,19 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874299",
   "news": [
-   "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "Why Desmond Howard trusts Devon Dampier over Darian Mensah",
-   "The cities in which I've loved you"
+   "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+   "Tracking the best available players planning to transfer",
+   "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl"
   ],
   "odds": {
    "mlAway": "-110",
    "mlAwayOpen": "-125",
    "mlHome": "-110",
    "mlHomeOpen": "+105",
-   "provider": "DraftKings",
-   "spread": "UTAH -1.5",
+   "provider": "Draft Kings",
+   "spread": "MIA -1.5",
    "spreadOpen": "MIA -2.5",
-   "total": "61.5",
+   "total": "63.5",
    "totalOpen": "59.5"
   },
   "pick": "Pass",
@@ -1978,7 +2094,7 @@
   "stars": 1,
   "start": "2026-12-31T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "State Farm Stadium, Glendale"
  },
  "ncaaf-401874320": {
@@ -2012,16 +2128,16 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874320",
   "market": "Moneyline",
   "news": [
-   "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "Why Desmond Howard trusts Devon Dampier over Darian Mensah",
-   "The cities in which I've loved you"
+   "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+   "Tracking the best available players planning to transfer",
+   "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl"
   ],
   "odds": {
    "mlAway": "+310",
    "mlAwayOpen": "+300",
    "mlHome": "-395",
    "mlHomeOpen": "-380",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "ND -10",
    "spreadOpen": "ND -10",
    "total": "43.5",
@@ -2036,8 +2152,66 @@
   "stars": 2,
   "start": "2027-01-01T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "AT&T Stadium, Arlington"
+ },
+ "ncaaf-401874342": {
+  "_lastPick": "UGA ML (-900)",
+  "away": {
+   "abbr": "BYU",
+   "form": "WWWWL",
+   "name": "#8 BYU",
+   "record": "11-2",
+   "short": "BYU",
+   "teamId": "252"
+  },
+  "confidence": 83,
+  "espnId": "401874342",
+  "espnLeague": "college-football",
+  "espnSport": "football",
+  "espnWinProb": {
+   "away": 17.9,
+   "home": 82.1
+  },
+  "home": {
+   "abbr": "UGA",
+   "form": "WWWWW",
+   "name": "#1 Georgia",
+   "record": "12-1",
+   "short": "Georgia",
+   "teamId": "61"
+  },
+  "id": "ncaaf-401874342",
+  "league": "College Football",
+  "link": "https://www.espn.com/college-football/game/_/gameId/401874342",
+  "market": "Moneyline",
+  "news": [
+   "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+   "Tracking the best available players planning to transfer",
+   "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl"
+  ],
+  "odds": {
+   "mlAway": "+600",
+   "mlAwayOpen": "+575",
+   "mlHome": "-900",
+   "mlHomeOpen": "-850",
+   "provider": "Draft Kings",
+   "spread": "UGA -17.5",
+   "spreadOpen": "UGA -16.5",
+   "total": "49.5",
+   "totalOpen": "47.5"
+  },
+  "pick": "UGA ML (-900)",
+  "reason": "UGA are about 86% no-vig at -900; ESPN's model has 82%. For: last-5 scoring margin: UGA +33.8, BYU +16.2.",
+  "risks": [],
+  "side": "home",
+  "slug": "college-football",
+  "sport": "ncaaf",
+  "stars": 2,
+  "start": "2027-01-01T21:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T00:28:31Z",
+  "venue": "Mercedes-Benz Stadium, Atlanta"
  },
  "ncaaf-401874396": {
   "_lastPick": "UCLA ML (-298)",
@@ -2070,16 +2244,16 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874396",
   "market": "Moneyline",
   "news": [
-   "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "Why Desmond Howard trusts Devon Dampier over Darian Mensah",
-   "The cities in which I've loved you"
+   "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+   "Tracking the best available players planning to transfer",
+   "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl"
   ],
   "odds": {
    "mlAway": "+240",
    "mlAwayOpen": "+154",
    "mlHome": "-298",
    "mlHomeOpen": "-185",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "UCLA -7.5",
    "spreadOpen": "UCLA -4.5",
    "total": "48.5",
@@ -2096,7 +2270,7 @@
   "stars": 2,
   "start": "2026-12-31T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Sun Bowl, El Paso"
  },
  "ncaaf-401874424": {
@@ -2105,7 +2279,7 @@
    "abbr": "ECU",
    "form": "LWWWW",
    "name": "East Carolina Pirates",
-   "record": "7-5",
+   "record": "7-6",
    "short": "East Carolina",
    "teamId": "151"
   },
@@ -2121,7 +2295,7 @@
    "abbr": "SC",
    "form": "LLLWW",
    "name": "South Carolina Gamecocks",
-   "record": "6-6",
+   "record": "7-6",
    "short": "South Carolina",
    "teamId": "2579"
   },
@@ -2156,7 +2330,7 @@
   "sport": "ncaaf",
   "stars": 2,
   "start": "2026-12-29T19:00Z",
-  "state": "in",
+  "state": "post",
   "updatedAt": "2026-12-29T11:35:31Z",
   "venue": "Protective Stadium, Birmingham"
  },
@@ -2213,12 +2387,12 @@
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-29T22:30Z",
-  "state": "pre",
+  "state": "in",
   "updatedAt": "2026-12-29T19:04:39Z",
   "venue": "Camping World Stadium, Orlando"
  },
  "ncaaf-401874426": {
-  "_lastPick": "ORE ML (-192)",
+  "_lastPick": "ORE ML (-230)",
   "away": {
    "abbr": "HOU",
    "form": "WWLWL",
@@ -2227,7 +2401,7 @@
    "short": "Houston",
    "teamId": "248"
   },
-  "confidence": 62,
+  "confidence": 64,
   "espnId": "401874426",
   "espnLeague": "college-football",
   "espnSport": "football",
@@ -2248,23 +2422,23 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874426",
   "market": "Moneyline",
   "news": [
-   "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "Why Desmond Howard trusts Devon Dampier over Darian Mensah",
-   "The cities in which I've loved you"
+   "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+   "Tracking the best available players planning to transfer",
+   "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl"
   ],
   "odds": {
-   "mlAway": "+160",
+   "mlAway": "+190",
    "mlAwayOpen": "+154",
-   "mlHome": "-192",
+   "mlHome": "-230",
    "mlHomeOpen": "-185",
-   "provider": "DraftKings",
-   "spread": "ORE -4.5",
+   "provider": "Draft Kings",
+   "spread": "ORE -6.5",
    "spreadOpen": "ORE -4",
    "total": "60.5",
    "totalOpen": "55.5"
   },
-  "pick": "ORE ML (-192)",
-  "reason": "ORE are about 63% no-vig at -192; ESPN's model has 64%. For: last-5 scoring margin: ORE +18.7, HOU -1.3.",
+  "pick": "ORE ML (-230)",
+  "reason": "ORE are about 67% no-vig at -230; ESPN's model has 64%. For: line moved toward ORE (-185 → -230); last-5 scoring margin: ORE +18.7, HOU -1.3.",
   "risks": [],
   "side": "home",
   "slug": "college-football",
@@ -2272,7 +2446,7 @@
   "stars": 2,
   "start": "2026-12-30T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Alamodome, San Antonio"
  },
  "ncaaf-401874427": {
@@ -2306,19 +2480,19 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874427",
   "market": "Moneyline",
   "news": [
-   "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "Why Desmond Howard trusts Devon Dampier over Darian Mensah",
-   "The cities in which I've loved you"
+   "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+   "Tracking the best available players planning to transfer",
+   "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl"
   ],
   "odds": {
    "mlAway": "+370",
    "mlAwayOpen": "+220",
    "mlHome": "-485",
    "mlHomeOpen": "-270",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "AUB -14",
    "spreadOpen": "AUB -7",
-   "total": "49.5",
+   "total": "50.5",
    "totalOpen": "49.5"
   },
   "pick": "AUB ML (-485)",
@@ -2332,7 +2506,7 @@
   "stars": 2,
   "start": "2026-12-30T16:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "EverBank Stadium, Jacksonville"
  },
  "ncaaf-401874428": {
@@ -2344,7 +2518,7 @@
    "short": "Penn State",
    "teamId": "213"
   },
-  "confidence": 51,
+  "confidence": 44,
   "espnId": "401874428",
   "espnLeague": "college-football",
   "espnSport": "football",
@@ -2364,34 +2538,34 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874428",
   "news": [
-   "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "Why Desmond Howard trusts Devon Dampier over Darian Mensah",
-   "The cities in which I've loved you"
+   "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+   "Tracking the best available players planning to transfer",
+   "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl"
   ],
   "odds": {
-   "mlAway": "+154",
+   "mlAway": "+105",
    "mlAwayOpen": "+145",
-   "mlHome": "-185",
+   "mlHome": "-125",
    "mlHomeOpen": "-175",
-   "provider": "DraftKings",
-   "spread": "UK -4",
+   "provider": "Draft Kings",
+   "spread": "UK -1.5",
    "spreadOpen": "UK -3",
-   "total": "44.5",
+   "total": "42.5",
    "totalOpen": "46.5"
   },
   "pick": "Pass",
-  "reason": "UK about 62% no-vig at -185; no edge worth a pick.",
+  "reason": "UK about 53% no-vig at -125; no edge worth a pick.",
   "risks": [
-   "ESPN model only 47% vs market 62%",
-   "opponent in better form (WLWWW)",
-   "history stats favor the opponent"
+   "ESPN model only 47% vs market 53%",
+   "line drifted away (-175 → -125)",
+   "opponent in better form (WLWWW)"
   ],
   "slug": "college-football",
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-30T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Nissan Stadium, Nashville"
  },
  "ncaaf-401874429": {
@@ -2423,16 +2597,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874429",
   "news": [
-   "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "Why Desmond Howard trusts Devon Dampier over Darian Mensah",
-   "The cities in which I've loved you"
+   "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+   "Tracking the best available players planning to transfer",
+   "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl"
   ],
   "odds": {
    "mlAway": "-135",
    "mlAwayOpen": "-142",
    "mlHome": "+114",
    "mlHomeOpen": "+120",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "FLA -2.5",
    "spreadOpen": "FLA -2.5",
    "total": "47.5",
@@ -2446,7 +2620,7 @@
   "stars": 1,
   "start": "2026-12-31T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Raymond James Stadium, Tampa"
  },
  "ncaaf-401874430": {
@@ -2478,16 +2652,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874430",
   "news": [
-   "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "Why Desmond Howard trusts Devon Dampier over Darian Mensah",
-   "The cities in which I've loved you"
+   "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+   "Tracking the best available players planning to transfer",
+   "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl"
   ],
   "odds": {
    "mlAway": "+145",
    "mlAwayOpen": "-115",
    "mlHome": "-175",
    "mlHomeOpen": "-105",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "MISS -3.5",
    "spreadOpen": "USC -1.5",
    "total": "66.5",
@@ -2503,7 +2677,7 @@
   "stars": 1,
   "start": "2026-12-31T20:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Allegiant Stadium, Las Vegas"
  },
  "ncaaf-401874431": {
@@ -2535,16 +2709,16 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874431",
   "news": [
-   "Tennessee DT Xavier Gilliam, a projected 1st-round pick, to declare for NFL draft",
-   "Why Desmond Howard trusts Devon Dampier over Darian Mensah",
-   "The cities in which I've loved you"
+   "Sources: Kentucky's Kenny Minchey expected to enter portal, miss Music City Bowl",
+   "Tracking the best available players planning to transfer",
+   "Sellers' record-setting day leads South Carolina to win over East Carolina in the Birmingham Bowl"
   ],
   "odds": {
    "mlAway": "+124",
    "mlAwayOpen": "+225",
    "mlHome": "-148",
    "mlHomeOpen": "-278",
-   "provider": "DraftKings",
+   "provider": "Draft Kings",
    "spread": "MIZ -3",
    "spreadOpen": "MIZ -7",
    "total": "42.5",
@@ -2560,7 +2734,7 @@
   "stars": 1,
   "start": "2027-01-01T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Reliant Stadium, Houston"
  },
  "ncaaf-401915453": {
@@ -2756,11 +2930,13 @@
   "venue": "Ford Field, Detroit"
  },
  "nfl-401873156": {
-  "_lastPick": "CIN ML (-466)",
+  "_lastPick": "CIN ML (-534)",
   "away": {
    "abbr": "BAL",
    "form": "WTLLL",
    "injuries": [
+    "Mike Green (LB) – Injured Reserve, Foot",
+    "Jaylinn Hawkins (S) – Injured Reserve, Back",
     "John Jenkins (DT) – Injured Reserve, Undisclosed"
    ],
    "name": "Baltimore Ravens",
@@ -2768,7 +2944,7 @@
    "short": "Ravens",
    "teamId": "33"
   },
-  "confidence": 75,
+  "confidence": 76,
   "espnId": "401873156",
   "espnLeague": "nfl",
   "espnSport": "football",
@@ -2789,6 +2965,20 @@
   "injuriesRaw": {
    "away": [
     {
+     "detail": "Foot",
+     "player": "Mike Green",
+     "pos": "LB",
+     "stale": false,
+     "status": "Injured Reserve"
+    },
+    {
+     "detail": "Back",
+     "player": "Jaylinn Hawkins",
+     "pos": "S",
+     "stale": false,
+     "status": "Injured Reserve"
+    },
+    {
      "detail": "Undisclosed",
      "player": "John Jenkins",
      "pos": "DT",
@@ -2802,23 +2992,23 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873156",
   "market": "Moneyline",
   "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Why Cardinals firing GM Monti Ossenfort felt 'inevitable' to Pat McAfee",
-   "Why the Raiders' glaring WR struggles is cause for concern this season"
+   "5 ways Aaron Glenn has flipped the Jets' narrative, including one about his job security",
+   "Cockcroft: Make sure you start DeMarcco Hellams in Week 17",
+   "The Ashton Jeanty fantasy upside in Week 17 vs. Cardinals"
   ],
   "odds": {
-   "mlAway": "+361",
+   "mlAway": "+405",
    "mlAwayOpen": "+110",
-   "mlHome": "-466",
+   "mlHome": "-534",
    "mlHomeOpen": "-130",
-   "provider": "DraftKings",
-   "spread": "CIN -8.5",
+   "provider": "Draft Kings",
+   "spread": "CIN -10.5",
    "spreadOpen": "CIN -1.5",
    "total": "51.5",
    "totalOpen": "51.5"
   },
-  "pick": "CIN ML (-466)",
-  "reason": "CIN are about 79% no-vig at -466; ESPN's model has 77%. For: line moved toward CIN (-130 → -466).",
+  "pick": "CIN ML (-534)",
+  "reason": "CIN are about 81% no-vig at -534; ESPN's model has 77%. For: line moved toward CIN (-130 → -534).",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -2826,7 +3016,7 @@
   "stars": 2,
   "start": "2027-01-01T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Paycor Stadium, Cincinnati"
  },
  "soccer-401878730": {
@@ -2854,9 +3044,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878730",
   "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Updated Man United relegation tracker: How close are they?",
-   "Andoni Iraola still unsure of availability of key players for Aston Villa clash"
+   "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+   "Arteta: Max Dowman has a 'special talent' worth using",
+   "Hislop: Spurs should have been prepared for quick Brighton free-kick"
   ],
   "odds": {
    "mlAway": "-135",
@@ -2878,15 +3068,67 @@
   "stars": 1,
   "start": "2026-12-30T19:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Coventry Building Society Arena, Coventry"
+ },
+ "soccer-401879182": {
+  "away": {
+   "abbr": "EVE",
+   "form": "DLLWL",
+   "name": "Everton",
+   "record": "4-7-7",
+   "short": "Everton",
+   "teamId": "368"
+  },
+  "confidence": 48,
+  "espnId": "401879182",
+  "espnLeague": "eng.1",
+  "espnSport": "soccer",
+  "home": {
+   "abbr": "LEE",
+   "form": "WLWDW",
+   "name": "Leeds United",
+   "record": "8-6-4",
+   "short": "Leeds",
+   "teamId": "357"
+  },
+  "id": "soccer-401879182",
+  "league": "Premier League",
+  "link": "https://www.espn.com/soccer/match/_/gameId/401879182",
+  "news": [
+   "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+   "Arteta: Max Dowman has a 'special talent' worth using",
+   "Hislop: Spurs should have been prepared for quick Brighton free-kick"
+  ],
+  "odds": {
+   "mlAway": "+340",
+   "mlAwayOpen": "+320",
+   "mlDraw": "+255",
+   "mlHome": "-115",
+   "mlHomeOpen": "-115",
+   "provider": "DraftKings",
+   "spread": "LEE -115",
+   "spreadOpen": "LEE -0.5",
+   "total": "2.5",
+   "totalOpen": "2.5"
+  },
+  "pick": "Pass",
+  "reason": "Leeds about 51% no-vig at -115; no edge worth a pick.",
+  "risks": [],
+  "slug": "eng.1",
+  "sport": "soccer",
+  "stars": 1,
+  "start": "2027-01-01T20:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-30T00:28:31Z",
+  "venue": "Elland Road, Leeds"
  },
  "soccer-401879186": {
   "away": {
    "abbr": "BHA",
    "form": "WWDWD",
    "name": "Brighton & Hove Albion",
-   "record": "10-3-4",
+   "record": "10-4-4",
    "short": "Brighton",
    "teamId": "331"
   },
@@ -2898,7 +3140,7 @@
    "abbr": "TOT",
    "form": "WLLDD",
    "name": "Tottenham Hotspur",
-   "record": "6-5-6",
+   "record": "6-6-6",
    "short": "Spurs",
    "teamId": "367"
   },
@@ -2929,7 +3171,7 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-29T19:30Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-12-29T19:04:39Z",
   "venue": "Tottenham Hotspur Stadium, London"
  },
@@ -2958,9 +3200,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879187",
   "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Updated Man United relegation tracker: How close are they?",
-   "Andoni Iraola still unsure of availability of key players for Aston Villa clash"
+   "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+   "Arteta: Max Dowman has a 'special talent' worth using",
+   "Hislop: Spurs should have been prepared for quick Brighton free-kick"
   ],
   "odds": {
    "mlAway": "+240",
@@ -2982,7 +3224,7 @@
   "stars": 1,
   "start": "2026-12-30T19:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "St. James' Park, Newcastle-upon-Tyne"
  },
  "soccer-401879188": {
@@ -2995,7 +3237,7 @@
    "short": "Sunderland",
    "teamId": "366"
   },
-  "confidence": 58,
+  "confidence": 57,
   "espnId": "401879188",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3010,34 +3252,34 @@
   "id": "soccer-401879188",
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879188",
-  "market": "Moneyline",
+  "market": null,
   "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Updated Man United relegation tracker: How close are they?",
-   "Andoni Iraola still unsure of availability of key players for Aston Villa clash"
+   "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+   "Arteta: Max Dowman has a 'special talent' worth using",
+   "Hislop: Spurs should have been prepared for quick Brighton free-kick"
   ],
   "odds": {
    "mlAway": "+425",
    "mlAwayOpen": "+360",
-   "mlDraw": "+350",
-   "mlHome": "-175",
+   "mlDraw": "+330",
+   "mlHome": "-170",
    "mlHomeOpen": "-150",
    "provider": "DraftKings",
-   "spread": "MAN -175",
+   "spread": "MAN -170",
    "spreadOpen": "MAN -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
-  "pick": "Man Utd ML (-175)",
-  "reason": "Man Utd are about 61% no-vig at -175.",
+  "pick": "Pass",
+  "reason": "Man Utd about 60% no-vig at -170; no edge worth a pick.",
   "risks": [],
-  "side": "home",
+  "side": null,
   "slug": "eng.1",
   "sport": "soccer",
-  "stars": 2,
+  "stars": 1,
   "start": "2026-12-30T19:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Old Trafford, Manchester"
  },
  "soccer-401879189": {
@@ -3067,9 +3309,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879189",
   "market": null,
   "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Updated Man United relegation tracker: How close are they?",
-   "Andoni Iraola still unsure of availability of key players for Aston Villa clash"
+   "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+   "Arteta: Max Dowman has a 'special talent' worth using",
+   "Hislop: Spurs should have been prepared for quick Brighton free-kick"
   ],
   "odds": {
    "mlAway": "-155",
@@ -3092,7 +3334,7 @@
   "stars": 1,
   "start": "2026-12-30T20:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Portman Road, Ipswich"
  },
  "soccer-401879190": {
@@ -3100,7 +3342,7 @@
    "abbr": "LEE",
    "form": "LWDWL",
    "name": "Leeds United",
-   "record": "7-6-4",
+   "record": "8-6-4",
    "short": "Leeds",
    "teamId": "357"
   },
@@ -3112,7 +3354,7 @@
    "abbr": "HUL",
    "form": "DLWWD",
    "name": "Hull City",
-   "record": "6-7-4",
+   "record": "6-7-5",
    "short": "Hull",
    "teamId": "306"
   },
@@ -3143,12 +3385,12 @@
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-29T19:30Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-12-29T19:04:39Z",
   "venue": "The MKM Stadium, Hull"
  },
  "soccer-401879191": {
-  "_lastPick": "Arsenal ML (-200)",
+  "_lastPick": "Arsenal ML (-195)",
   "away": {
    "abbr": "ARS",
    "form": "DWWLD",
@@ -3157,7 +3399,7 @@
    "short": "Arsenal",
    "teamId": "359"
   },
-  "confidence": 62,
+  "confidence": 61,
   "espnId": "401879191",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3174,24 +3416,24 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879191",
   "market": "Moneyline",
   "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Updated Man United relegation tracker: How close are they?",
-   "Andoni Iraola still unsure of availability of key players for Aston Villa clash"
+   "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+   "Arteta: Max Dowman has a 'special talent' worth using",
+   "Hislop: Spurs should have been prepared for quick Brighton free-kick"
   ],
   "odds": {
-   "mlAway": "-200",
+   "mlAway": "-195",
    "mlAwayOpen": "-170",
-   "mlDraw": "+350",
+   "mlDraw": "+340",
    "mlHome": "+550",
    "mlHomeOpen": "+400",
    "provider": "DraftKings",
-   "spread": "ARS -200",
+   "spread": "ARS -195",
    "spreadOpen": "ARS -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
-  "pick": "Arsenal ML (-200)",
-  "reason": "Arsenal are about 64% no-vig at -200. For: last-5 shots-on-target margin: FUL -0.8, ARS +1.6.",
+  "pick": "Arsenal ML (-195)",
+  "reason": "Arsenal are about 63% no-vig at -195. For: last-5 shots-on-target margin: FUL -0.8, ARS +1.6.",
   "risks": [],
   "side": "away",
   "slug": "eng.1",
@@ -3199,7 +3441,7 @@
   "stars": 2,
   "start": "2026-12-30T19:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Craven Cottage, London"
  },
  "soccer-401879192": {
@@ -3208,7 +3450,7 @@
    "abbr": "MNC",
    "form": "WWWDL",
    "name": "Manchester City",
-   "record": "10-4-3",
+   "record": "10-5-3",
    "short": "Man City",
    "teamId": "382"
   },
@@ -3220,7 +3462,7 @@
    "abbr": "EVE",
    "form": "LLWLD",
    "name": "Everton",
-   "record": "4-6-7",
+   "record": "4-7-7",
    "short": "Everton",
    "teamId": "368"
   },
@@ -3253,7 +3495,7 @@
   "sport": "soccer",
   "stars": 2,
   "start": "2026-12-29T20:15Z",
-  "state": "pre",
+  "state": "post",
   "updatedAt": "2026-12-29T19:04:39Z",
   "venue": "Hill Dickinson Stadium, Liverpool"
  },
@@ -3282,9 +3524,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879193",
   "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Updated Man United relegation tracker: How close are they?",
-   "Andoni Iraola still unsure of availability of key players for Aston Villa clash"
+   "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+   "Arteta: Max Dowman has a 'special talent' worth using",
+   "Hislop: Spurs should have been prepared for quick Brighton free-kick"
   ],
   "odds": {
    "mlAway": "-105",
@@ -3308,7 +3550,7 @@
   "stars": 1,
   "start": "2026-12-30T19:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Selhurst Park, London"
  },
  "soccer-401879194": {
@@ -3320,7 +3562,7 @@
    "short": "Liverpool",
    "teamId": "364"
   },
-  "confidence": 32,
+  "confidence": 36,
   "espnId": "401879194",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -3336,34 +3578,31 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879194",
   "news": [
-   "Draymond Green latest athlete to suit up far from where they became stars",
-   "Updated Man United relegation tracker: How close are they?",
-   "Andoni Iraola still unsure of availability of key players for Aston Villa clash"
+   "Man City's financial uncertainty puts pressure on Enzo Maresca to deliver",
+   "Arteta: Max Dowman has a 'special talent' worth using",
+   "Hislop: Spurs should have been prepared for quick Brighton free-kick"
   ],
   "odds": {
-   "mlAway": "+150",
+   "mlAway": "+155",
    "mlAwayOpen": "+125",
-   "mlDraw": "+285",
-   "mlHome": "+155",
+   "mlDraw": "+290",
+   "mlHome": "+150",
    "mlHomeOpen": "+170",
    "provider": "DraftKings",
-   "spread": "LIV +150",
+   "spread": "AVL +150",
    "spreadOpen": "LIV -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Liverpool about 38% no-vig at +150; no edge worth a pick.",
-  "risks": [
-   "line drifted away (+125 → +150)",
-   "history stats favor the opponent"
-  ],
+  "reason": "Aston Villa about 38% no-vig at +150; no edge worth a pick.",
+  "risks": [],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2026-12-30T20:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-29T19:04:39Z",
+  "updatedAt": "2026-12-30T00:28:31Z",
   "venue": "Villa Park, Birmingham"
  }
 }
