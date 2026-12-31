@@ -1,271 +1,4 @@
 {
- "nba-401910217": {
-  "_lastPick": "POR ML (-360)",
-  "away": {
-   "abbr": "BKN",
-   "form": "LWLWW",
-   "injuries": [],
-   "name": "Brooklyn Nets",
-   "record": "12-20",
-   "short": "Nets",
-   "teamId": "17"
-  },
-  "confidence": 71,
-  "espnId": "401910217",
-  "espnLeague": "nba",
-  "espnSport": "basketball",
-  "espnWinProb": {
-   "away": 23.4,
-   "home": 76.6
-  },
-  "home": {
-   "abbr": "POR",
-   "form": "LLLLW",
-   "injuries": [],
-   "name": "Portland Trail Blazers",
-   "record": "17-15",
-   "short": "Trail Blazers",
-   "teamId": "22"
-  },
-  "id": "nba-401910217",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Hamstring",
-     "player": "Nolan Traore",
-     "pos": "G",
-     "stale": true,
-     "status": "Out"
-    }
-   ],
-   "home": [
-    {
-     "detail": "Ankle",
-     "player": "Vit Krejci",
-     "pos": "G",
-     "stale": true,
-     "status": "Out"
-    },
-    {
-     "detail": "Knee",
-     "player": "Shaedon Sharpe",
-     "pos": "G",
-     "stale": true,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NBA",
-  "link": "https://www.espn.com/nba/game/_/gameId/401910217",
-  "market": "Moneyline",
-  "news": [
-   "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
-   "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
-   "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
-  ],
-  "odds": {
-   "mlAway": "+287",
-   "mlAwayOpen": "+198",
-   "mlHome": "-360",
-   "mlHomeOpen": "-240",
-   "provider": "Draft Kings",
-   "spread": "POR -9.5",
-   "spreadOpen": "POR -6.5",
-   "total": "223.5",
-   "totalOpen": "222.5"
-  },
-  "pick": "POR ML (-360)",
-  "reason": "POR are about 75% no-vig at -360; ESPN's model has 77%. For: line moved toward POR (-240 → -360). Capped at 2★: NBA capped by lessons.",
-  "risks": [
-   "opponent in better form (LWLWW)",
-   "history stats favor the opponent"
-  ],
-  "side": "home",
-  "slug": "nba",
-  "sport": "nba",
-  "stars": 2,
-  "start": "2026-12-30T03:00Z",
-  "state": "pre",
-  "updatedAt": "2026-12-30T00:28:31Z",
-  "venue": "Moda Center, Portland"
- },
- "nba-401910218": {
-  "_lastPick": "PHI ML (-358)",
-  "away": {
-   "abbr": "PHI",
-   "form": "WWLLW",
-   "injuries": [
-    "Jaylen Brown (G) – Out, Hamstring"
-   ],
-   "name": "Philadelphia 76ers",
-   "record": "21-11",
-   "short": "76ers",
-   "teamId": "20"
-  },
-  "confidence": 73,
-  "espnId": "401910218",
-  "espnLeague": "nba",
-  "espnSport": "basketball",
-  "espnWinProb": {
-   "away": 74.0,
-   "home": 26.0
-  },
-  "home": {
-   "abbr": "SAC",
-   "form": "LLLLW",
-   "injuries": [
-    "Leaky Black (F) – Out, Foot",
-    "Keegan Murray (F) – Out, Ankle"
-   ],
-   "name": "Sacramento Kings",
-   "record": "4-26",
-   "short": "Kings",
-   "teamId": "23"
-  },
-  "id": "nba-401910218",
-  "injuriesRaw": {
-   "away": [
-    {
-     "detail": "Hamstring",
-     "player": "Jaylen Brown",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Achilles",
-     "player": "Ariel Hukporti",
-     "pos": "C",
-     "stale": true,
-     "status": "Out"
-    }
-   ],
-   "home": [
-    {
-     "detail": "Foot",
-     "player": "Leaky Black",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Ankle",
-     "player": "Keegan Murray",
-     "pos": "F",
-     "stale": false,
-     "status": "Out"
-    },
-    {
-     "detail": "Achilles",
-     "player": "Ben Simmons",
-     "pos": "G",
-     "stale": true,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NBA",
-  "link": "https://www.espn.com/nba/game/_/gameId/401910218",
-  "market": "Moneyline",
-  "news": [
-   "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
-   "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
-   "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
-  ],
-  "odds": {
-   "mlAway": "-358",
-   "mlAwayOpen": "-332",
-   "mlHome": "+286",
-   "mlHomeOpen": "+267",
-   "provider": "Draft Kings",
-   "spread": "PHI -8.5",
-   "spreadOpen": "PHI -8.5",
-   "total": "227.5",
-   "totalOpen": "226.5"
-  },
-  "pick": "PHI ML (-358)",
-  "reason": "PHI are about 75% no-vig at -358; ESPN's model has 74%. For: last-5 scoring margin: SAC -9.0, PHI -2.2. Capped at 2★: NBA capped by lessons.",
-  "risks": [],
-  "side": "away",
-  "slug": "nba",
-  "sport": "nba",
-  "stars": 2,
-  "start": "2026-12-30T03:00Z",
-  "state": "pre",
-  "updatedAt": "2026-12-30T00:28:31Z",
-  "venue": "Golden 1 Center, Sacramento"
- },
- "nba-401910219": {
-  "away": {
-   "abbr": "HOU",
-   "form": "LWLWW",
-   "injuries": [],
-   "name": "Houston Rockets",
-   "record": "22-9",
-   "short": "Rockets",
-   "teamId": "10"
-  },
-  "confidence": 57,
-  "espnId": "401910219",
-  "espnLeague": "nba",
-  "espnSport": "basketball",
-  "espnWinProb": {
-   "away": 60.9,
-   "home": 39.1
-  },
-  "home": {
-   "abbr": "LAL",
-   "form": "WLLWW",
-   "injuries": [
-    "Cameron Carr (G) – Out, Hip"
-   ],
-   "name": "Los Angeles Lakers",
-   "record": "24-8",
-   "short": "Lakers",
-   "teamId": "13"
-  },
-  "id": "nba-401910219",
-  "injuriesRaw": {
-   "away": [],
-   "home": [
-    {
-     "detail": "Hip",
-     "player": "Cameron Carr",
-     "pos": "G",
-     "stale": false,
-     "status": "Out"
-    }
-   ]
-  },
-  "league": "NBA",
-  "link": "https://www.espn.com/nba/game/_/gameId/401910219",
-  "news": [
-   "Sixers rule out Jaylen Brown (hamstring management) vs. Kings",
-   "Victor Wembanyama, Giannis Antetokounmpo lead All-Star vote",
-   "Fantasy basketball: Who is impacted most by the Anthony Davis trade to Warriors?"
-  ],
-  "odds": {
-   "mlAway": "-148",
-   "mlAwayOpen": "-125",
-   "mlHome": "+125",
-   "mlHomeOpen": "+106",
-   "provider": "Draft Kings",
-   "spread": "HOU -3.5",
-   "spreadOpen": "HOU -1.5",
-   "total": "223.5",
-   "totalOpen": "225.5"
-  },
-  "pick": "Pass",
-  "reason": "HOU about 57% no-vig at -148; no edge worth a pick.",
-  "risks": [],
-  "slug": "nba",
-  "sport": "nba",
-  "stars": 1,
-  "start": "2026-12-30T03:30Z",
-  "state": "pre",
-  "updatedAt": "2026-12-30T00:28:31Z",
-  "venue": "crypto.com Arena, Los Angeles"
- },
  "nba-401910220": {
   "_lastPick": "DET ML (-397)",
   "away": {
@@ -933,7 +666,7 @@
   "venue": "Chase Center, San Francisco"
  },
  "nba-401910226": {
-  "_lastPick": "SA ML (-363)",
+  "_lastPick": "SA ML (-359)",
   "away": {
    "abbr": "SA",
    "form": "WWWWW",
@@ -952,8 +685,8 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 78.0,
-   "home": 22.0
+   "away": 78.1,
+   "home": 21.9
   },
   "home": {
    "abbr": "CHA",
@@ -1013,23 +746,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910226",
   "market": "Moneyline",
   "news": [
-   "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-   "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-   "Updated NBA championship and MVP odds: Warriors' odds shorten following trade"
+   "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+   "Boston plays Utah, seeks 6th straight road win",
+   "New Orleans hosts Los Angeles after Doncic's 40-point outing"
   ],
   "odds": {
-   "mlAway": "-363",
+   "mlAway": "-359",
    "mlAwayOpen": "-364",
-   "mlHome": "+289",
+   "mlHome": "+287",
    "mlHomeOpen": "+290",
    "provider": "DraftKings",
-   "spread": "SA -9.5",
+   "spread": "SA -8.5",
    "spreadOpen": "SA -9.5",
-   "total": "209.5",
+   "total": "206.5",
    "totalOpen": "209.5"
   },
-  "pick": "SA ML (-363)",
-  "reason": "SA are about 75% no-vig at -363; ESPN's model has 78%.",
+  "pick": "SA ML (-359)",
+  "reason": "SA are about 75% no-vig at -359; ESPN's model has 78%.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -1037,11 +770,11 @@
   "stars": 2,
   "start": "2026-12-31T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Spectrum Center, Charlotte"
  },
  "nba-401910227": {
-  "_lastPick": "ATL ML (-426)",
+  "_lastPick": "ATL ML (-438)",
   "away": {
    "abbr": "MIL",
    "form": "LLLLL",
@@ -1055,13 +788,13 @@
    "short": "Bucks",
    "teamId": "15"
   },
-  "confidence": 78,
+  "confidence": 79,
   "espnId": "401910227",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 16.0,
-   "home": 84.0
+   "away": 15.9,
+   "home": 84.1
   },
   "home": {
    "abbr": "ATL",
@@ -1150,23 +883,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910227",
   "market": "Moneyline",
   "news": [
-   "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-   "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-   "Updated NBA championship and MVP odds: Warriors' odds shorten following trade"
+   "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+   "Boston plays Utah, seeks 6th straight road win",
+   "New Orleans hosts Los Angeles after Doncic's 40-point outing"
   ],
   "odds": {
-   "mlAway": "+333",
+   "mlAway": "+341",
    "mlAwayOpen": "+333",
-   "mlHome": "-426",
+   "mlHome": "-438",
    "mlHomeOpen": "-426",
    "provider": "DraftKings",
-   "spread": "ATL -9.5",
+   "spread": "ATL -10.5",
    "spreadOpen": "ATL -9.5",
-   "total": "228.5",
+   "total": "229.5",
    "totalOpen": "228.5"
   },
-  "pick": "ATL ML (-426)",
-  "reason": "ATL are about 78% no-vig at -426; ESPN's model has 84%. For: ESPN model 84% vs market 78%; last-5 scoring margin: ATL -4.4, MIL -14.2. Capped at 2★: NBA capped by lessons.",
+  "pick": "ATL ML (-438)",
+  "reason": "ATL are about 78% no-vig at -438; ESPN's model has 84%. For: ESPN model 84% vs market 78%; last-5 scoring margin: ATL -4.4, MIL -14.2. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1174,7 +907,7 @@
   "stars": 2,
   "start": "2026-12-31T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401910228": {
@@ -1195,8 +928,8 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 18.4,
-   "home": 81.6
+   "away": 18.6,
+   "home": 81.4
   },
   "home": {
    "abbr": "CLE",
@@ -1256,9 +989,9 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910228",
   "market": "Moneyline",
   "news": [
-   "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-   "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-   "Updated NBA championship and MVP odds: Warriors' odds shorten following trade"
+   "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+   "Boston plays Utah, seeks 6th straight road win",
+   "New Orleans hosts Los Angeles after Doncic's 40-point outing"
   ],
   "odds": {
    "mlAway": "+407",
@@ -1272,7 +1005,7 @@
    "totalOpen": "229.5"
   },
   "pick": "CLE ML (-539)",
-  "reason": "CLE are about 81% no-vig at -539; ESPN's model has 82%. For: form LWWWW vs LLLWL; last-5 scoring margin: CLE +5.8, LAC -11.8. Capped at 2★: NBA capped by lessons.",
+  "reason": "CLE are about 81% no-vig at -539; ESPN's model has 81%. For: form LWWWW vs LLLWL; last-5 scoring margin: CLE +5.8, LAC -11.8. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1280,7 +1013,7 @@
   "stars": 2,
   "start": "2026-12-31T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Rocket Arena, Cleveland"
  },
  "nba-401910229": {
@@ -1304,8 +1037,8 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 43.6,
-   "home": 56.4
+   "away": 43.7,
+   "home": 56.3
   },
   "home": {
    "abbr": "IND",
@@ -1384,30 +1117,30 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910229",
   "news": [
-   "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-   "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-   "Updated NBA championship and MVP odds: Warriors' odds shorten following trade"
+   "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+   "Boston plays Utah, seeks 6th straight road win",
+   "New Orleans hosts Los Angeles after Doncic's 40-point outing"
   ],
   "odds": {
-   "mlAway": "+118",
+   "mlAway": "+119",
    "mlAwayOpen": "+117",
-   "mlHome": "-140",
+   "mlHome": "-142",
    "mlHomeOpen": "-139",
    "provider": "DraftKings",
    "spread": "IND -2.5",
    "spreadOpen": "IND -2.5",
-   "total": "218.5",
+   "total": "217.5",
    "totalOpen": "219.5"
   },
   "pick": "Pass",
-  "reason": "IND about 56% no-vig at -140; no edge worth a pick.",
+  "reason": "IND about 56% no-vig at -142; no edge worth a pick.",
   "risks": [],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-31T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Gainbridge Fieldhouse, Indianapolis"
  },
  "nba-401910230": {
@@ -1425,7 +1158,7 @@
    "short": "Nuggets",
    "teamId": "7"
   },
-  "confidence": 43,
+  "confidence": 45,
   "espnId": "401910230",
   "espnLeague": "nba",
   "espnSport": "basketball",
@@ -1521,71 +1254,141 @@
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910230",
   "news": [
-   "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-   "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-   "Updated NBA championship and MVP odds: Warriors' odds shorten following trade"
+   "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+   "Boston plays Utah, seeks 6th straight road win",
+   "New Orleans hosts Los Angeles after Doncic's 40-point outing"
   ],
   "odds": {
-   "mlAway": "-113",
+   "mlAway": "-135",
    "mlAwayOpen": "-122",
-   "mlHome": "-104",
+   "mlHome": "+114",
    "mlHomeOpen": "+103",
    "provider": "DraftKings",
-   "spread": "DEN -1.5",
+   "spread": "DEN -2.5",
    "spreadOpen": "DEN -1.5",
-   "total": "229.5",
+   "total": "230.5",
    "totalOpen": "228.5"
   },
   "pick": "Pass",
-  "reason": "DEN about 51% no-vig at -113; no edge worth a pick.",
+  "reason": "DEN about 55% no-vig at -135; no edge worth a pick.",
   "risks": [
-   "ESPN model only 36% vs market 51%"
+   "ESPN model only 36% vs market 55%"
   ],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2026-12-31T21:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Target Center, Minneapolis"
  },
  "nba-401910231": {
+  "_lastPick": "BKN ML (-197)",
   "away": {
    "abbr": "BKN",
+   "form": "LLWLW",
+   "injuries": [],
    "name": "Brooklyn Nets",
    "record": "12-21",
    "short": "Nets",
    "teamId": "17"
   },
+  "confidence": 62,
   "espnId": "401910231",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 64.2,
+   "home": 35.8
+  },
   "home": {
    "abbr": "SAC",
+   "form": "LLLLL",
+   "injuries": [
+    "Leaky Black (F) – Out, Foot",
+    "Gabe Vincent (G) – Out, Knee",
+    "Keegan Murray (F) – Out, Ankle"
+   ],
    "name": "Sacramento Kings",
    "record": "4-27",
    "short": "Kings",
    "teamId": "23"
   },
   "id": "nba-401910231",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Hamstring",
+     "player": "Nolan Traore",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Foot",
+     "player": "Leaky Black",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Gabe Vincent",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Ankle",
+     "player": "Keegan Murray",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Achilles",
+     "player": "Ben Simmons",
+     "pos": "G",
+     "stale": true,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910231",
+  "market": "Moneyline",
+  "news": [
+   "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+   "Boston plays Utah, seeks 6th straight road win",
+   "New Orleans hosts Los Angeles after Doncic's 40-point outing"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "-197",
+   "mlAwayOpen": "-191",
+   "mlHome": "+164",
+   "mlHomeOpen": "+159",
+   "provider": "DraftKings",
+   "spread": "BKN -4.5",
+   "spreadOpen": "BKN -4.5",
+   "total": "225.5",
+   "totalOpen": "225.5"
   },
-  "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "pick": "BKN ML (-197)",
+  "reason": "BKN are about 64% no-vig at -197; ESPN's model has 64%. For: last-5 scoring margin: SAC -19.8, BKN -1.4.",
   "risks": [],
+  "side": "away",
   "slug": "nba",
   "sport": "nba",
-  "stars": 1,
+  "stars": 2,
   "start": "2026-12-31T23:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Golden 1 Center, Sacramento"
  },
  "nba-401910232": {
-  "_lastPick": "LAL ML (-600)",
+  "_lastPick": "LAL ML (-660)",
   "away": {
    "abbr": "LAL",
    "form": "WWLLW",
@@ -1595,13 +1398,13 @@
    "short": "Lakers",
    "teamId": "13"
   },
-  "confidence": 81,
+  "confidence": 82,
   "espnId": "401910232",
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 82.1,
-   "home": 17.9
+   "away": 82.5,
+   "home": 17.5
   },
   "home": {
    "abbr": "NO",
@@ -1611,7 +1414,7 @@
     "Saddiq Bey (F) – Out, Illness"
    ],
    "name": "New Orleans Pelicans",
-   "record": "8-26",
+   "record": "8-27",
    "short": "Pelicans",
    "teamId": "3"
   },
@@ -1639,14 +1442,14 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910232",
   "market": "Moneyline",
   "news": [
-   "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-   "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-   "Updated NBA championship and MVP odds: Warriors' odds shorten following trade"
+   "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+   "Boston plays Utah, seeks 6th straight road win",
+   "New Orleans hosts Los Angeles after Doncic's 40-point outing"
   ],
   "odds": {
-   "mlAway": "-600",
+   "mlAway": "-660",
    "mlAwayOpen": "-610",
-   "mlHome": "+446",
+   "mlHome": "+479",
    "mlHomeOpen": "+447",
    "provider": "DraftKings",
    "spread": "LAL -12.5",
@@ -1654,8 +1457,8 @@
    "total": "226.5",
    "totalOpen": "227.5"
   },
-  "pick": "LAL ML (-600)",
-  "reason": "LAL are about 82% no-vig at -600; ESPN's model has 82%. For: form WWLLW vs LLLLL; last-5 scoring margin: NO -10.2, LAL -2.6. Capped at 2★: NBA capped by lessons.",
+  "pick": "LAL ML (-660)",
+  "reason": "LAL are about 83% no-vig at -660; ESPN's model has 82%. For: form WWLLW vs LLLLL; last-5 scoring margin: NO -11.2, LAL -2.6. Capped at 2★: NBA capped by lessons.",
   "risks": [],
   "side": "away",
   "slug": "nba",
@@ -1663,11 +1466,11 @@
   "stars": 2,
   "start": "2027-01-01T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "nba-401910233": {
-  "_lastPick": "OKC ML (-137)",
+  "_lastPick": "OKC ML (-134)",
   "away": {
    "abbr": "MIA",
    "form": "LLLLW",
@@ -1682,8 +1485,8 @@
   "espnLeague": "nba",
   "espnSport": "basketball",
   "espnWinProb": {
-   "away": 35.1,
-   "home": 64.9
+   "away": 34.4,
+   "home": 65.6
   },
   "home": {
    "abbr": "OKC",
@@ -1742,23 +1545,23 @@
   "link": "https://www.espn.com/nba/game/_/gameId/401910233",
   "market": "Moneyline",
   "news": [
-   "Pistons center Jalen Duren to return Wednesday vs. Pelicans",
-   "Rockets' Kevin Durant, Fred VanVleet to sit out Wednesday against Warriors",
-   "Updated NBA championship and MVP odds: Warriors' odds shorten following trade"
+   "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+   "Boston plays Utah, seeks 6th straight road win",
+   "New Orleans hosts Los Angeles after Doncic's 40-point outing"
   ],
   "odds": {
-   "mlAway": "+116",
+   "mlAway": "+113",
    "mlAwayOpen": "+106",
-   "mlHome": "-137",
+   "mlHome": "-134",
    "mlHomeOpen": "-126",
    "provider": "DraftKings",
    "spread": "OKC -2.5",
    "spreadOpen": "OKC -1.5",
-   "total": "230.5",
+   "total": "229.5",
    "totalOpen": "230.5"
   },
-  "pick": "OKC ML (-137)",
-  "reason": "OKC are about 56% no-vig at -137; ESPN's model has 65%. For: ESPN model 65% vs market 56%; form WWWWL vs LLLLW; last-5 scoring margin: OKC +7.2, MIA -19.0.",
+  "pick": "OKC ML (-134)",
+  "reason": "OKC are about 55% no-vig at -134; ESPN's model has 66%. For: ESPN model 66% vs market 55%; form WWWWL vs LLLLW; last-5 scoring margin: OKC +7.2, MIA -19.0.",
   "risks": [],
   "side": "home",
   "slug": "nba",
@@ -1766,42 +1569,111 @@
   "stars": 2,
   "start": "2027-01-01T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Paycom Center, Oklahoma City"
  },
  "nba-401910234": {
   "away": {
    "abbr": "NY",
+   "form": "WWLLL",
+   "injuries": [
+    "Miles McBride (G) – Out, Groin",
+    "Mohamed Diawara (F) – Out, Calf"
+   ],
    "name": "New York Knicks",
-   "record": "16-16",
+   "record": "17-16",
    "short": "Knicks",
    "teamId": "18"
   },
+  "confidence": 53,
   "espnId": "401910234",
   "espnLeague": "nba",
   "espnSport": "basketball",
+  "espnWinProb": {
+   "away": 60.2,
+   "home": 39.8
+  },
   "home": {
    "abbr": "PHX",
+   "form": "WWLLW",
+   "injuries": [
+    "Koa Peat (F) – Out, Ankle",
+    "Dillon Brooks (F) – Out, Knee"
+   ],
    "name": "Phoenix Suns",
-   "record": "16-16",
+   "record": "17-16",
    "short": "Suns",
    "teamId": "21"
   },
   "id": "nba-401910234",
+  "injuriesRaw": {
+   "away": [
+    {
+     "detail": "Groin",
+     "player": "Miles McBride",
+     "pos": "G",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Calf",
+     "player": "Mohamed Diawara",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    }
+   ],
+   "home": [
+    {
+     "detail": "Ankle",
+     "player": "Koa Peat",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Knee",
+     "player": "Dillon Brooks",
+     "pos": "F",
+     "stale": false,
+     "status": "Out"
+    },
+    {
+     "detail": "Shoulder",
+     "player": "Mark Williams",
+     "pos": "C",
+     "stale": true,
+     "status": "Out"
+    }
+   ]
+  },
   "league": "NBA",
   "link": "https://www.espn.com/nba/game/_/gameId/401910234",
+  "news": [
+   "Sixers' Jaylen Brown regrets not backing VJ Edgecombe after Devin Booker's foul",
+   "Boston plays Utah, seeks 6th straight road win",
+   "New Orleans hosts Los Angeles after Doncic's 40-point outing"
+  ],
   "odds": {
-   "provider": "DraftKings"
+   "mlAway": "-126",
+   "mlAwayOpen": "-131",
+   "mlHome": "+106",
+   "mlHomeOpen": "+111",
+   "provider": "DraftKings",
+   "spread": "NY -2.5",
+   "spreadOpen": "NY -2.5",
+   "total": "213.5",
+   "totalOpen": "212.5"
   },
   "pick": "Pass",
-  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "reason": "NY about 53% no-vig at -126; no edge worth a pick.",
   "risks": [],
   "slug": "nba",
   "sport": "nba",
   "stars": 1,
   "start": "2027-01-01T02:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Mortgage Matchup Center, Phoenix"
  },
  "nba-401910235": {
@@ -1818,7 +1690,7 @@
   "home": {
    "abbr": "WSH",
    "name": "Washington Wizards",
-   "record": "12-21",
+   "record": "12-22",
    "short": "Wizards",
    "teamId": "27"
   },
@@ -1836,7 +1708,7 @@
   "stars": 1,
   "start": "2027-01-01T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Capital One Arena, Washington"
  },
  "nba-401910236": {
@@ -1853,7 +1725,7 @@
   "home": {
    "abbr": "DET",
    "name": "Detroit Pistons",
-   "record": "19-13",
+   "record": "20-13",
    "short": "Pistons",
    "teamId": "8"
   },
@@ -1871,7 +1743,7 @@
   "stars": 1,
   "start": "2027-01-02T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Little Caesars Arena, Detroit"
  },
  "nba-401910237": {
@@ -1888,7 +1760,7 @@
   "home": {
    "abbr": "TOR",
    "name": "Toronto Raptors",
-   "record": "13-19",
+   "record": "14-19",
    "short": "Raptors",
    "teamId": "28"
   },
@@ -1906,14 +1778,14 @@
   "stars": 1,
   "start": "2027-01-02T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Scotiabank Arena, Toronto"
  },
  "nba-401910238": {
   "away": {
    "abbr": "PHI",
    "name": "Philadelphia 76ers",
-   "record": "22-11",
+   "record": "22-12",
    "short": "76ers",
    "teamId": "20"
   },
@@ -1941,7 +1813,7 @@
   "stars": 1,
   "start": "2027-01-02T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Fiserv Forum, Milwaukee"
  },
  "nba-401910239": {
@@ -1958,7 +1830,7 @@
   "home": {
    "abbr": "HOU",
    "name": "Houston Rockets",
-   "record": "22-10",
+   "record": "22-11",
    "short": "Rockets",
    "teamId": "10"
   },
@@ -1976,14 +1848,14 @@
   "stars": 1,
   "start": "2027-01-02T01:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Toyota Center (Houston), Houston"
  },
  "nba-401910240": {
   "away": {
    "abbr": "BOS",
    "name": "Boston Celtics",
-   "record": "24-8",
+   "record": "25-8",
    "short": "Celtics",
    "teamId": "2"
   },
@@ -1993,7 +1865,7 @@
   "home": {
    "abbr": "UTAH",
    "name": "Utah Jazz",
-   "record": "9-24",
+   "record": "9-25",
    "short": "Jazz",
    "teamId": "26"
   },
@@ -2011,7 +1883,7 @@
   "stars": 1,
   "start": "2027-01-02T02:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Delta Center, Salt Lake City"
  },
  "nba-401910241": {
@@ -2046,14 +1918,14 @@
   "stars": 1,
   "start": "2027-01-02T18:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Spectrum Center, Charlotte"
  },
  "nba-401910242": {
   "away": {
    "abbr": "NY",
    "name": "New York Knicks",
-   "record": "16-16",
+   "record": "17-16",
    "short": "Knicks",
    "teamId": "18"
   },
@@ -2081,7 +1953,7 @@
   "stars": 1,
   "start": "2027-01-02T22:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Ball Arena, Denver"
  },
  "nba-401910243": {
@@ -2116,7 +1988,7 @@
   "stars": 1,
   "start": "2027-01-03T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Gainbridge Fieldhouse, Indianapolis"
  },
  "nba-401910244": {
@@ -2133,7 +2005,7 @@
   "home": {
    "abbr": "NO",
    "name": "New Orleans Pelicans",
-   "record": "8-26",
+   "record": "8-27",
    "short": "Pelicans",
    "teamId": "3"
   },
@@ -2151,7 +2023,7 @@
   "stars": 1,
   "start": "2027-01-03T00:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Smoothie King Center, New Orleans"
  },
  "nba-401910245": {
@@ -2186,7 +2058,7 @@
   "stars": 1,
   "start": "2027-01-03T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "State Farm Arena, Atlanta"
  },
  "nba-401910246": {
@@ -2203,7 +2075,7 @@
   "home": {
    "abbr": "CHI",
    "name": "Chicago Bulls",
-   "record": "13-19",
+   "record": "13-20",
    "short": "Bulls",
    "teamId": "4"
   },
@@ -2221,14 +2093,14 @@
   "stars": 1,
   "start": "2027-01-03T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "United Center, Chicago"
  },
  "nba-401910247": {
   "away": {
    "abbr": "UTAH",
    "name": "Utah Jazz",
-   "record": "9-24",
+   "record": "9-25",
    "short": "Jazz",
    "teamId": "26"
   },
@@ -2256,7 +2128,7 @@
   "stars": 1,
   "start": "2027-01-03T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Paycom Center, Oklahoma City"
  },
  "nba-401910248": {
@@ -2273,7 +2145,7 @@
   "home": {
    "abbr": "GS",
    "name": "Golden State Warriors",
-   "record": "16-17",
+   "record": "17-17",
    "short": "Warriors",
    "teamId": "9"
   },
@@ -2291,8 +2163,78 @@
   "stars": 1,
   "start": "2027-01-03T01:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Chase Center, San Francisco"
+ },
+ "nba-401910249": {
+  "away": {
+   "abbr": "SAC",
+   "name": "Sacramento Kings",
+   "record": "4-27",
+   "short": "Kings",
+   "teamId": "23"
+  },
+  "espnId": "401910249",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "home": {
+   "abbr": "PHX",
+   "name": "Phoenix Suns",
+   "record": "17-16",
+   "short": "Suns",
+   "teamId": "21"
+  },
+  "id": "nba-401910249",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401910249",
+  "odds": {
+   "provider": "DraftKings"
+  },
+  "pick": "Pass",
+  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "risks": [],
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 1,
+  "start": "2027-01-03T02:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-31T08:38:59Z",
+  "venue": "Mortgage Matchup Center, Phoenix"
+ },
+ "nba-401910250": {
+  "away": {
+   "abbr": "BOS",
+   "name": "Boston Celtics",
+   "record": "25-8",
+   "short": "Celtics",
+   "teamId": "2"
+  },
+  "espnId": "401910250",
+  "espnLeague": "nba",
+  "espnSport": "basketball",
+  "home": {
+   "abbr": "POR",
+   "name": "Portland Trail Blazers",
+   "record": "18-15",
+   "short": "Trail Blazers",
+   "teamId": "22"
+  },
+  "id": "nba-401910250",
+  "league": "NBA",
+  "link": "https://www.espn.com/nba/game/_/gameId/401910250",
+  "odds": {
+   "provider": "DraftKings"
+  },
+  "pick": "Pass",
+  "reason": "No moneyline posted yet; Pass until a price appears.",
+  "risks": [],
+  "slug": "nba",
+  "sport": "nba",
+  "stars": 1,
+  "start": "2027-01-03T03:00Z",
+  "state": "pre",
+  "updatedAt": "2026-12-31T08:38:59Z",
+  "venue": "Moda Center, Portland"
  },
  "ncaaf-401874299": {
   "away": {
@@ -2380,9 +2322,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874320",
   "market": "Moneyline",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
    "mlAway": "+310",
@@ -2404,7 +2346,7 @@
   "stars": 2,
   "start": "2027-01-01T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "AT&T Stadium, Arlington"
  },
  "ncaaf-401874321": {
@@ -2436,9 +2378,9 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874321",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
    "mlAway": "-175",
@@ -2461,7 +2403,7 @@
   "stars": 1,
   "start": "2027-01-02T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Rose Bowl, Pasadena"
  },
  "ncaaf-401874342": {
@@ -2495,9 +2437,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874342",
   "market": "Moneyline",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
    "mlAway": "+600",
@@ -2519,7 +2461,7 @@
   "stars": 2,
   "start": "2027-01-01T21:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Mercedes-Benz Stadium, Atlanta"
  },
  "ncaaf-401874395": {
@@ -2553,9 +2495,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874395",
   "market": "Moneyline",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
    "mlAway": "+225",
@@ -2577,11 +2519,11 @@
   "stars": 3,
   "start": "2027-01-03T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Simmons Bank Liberty Stadium, Memphis"
  },
  "ncaaf-401874396": {
-  "_lastPick": "UCLA ML (-325)",
+  "_lastPick": "UCLA ML (-355)",
   "away": {
    "abbr": "SMU",
    "form": "LLLWL",
@@ -2611,25 +2553,25 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874396",
   "market": "Moneyline",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
-   "mlAway": "+260",
+   "mlAway": "+280",
    "mlAwayOpen": "+154",
-   "mlHome": "-325",
+   "mlHome": "-355",
    "mlHomeOpen": "-185",
    "provider": "DraftKings",
-   "spread": "UCLA -8.5",
+   "spread": "UCLA -10",
    "spreadOpen": "UCLA -4.5",
    "total": "48.5",
    "totalOpen": "49.5"
   },
-  "pick": "UCLA ML (-325)",
-  "reason": "UCLA are about 73% no-vig at -325; ESPN's model has 56%. For: line moved toward UCLA (-185 → -325); last-5 scoring margin: UCLA -9.8, SMU -21.3.",
+  "pick": "UCLA ML (-355)",
+  "reason": "UCLA are about 75% no-vig at -355; ESPN's model has 56%. For: line moved toward UCLA (-185 → -355); last-5 scoring margin: UCLA -9.8, SMU -21.3.",
   "risks": [
-   "ESPN model only 56% vs market 73%"
+   "ESPN model only 56% vs market 75%"
   ],
   "side": "home",
   "slug": "college-football",
@@ -2637,7 +2579,7 @@
   "stars": 2,
   "start": "2026-12-31T19:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Sun Bowl, El Paso"
  },
  "ncaaf-401874424": {
@@ -2907,9 +2849,9 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874429",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
    "mlAway": "-135",
@@ -2930,7 +2872,7 @@
   "stars": 1,
   "start": "2026-12-31T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Raymond James Stadium, Tampa"
  },
  "ncaaf-401874430": {
@@ -2942,7 +2884,7 @@
    "short": "USC",
    "teamId": "30"
   },
-  "confidence": 54,
+  "confidence": 55,
   "espnId": "401874430",
   "espnLeague": "college-football",
   "espnSport": "football",
@@ -2962,14 +2904,14 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874430",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
-   "mlAway": "+145",
+   "mlAway": "+150",
    "mlAwayOpen": "-115",
-   "mlHome": "-175",
+   "mlHome": "-180",
    "mlHomeOpen": "-105",
    "provider": "DraftKings",
    "spread": "MISS -3.5",
@@ -2978,16 +2920,16 @@
    "totalOpen": "58.5"
   },
   "pick": "Pass",
-  "reason": "MISS about 61% no-vig at -175; no edge worth a pick.",
+  "reason": "MISS about 62% no-vig at -180; no edge worth a pick.",
   "risks": [
-   "ESPN model only 51% vs market 61%"
+   "ESPN model only 51% vs market 62%"
   ],
   "slug": "college-football",
   "sport": "ncaaf",
   "stars": 1,
   "start": "2026-12-31T20:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Allegiant Stadium, Las Vegas"
  },
  "ncaaf-401874431": {
@@ -3019,9 +2961,9 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874431",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
    "mlAway": "+120",
@@ -3031,7 +2973,7 @@
    "provider": "DraftKings",
    "spread": "MIZ -2.5",
    "spreadOpen": "MIZ -7",
-   "total": "43.5",
+   "total": "42.5",
    "totalOpen": "48.5"
   },
   "pick": "Pass",
@@ -3044,7 +2986,7 @@
   "stars": 1,
   "start": "2027-01-01T00:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Reliant Stadium, Houston"
  },
  "ncaaf-401874432": {
@@ -3076,9 +3018,9 @@
   "league": "College Football",
   "link": "https://www.espn.com/college-football/game/_/gameId/401874432",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
    "mlAway": "-142",
@@ -3101,7 +3043,7 @@
   "stars": 1,
   "start": "2027-01-02T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Camping World Stadium, Orlando"
  },
  "ncaaf-401874433": {
@@ -3135,9 +3077,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401874433",
   "market": "Moneyline",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
    "mlAway": "-410",
@@ -3161,7 +3103,7 @@
   "stars": 2,
   "start": "2027-01-02T20:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Gerald J. Ford Stadium, Dallas"
  },
  "ncaaf-401915453": {
@@ -3255,9 +3197,9 @@
   "link": "https://www.espn.com/college-football/game/_/gameId/401923399",
   "market": "Moneyline",
   "news": [
-   "CFP quarterfinals live: Highlights, top players and analysis",
-   "Rose Parade postponed, but game remains on as scheduled",
-   "Backup QB, 3 second-half takeaways fuel Penn State's comeback win over Kentucky in Music City Bowl"
+   "Morgan Scalley leads Utah into CFP semis 22 years after busting BCS as player",
+   "Utah advances to CFP Semifinals + What went wrong for Miami? | SportsCenter",
+   "Mario Cristobal says CFP exit painful for Miami but 'plenty of great days' to come"
   ],
   "odds": {
    "mlAway": "+310",
@@ -3279,7 +3221,7 @@
   "stars": 2,
   "start": "2027-01-02T21:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Casino Del Sol Stadium, Tucson"
  },
  "nfl-401873155": {
@@ -3415,7 +3357,7 @@
   "venue": "Ford Field, Detroit"
  },
  "nfl-401873156": {
-  "_lastPick": "CIN ML (-577)",
+  "_lastPick": "CIN ML (-581)",
   "away": {
    "abbr": "BAL",
    "form": "WTLLL",
@@ -3431,13 +3373,13 @@
    "short": "Ravens",
    "teamId": "33"
   },
-  "confidence": 77,
+  "confidence": 79,
   "espnId": "401873156",
   "espnLeague": "nfl",
   "espnSport": "football",
   "espnWinProb": {
-   "away": 22.9,
-   "home": 76.9
+   "away": 17.4,
+   "home": 82.5
   },
   "home": {
    "abbr": "CIN",
@@ -3535,14 +3477,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873156",
   "market": "Moneyline",
   "news": [
-   "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
-   "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
-   "Zach Ertz disappointed not to set Eagles record at home, frustrated with role"
+   "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
+   "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
+   "2027 Pro Bowl contract incentives: Who will cash in?"
   ],
   "odds": {
-   "mlAway": "+432",
+   "mlAway": "+435",
    "mlAwayOpen": "+110",
-   "mlHome": "-577",
+   "mlHome": "-581",
    "mlHomeOpen": "-130",
    "provider": "DraftKings",
    "spread": "CIN -11.5",
@@ -3550,22 +3492,20 @@
    "total": "51.5",
    "totalOpen": "51.5"
   },
-  "pick": "CIN ML (-577)",
-  "reason": "CIN are about 82% no-vig at -577; ESPN's model has 77%. For: line moved toward CIN (-130 → -577).",
-  "risks": [
-   "ESPN model only 77% vs market 82%"
-  ],
+  "pick": "CIN ML (-581)",
+  "reason": "CIN are about 82% no-vig at -581; ESPN's model has 82%. For: line moved toward CIN (-130 → -581).",
+  "risks": [],
   "side": "home",
   "slug": "nfl",
   "sport": "nfl",
-  "stars": 2,
+  "stars": 3,
   "start": "2027-01-01T01:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Paycor Stadium, Cincinnati"
  },
  "nfl-401873158": {
-  "_lastPick": "KC ML (-390)",
+  "_lastPick": "KC ML (-399)",
   "away": {
    "abbr": "KC",
    "form": "WLLWL",
@@ -3645,14 +3585,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873158",
   "market": "Moneyline",
   "news": [
-   "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
-   "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
-   "Zach Ertz disappointed not to set Eagles record at home, frustrated with role"
+   "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
+   "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
+   "2027 Pro Bowl contract incentives: Who will cash in?"
   ],
   "odds": {
-   "mlAway": "-390",
+   "mlAway": "-399",
    "mlAwayOpen": "+105",
-   "mlHome": "+309",
+   "mlHome": "+316",
    "mlHomeOpen": "-125",
    "provider": "DraftKings",
    "spread": "KC -7.5",
@@ -3660,8 +3600,8 @@
    "total": "43.5",
    "totalOpen": "45.5"
   },
-  "pick": "KC ML (-390)",
-  "reason": "KC are about 76% no-vig at -390; ESPN's model has 78%. For: line moved toward KC (+105 → -390).",
+  "pick": "KC ML (-399)",
+  "reason": "KC are about 77% no-vig at -399; ESPN's model has 78%. For: line moved toward KC (+105 → -399).",
   "risks": [],
   "side": "away",
   "slug": "nfl",
@@ -3669,11 +3609,11 @@
   "stars": 3,
   "start": "2027-01-03T01:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "SoFi Stadium, Inglewood"
  },
  "nfl-401873160": {
-  "_lastPick": "JAX ML (-311)",
+  "_lastPick": "JAX ML (-310)",
   "away": {
    "abbr": "WSH",
    "form": "WLWLW",
@@ -3703,14 +3643,14 @@
   "link": "https://www.espn.com/nfl/game/_/gameId/401873160",
   "market": "Moneyline",
   "news": [
-   "Giants' John Harbaugh: No tension with Cam Skattebo, who will be used 'a ton'",
-   "Lions' Jahmyr Gibbs (hip) off injury report, on track for showdown with Bears",
-   "Zach Ertz disappointed not to set Eagles record at home, frustrated with role"
+   "How Caleb Williams' Pro Bowl nod could benefit Lions, complicate Bears' cap",
+   "Dion Dawkins says being selected for sixth consecutive Pro Bowl an 'honor'",
+   "2027 Pro Bowl contract incentives: Who will cash in?"
   ],
   "odds": {
    "mlAway": "+252",
    "mlAwayOpen": "+160",
-   "mlHome": "-311",
+   "mlHome": "-310",
    "mlHomeOpen": "-192",
    "provider": "DraftKings",
    "spread": "JAX -6.5",
@@ -3718,8 +3658,8 @@
    "total": "43.5",
    "totalOpen": "48.5"
   },
-  "pick": "JAX ML (-311)",
-  "reason": "JAX are about 73% no-vig at -311; ESPN's model has 82%. For: ESPN model 82% vs market 73%; line moved toward JAX (-192 → -311).",
+  "pick": "JAX ML (-310)",
+  "reason": "JAX are about 73% no-vig at -310; ESPN's model has 82%. For: ESPN model 82% vs market 73%; line moved toward JAX (-192 → -310).",
   "risks": [],
   "side": "home",
   "slug": "nfl",
@@ -3727,7 +3667,7 @@
   "stars": 4,
   "start": "2027-01-02T21:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "EverBank Stadium, Jacksonville"
  },
  "soccer-401874986": {
@@ -3739,7 +3679,7 @@
    "short": "Milan",
    "teamId": "103"
   },
-  "confidence": 53,
+  "confidence": 51,
   "espnId": "401874986",
   "espnLeague": "ita.1",
   "espnSport": "soccer",
@@ -3760,26 +3700,26 @@
    "Soccer's hottest teams at end of 2026: Can anyone stop Real Madrid or Barcelona?"
   ],
   "odds": {
-   "mlAway": "-145",
+   "mlAway": "-135",
    "mlAwayOpen": "-155",
-   "mlDraw": "+275",
-   "mlHome": "+350",
+   "mlDraw": "+265",
+   "mlHome": "+340",
    "mlHomeOpen": "+340",
    "provider": "DraftKings",
-   "spread": "MIL -145",
+   "spread": "MIL -135",
    "spreadOpen": "MIL -0.5",
    "total": "2.5",
    "totalOpen": "2.5"
   },
   "pick": "Pass",
-  "reason": "Milan about 55% no-vig at -145; no edge worth a pick.",
+  "reason": "Milan about 53% no-vig at -135; no edge worth a pick.",
   "risks": [],
   "slug": "ita.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2027-01-02T19:45Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "U-Power Stadium, Monza"
  },
  "soccer-401875014": {
@@ -3833,7 +3773,7 @@
   "stars": 1,
   "start": "2027-01-02T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Stadio Artemio Franchi, Firenze"
  },
  "soccer-401875042": {
@@ -3885,7 +3825,7 @@
   "stars": 1,
   "start": "2027-01-02T14:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Stadio Olimpico Grande Torino, Torino"
  },
  "soccer-401875057": {
@@ -3937,7 +3877,7 @@
   "stars": 1,
   "start": "2027-01-02T11:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Unipol Domus, Cagliari"
  },
  "soccer-401875076": {
@@ -3992,7 +3932,7 @@
   "stars": 2,
   "start": "2027-01-02T17:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Olimpico, Roma"
  },
  "soccer-401876360": {
@@ -4044,7 +3984,7 @@
   "stars": 1,
   "start": "2027-01-02T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Stade de l'Aube, Paris"
  },
  "soccer-401876361": {
@@ -4099,7 +4039,7 @@
   "stars": 2,
   "start": "2027-01-02T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Stadium Municipal de Toulouse, Toulouse"
  },
  "soccer-401876363": {
@@ -4151,7 +4091,7 @@
   "stars": 1,
   "start": "2027-01-02T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Stade Louis II, Monaco"
  },
  "soccer-401876364": {
@@ -4203,7 +4143,7 @@
   "stars": 1,
   "start": "2027-01-02T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Stade du Moustoir - Yves Allainmat, Lorient"
  },
  "soccer-401876367": {
@@ -4255,7 +4195,7 @@
   "stars": 1,
   "start": "2027-01-02T16:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Stade Francis-Le Blé, Brest"
  },
  "soccer-401878728": {
@@ -4267,7 +4207,7 @@
    "short": "Man Utd",
    "teamId": "360"
   },
-  "confidence": 49,
+  "confidence": 47,
   "espnId": "401878728",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4283,33 +4223,33 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878728",
   "news": [
-   "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-   "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat"
+   "Man United achieve Premier League first with rapid climb out of relegation zone",
+   "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+   "Liverpool's forgotten man Federico Chiesa delivers when it matters most"
   ],
   "odds": {
-   "mlAway": "+310",
+   "mlAway": "+285",
    "mlAwayOpen": "+390",
-   "mlDraw": "+320",
-   "mlHome": "-130",
+   "mlDraw": "+310",
+   "mlHome": "-120",
    "mlHomeOpen": "-165",
    "provider": "DraftKings",
-   "spread": "BHA -130",
+   "spread": "BHA -120",
    "spreadOpen": "BHA -0.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
   "pick": "Pass",
-  "reason": "Brighton about 54% no-vig at -130; no edge worth a pick.",
+  "reason": "Brighton about 52% no-vig at -120; no edge worth a pick.",
   "risks": [
-   "line drifted away (-165 → -130)"
+   "line drifted away (-165 → -120)"
   ],
   "slug": "eng.1",
   "sport": "soccer",
   "stars": 1,
   "start": "2027-01-02T12:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "American Express Stadium, Falmer"
  },
  "soccer-401878729": {
@@ -4337,9 +4277,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401878729",
   "news": [
-   "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-   "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat"
+   "Man United achieve Premier League first with rapid climb out of relegation zone",
+   "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+   "Liverpool's forgotten man Federico Chiesa delivers when it matters most"
   ],
   "odds": {
    "mlAway": "+190",
@@ -4363,7 +4303,7 @@
   "stars": 1,
   "start": "2027-01-02T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Vitality Stadium, Bournemouth"
  },
  "soccer-401878730": {
@@ -4443,9 +4383,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879178",
   "news": [
-   "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-   "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat"
+   "Man United achieve Premier League first with rapid climb out of relegation zone",
+   "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+   "Liverpool's forgotten man Federico Chiesa delivers when it matters most"
   ],
   "odds": {
    "mlAway": "+295",
@@ -4467,7 +4407,7 @@
   "stars": 1,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Stadium of Light, Sunderland"
  },
  "soccer-401879179": {
@@ -4495,9 +4435,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879179",
   "news": [
-   "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-   "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat"
+   "Man United achieve Premier League first with rapid climb out of relegation zone",
+   "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+   "Liverpool's forgotten man Federico Chiesa delivers when it matters most"
   ],
   "odds": {
    "mlAway": "+320",
@@ -4519,7 +4459,7 @@
   "stars": 1,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "The City Ground, Nottingham"
  },
  "soccer-401879181": {
@@ -4549,9 +4489,9 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879181",
   "market": "Moneyline",
   "news": [
-   "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-   "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat"
+   "Man United achieve Premier League first with rapid climb out of relegation zone",
+   "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+   "Liverpool's forgotten man Federico Chiesa delivers when it matters most"
   ],
   "odds": {
    "mlAway": "+900",
@@ -4574,7 +4514,7 @@
   "stars": 3,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Anfield, Liverpool"
  },
  "soccer-401879182": {
@@ -4602,9 +4542,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879182",
   "news": [
-   "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-   "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat"
+   "Man United achieve Premier League first with rapid climb out of relegation zone",
+   "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+   "Liverpool's forgotten man Federico Chiesa delivers when it matters most"
   ],
   "odds": {
    "mlAway": "+360",
@@ -4626,7 +4566,7 @@
   "stars": 1,
   "start": "2027-01-01T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Elland Road, Leeds"
  },
  "soccer-401879184": {
@@ -4654,9 +4594,9 @@
   "league": "Premier League",
   "link": "https://www.espn.com/soccer/match/_/gameId/401879184",
   "news": [
-   "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-   "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat"
+   "Man United achieve Premier League first with rapid climb out of relegation zone",
+   "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+   "Liverpool's forgotten man Federico Chiesa delivers when it matters most"
   ],
   "odds": {
    "mlAway": "+390",
@@ -4678,11 +4618,11 @@
   "stars": 1,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Gtech Community Stadium, Brentford"
  },
  "soccer-401879185": {
-  "_lastPick": "Arsenal ML (-500)",
+  "_lastPick": "Arsenal ML (-550)",
   "away": {
    "abbr": "IPS",
    "form": "LDLLL",
@@ -4691,7 +4631,7 @@
    "short": "Ipswich",
    "teamId": "373"
   },
-  "confidence": 79,
+  "confidence": 80,
   "espnId": "401879185",
   "espnLeague": "eng.1",
   "espnSport": "soccer",
@@ -4708,24 +4648,24 @@
   "link": "https://www.espn.com/soccer/match/_/gameId/401879185",
   "market": "Moneyline",
   "news": [
-   "Liverpool's forgotten man Federico Chiesa delivers when it matters most",
-   "Federico Chiesa provides 'energy' for Liverpool's historic comeback win at Villa",
-   "Frank Lampard fumes about 'human side of VAR' after Coventry succumb to Brentford defeat"
+   "Man United achieve Premier League first with rapid climb out of relegation zone",
+   "Mikel Arteta after Arsenal fan chants: Myles Lewis-Skelly absence related to 'form'",
+   "Liverpool's forgotten man Federico Chiesa delivers when it matters most"
   ],
   "odds": {
-   "mlAway": "+1200",
+   "mlAway": "+1300",
    "mlAwayOpen": "+1100",
-   "mlDraw": "+650",
-   "mlHome": "-500",
+   "mlDraw": "+700",
+   "mlHome": "-550",
    "mlHomeOpen": "-525",
    "provider": "DraftKings",
-   "spread": "ARS -500",
+   "spread": "ARS -550",
    "spreadOpen": "ARS -2.5",
    "total": "3.5",
    "totalOpen": "3.5"
   },
-  "pick": "Arsenal ML (-500)",
-  "reason": "Arsenal are about 80% no-vig at -500. For: form WDWWL vs LDLLL; last-5 shots-on-target margin: ARS +3.0, IPS -4.0.",
+  "pick": "Arsenal ML (-550)",
+  "reason": "Arsenal are about 81% no-vig at -550. For: form WDWWL vs LDLLL; last-5 shots-on-target margin: ARS +3.0, IPS -4.0.",
   "risks": [],
   "side": "home",
   "slug": "eng.1",
@@ -4733,7 +4673,7 @@
   "stars": 3,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Emirates Stadium, London"
  },
  "soccer-401879187": {
@@ -5108,7 +5048,7 @@
   "stars": 1,
   "start": "2027-01-02T17:30Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Reale Arena, San Sebastian"
  },
  "soccer-401882750": {
@@ -5160,7 +5100,7 @@
   "stars": 1,
   "start": "2027-01-02T13:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Estadio de Vallecas, Madrid"
  },
  "soccer-401882753": {
@@ -5214,7 +5154,7 @@
   "stars": 1,
   "start": "2027-01-02T15:15Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "Estadi Ciutat de València, Manises"
  },
  "soccer-401882754": {
@@ -5269,7 +5209,7 @@
   "stars": 3,
   "start": "2027-01-02T20:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z",
+  "updatedAt": "2026-12-31T08:38:59Z",
   "venue": "RCDE Stadium, Barcelona"
  },
  "soccer-401931515": {
@@ -5302,6 +5242,6 @@
   "stars": 1,
   "start": "2027-01-02T15:00Z",
   "state": "pre",
-  "updatedAt": "2026-12-31T01:44:59Z"
+  "updatedAt": "2026-12-31T08:38:59Z"
  }
 }

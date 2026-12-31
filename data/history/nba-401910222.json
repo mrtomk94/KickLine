@@ -1,0 +1,97 @@
+{
+ "id": "nba-401910222",
+ "sport": "nba",
+ "league": "NBA",
+ "start": "2026-12-31T01:00Z",
+ "home": {
+  "name": "Chicago Bulls",
+  "abbr": "CHI",
+  "teamId": "4",
+  "score": 100.0
+ },
+ "away": {
+  "name": "Boston Celtics",
+  "abbr": "BOS",
+  "teamId": "2",
+  "score": 115.0
+ },
+ "odds": {
+  "mlAway": "-600",
+  "mlAwayOpen": "-581",
+  "mlHome": "+445",
+  "mlHomeOpen": "+433",
+  "provider": "DraftKings",
+  "spread": "BOS -12.5",
+  "spreadOpen": "BOS -11.5",
+  "total": "225.5",
+  "totalOpen": "225.5"
+ },
+ "espnWinProb": {
+  "away": 81.2,
+  "home": 18.8
+ },
+ "teams": {
+  "away": {
+   "abbr": "BOS",
+   "stats": {
+    "fieldGoalsMade-fieldGoalsAttempted": "39-90",
+    "fieldGoalPct": "43",
+    "threePointFieldGoalsMade-threePointFieldGoalsAttempted": "18-49",
+    "threePointFieldGoalPct": "37",
+    "freeThrowsMade-freeThrowsAttempted": "19-24",
+    "freeThrowPct": "79",
+    "totalRebounds": "50",
+    "offensiveRebounds": "17",
+    "defensiveRebounds": "33",
+    "assists": "19",
+    "steals": "12",
+    "blocks": "4",
+    "turnovers": "13",
+    "teamTurnovers": "1",
+    "totalTurnovers": "14",
+    "technicalFouls": "0",
+    "totalTechnicalFouls": "0",
+    "flagrantFouls": "0",
+    "turnoverPoints": "13",
+    "fastBreakPoints": "12",
+    "pointsInPaint": "38",
+    "fouls": "21",
+    "largestLead": "18",
+    "leadChanges": "12",
+    "leadPercentage": "86"
+   }
+  },
+  "home": {
+   "abbr": "CHI",
+   "stats": {
+    "fieldGoalsMade-fieldGoalsAttempted": "31-89",
+    "fieldGoalPct": "35",
+    "threePointFieldGoalsMade-threePointFieldGoalsAttempted": "14-49",
+    "threePointFieldGoalPct": "29",
+    "freeThrowsMade-freeThrowsAttempted": "24-27",
+    "freeThrowPct": "89",
+    "totalRebounds": "46",
+    "offensiveRebounds": "19",
+    "defensiveRebounds": "27",
+    "assists": "20",
+    "steals": "7",
+    "blocks": "3",
+    "turnovers": "14",
+    "teamTurnovers": "0",
+    "totalTurnovers": "14",
+    "technicalFouls": "0",
+    "totalTechnicalFouls": "0",
+    "flagrantFouls": "1",
+    "turnoverPoints": "18",
+    "fastBreakPoints": "12",
+    "pointsInPaint": "32",
+    "fouls": "20",
+    "largestLead": "4",
+    "leadChanges": "12",
+    "leadPercentage": "9"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": []
+}
