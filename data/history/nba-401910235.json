@@ -1,0 +1,97 @@
+{
+ "id": "nba-401910235",
+ "sport": "nba",
+ "league": "NBA",
+ "start": "2027-01-01T22:00Z",
+ "home": {
+  "name": "Washington Wizards",
+  "abbr": "WSH",
+  "teamId": "27",
+  "score": 101.0
+ },
+ "away": {
+  "name": "San Antonio Spurs",
+  "abbr": "SA",
+  "teamId": "24",
+  "score": 120.0
+ },
+ "odds": {
+  "mlAway": "-534",
+  "mlAwayOpen": "-940",
+  "mlHome": "+404",
+  "mlHomeOpen": "+630",
+  "provider": "DraftKings",
+  "spread": "SA -11.5",
+  "spreadOpen": "SA -13.5",
+  "total": "216.5",
+  "totalOpen": "218.5"
+ },
+ "espnWinProb": {
+  "away": 87.5,
+  "home": 12.5
+ },
+ "teams": {
+  "away": {
+   "abbr": "SA",
+   "stats": {
+    "fieldGoalsMade-fieldGoalsAttempted": "44-84",
+    "fieldGoalPct": "52",
+    "threePointFieldGoalsMade-threePointFieldGoalsAttempted": "11-31",
+    "threePointFieldGoalPct": "35",
+    "freeThrowsMade-freeThrowsAttempted": "21-27",
+    "freeThrowPct": "78",
+    "totalRebounds": "46",
+    "offensiveRebounds": "11",
+    "defensiveRebounds": "35",
+    "assists": "31",
+    "steals": "11",
+    "blocks": "5",
+    "turnovers": "11",
+    "teamTurnovers": "1",
+    "totalTurnovers": "12",
+    "technicalFouls": "0",
+    "totalTechnicalFouls": "0",
+    "flagrantFouls": "0",
+    "turnoverPoints": "10",
+    "fastBreakPoints": "22",
+    "pointsInPaint": "50",
+    "fouls": "15",
+    "largestLead": "34",
+    "leadChanges": "3",
+    "leadPercentage": "87"
+   }
+  },
+  "home": {
+   "abbr": "WSH",
+   "stats": {
+    "fieldGoalsMade-fieldGoalsAttempted": "34-83",
+    "fieldGoalPct": "41",
+    "threePointFieldGoalsMade-threePointFieldGoalsAttempted": "12-43",
+    "threePointFieldGoalPct": "28",
+    "freeThrowsMade-freeThrowsAttempted": "21-22",
+    "freeThrowPct": "95",
+    "totalRebounds": "39",
+    "offensiveRebounds": "10",
+    "defensiveRebounds": "29",
+    "assists": "25",
+    "steals": "7",
+    "blocks": "3",
+    "turnovers": "13",
+    "teamTurnovers": "1",
+    "totalTurnovers": "14",
+    "technicalFouls": "0",
+    "totalTechnicalFouls": "0",
+    "flagrantFouls": "0",
+    "turnoverPoints": "16",
+    "fastBreakPoints": "13",
+    "pointsInPaint": "30",
+    "fouls": "20",
+    "largestLead": "4",
+    "leadChanges": "3",
+    "leadPercentage": "11"
+   }
+  }
+ },
+ "keyEvents": [],
+ "scoringPlays": []
+}
